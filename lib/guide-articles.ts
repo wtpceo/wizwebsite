@@ -507,7 +507,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     category: "naver",
     icon: MapPin,
     kicker: "NAVER PLACE",
-    title: "네이버 플레이스 상위노출 자가점검 체크리스트 10가지",
+    title: "네이버 플레이스 검색 노출 자가점검 체크리스트 10가지",
     desc: "오늘 바로 점검할 수 있는 플레이스 관리 체크리스트. 지역 검색과 AI 인용의 공통 기반입니다.",
     date: "2026. 7. 8",
     updated: "2026. 12. 3.",
