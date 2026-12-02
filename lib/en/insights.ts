@@ -12,6 +12,14 @@ export type EnInsight = {
 
 export const EN_INSIGHTS: EnInsight[] = [
   {
+    href: "/en/insights/naver-place",
+    kicker: "Korea market guide",
+    title: "Naver Place: Registration & Management Guide",
+    desc: "Registering a store, showroom, hotel, or office on Naver Place is free through Naver Smart Place, but requires a Korean business registration certificate and phone verification. See the six-step registration flow and our 10-point management checklist covering hours, pricing, visitor reviews, and reservations.",
+    date: "2026-12-02",
+    cover: "/covers/en-naver-place.jpg",
+  },
+  {
     href: "/en/insights/korea-press-release-distribution",
     kicker: "Korea market guide",
     title: "Korea Press Release Distribution Guide",
