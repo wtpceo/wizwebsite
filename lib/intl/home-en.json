@@ -190,7 +190,7 @@
     "goodHead": "6 in-house teams led by a 1:1 dedicated AE",
     "coreSmall": "Single Point of Contact",
     "coreB": "1:1 Dedicated AE",
-    "coreSpan": "Campaign Architecture · Team Alignment · Weekly Performance Reports",
+    "coreSpan": "Campaign Architecture · Team Alignment · Monthly Performance Reports",
     "teams": [
       [
         "infl",
@@ -230,7 +230,7 @@
     "eb": "Measured Reporting",
     "h2a": "Zero guesswork or spin:",
     "h2b": "raw data and candid reports",
-    "lead": "Instead of vague claims like 'visibility is improving,' we report weekly and monthly on exact metric shifts against your pre-launch baseline. Every report uses raw data from realGEO and your ad platform dashboards.",
+    "lead": "Instead of vague claims like 'visibility is improving,' we track exact metric shifts weekly against your pre-launch baseline and report to you monthly. Every report uses raw data from realGEO and your ad platform dashboards.",
     "rules": [
       [
         "Pre-Launch Baseline Logged",
@@ -238,14 +238,14 @@
       ],
       [
         "Unfiltered Raw Metrics",
-        "We deliver unedited weekly and monthly figures pulled straight from realGEO and your Naver, Meta, and Google dashboards."
+        "Every monthly report delivers unedited weekly figures pulled straight from realGEO and your Naver, Meta, and Google dashboards."
       ],
       [
         "Drops Reported Honestly",
         "We do not cherry-pick flattering numbers. When rankings dip or AI citations drop, we report them openly and deploy fixes."
       ]
     ],
-    "bar": "realGEO Monitoring Dashboard · Weekly Report",
+    "bar": "realGEO Monitoring Dashboard · Weekly Metric Tracking",
     "barTag": "Live System Screen",
     "imgAlt": "Actual screenshot of the realGEO monitoring dashboard with client name hidden",
     "badges": [
