@@ -6,6 +6,8 @@ import { share } from "@/lib/share-meta"
 const TITLE = "Naver Blocks AI Crawlers: What It Means for Brands"
 const DESC =
   "Naver's robots.txt explicitly prohibits AI training and retrieval bots, naming GPTBot, OAI-SearchBot, ClaudeBot and others. Content that lives only on Naver Blog or Cafe is invisible to ChatGPT. What that means for brands entering Korea."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "Naver blocks GPTBot, ClaudeBot, and other AI bots, making Naver Blog and Cafe invisible to ChatGPT. See what this means for brands entering Korea."
 const DATE = "2026-09-15"
 const PATH = "/en/insights/naver-blocks-ai-crawlers"
 const URL = `https://wiztheplanning.com${PATH}`
@@ -13,14 +15,14 @@ const COVER = "/covers/naver-blocks-ai-crawlers.jpg"
 
 export const metadata: Metadata = share({
   title: { absolute: `${TITLE} | WizThePlanning` },
-  description: DESC,
+  description: META_DESC,
   alternates: {
     canonical: PATH,
     languages: hreflangFor(PATH),
   },
   openGraph: {
     title: TITLE,
-    description: DESC,
+    description: META_DESC,
     url: URL,
     images: [COVER],
     type: "article",

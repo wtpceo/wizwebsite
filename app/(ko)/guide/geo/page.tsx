@@ -5,19 +5,21 @@ import { share } from "@/lib/share-meta"
 const TITLE = "GEO란? 뜻부터 GEO 최적화 방법과 대행사·업체 선택까지"
 const DESC =
   "GEO(Generative Engine Optimization)는 ChatGPT·제미나이·네이버 AI 같은 생성형 AI가 답변에서 우리 브랜드를 인용·추천하게 만드는 작업입니다. GEO의 정확한 뜻, SEO와의 차이, 실제 최적화 방법 5단계, 우리 상태를 확인하는 진단법, 직접 할지 대행을 맡길지 판단하는 기준까지, 저희가 직접 실측하며 정리한 내용을 한 페이지에 모았습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "GEO는 ChatGPT·제미나이·네이버 AI 답변에 우리 브랜드가 인용·추천되게 하는 작업입니다. SEO와의 차이, 최적화 5단계, 진단법, 대행 선택 기준을 실측해 모았습니다."
 const DATE = "2026-08-05"
 const URL = "https://wiztheplanning.com/guide/geo"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "GEO", "GEO란", "GEO 뜻", "GEO 최적화", "GEO 최적화 방법", "GEO 마케팅이란",
     "AI 검색 최적화", "GEO 서비스", "GEO 진단", "GEO 대행사", "생성형 엔진 최적화",
   ],
   alternates: { canonical: "/guide/geo" },
   openGraph: {
-    images: ["/covers/geo.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/geo.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 

@@ -6,6 +6,8 @@ import { share } from "@/lib/share-meta"
 const TITLE = "Naver vs Google in Korea: Why Share Estimates Differ"
 const DESC =
   "Depending on the source, Naver's share of search in Korea ranges from 28% to 65%. None of them is wrong: app MAU, web traffic referrals and Korean panel studies measure different things. How to read the numbers before planning a Korea launch."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "Naver's Korea search share ranges from 28% to 65% because app MAU, web referrals, and panels measure different things. How to read them before launch."
 const DATE = "2026-09-15"
 const PATH = "/en/insights/naver-vs-google-korea"
 const URL = `https://wiztheplanning.com${PATH}`
@@ -13,12 +15,12 @@ const COVER = "/covers/naver-google-share.jpg"
 
 export const metadata: Metadata = share({
   title: { absolute: `${TITLE} | WizThePlanning` },
-  description: DESC,
+  description: META_DESC,
   alternates: {
     canonical: PATH,
     languages: hreflangFor(PATH),
   },
-  openGraph: { title: TITLE, description: DESC, url: URL, images: [COVER], type: "article", locale: "en_US" },
+  openGraph: { title: TITLE, description: META_DESC, url: URL, images: [COVER], type: "article", locale: "en_US" },
 }, "en")
 
 const ROWS: [string, string, string, string][] = [

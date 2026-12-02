@@ -10,17 +10,19 @@ const ep = EPISODES.find((e) => e.slug === "ep2-half-open-door")!
 const TITLE = "AI가 맛집을 추천할 때 다이닝코드를 인용하는 이유: 학습봇만 막은 robots.txt (위즈 극장 EP.2)"  // 11-10 SEO 점검: 접미사 포함 70자 이내로(에피소드 이름은 본문에)
 const DESC =
   "ChatGPT가 맛집을 추천할 때 다이닝코드를 자주 인용하는 데는 이유가 있습니다. 다이닝코드 robots.txt는 'AI 모델 무단 학습 차단(검색 인덱싱/트래픽 유입은 유지)': 학습봇만 막고 AI 검색봇은 허용합니다(2026년 7월 27일 실측). 이 영리한 선택을 AI 부엉이 위즈가 만난 '반쪽만 열린 문' 애니메이션으로 풀었습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "ChatGPT가 맛집 추천에 다이닝코드를 인용하는 이유는 학습봇만 막고 AI 검색봇은 허용했기 때문입니다(2026.7 실측). '반쪽만 열린 문' 애니메이션으로 쉽게 풀었습니다."
 const URL = "https://wiztheplanning.com/theater/ep2-half-open-door"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "다이닝코드 AI", "AI 검색봇 학습봇 차이", "OAI-SearchBot", "GEO 애니메이션",
     "위즈 극장", "AI 맛집 추천 출처",
   ],
   alternates: { canonical: "/theater/ep2-half-open-door" },
-  openGraph: { images: ["/theater/ep2-poster1.jpg"], title: TITLE, description: DESC, url: URL, type: "video.episode" },
+  openGraph: { images: ["/theater/ep2-poster1.jpg"], title: TITLE, description: META_DESC, url: URL, type: "video.episode" },
 })
 
 const videoJsonLd = [

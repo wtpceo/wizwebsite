@@ -6,12 +6,14 @@ const TITLE =
   "IndexNow로 통보하고 8일: 빙은 아직 우리 글을 읽지 않았습니다 (ChatGPT 노출의 진짜 병목)"
 const DESC =
   "같은 글 하나를 같은 날 올렸습니다. 구글은 3일 만에 크롤하고 색인해 검색 결과에 띄웠습니다. 빙은 발행 당일 URL을 '발견'했지만 8일이 지나도록 읽으러 오지 않았습니다. robots.txt 허용도, 빙봇 접속도, IndexNow 통보도, 수동 제출도 전부 정상인데 말입니다. ChatGPT 검색이 빙 색인을 참고하는 이상 이건 곧 AI 노출의 병목입니다. 우리 사이트에서 실측한 8일간의 기록을 그대로 공개합니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "ChatGPT 노출의 진짜 병목은 빙 색인입니다. 구글은 3일 만에 색인한 글을 빙은 IndexNow 통보 후 8일째 읽지 않았습니다. 우리 사이트 실측 기록을 공개합니다."
 const DATE = "2026-08-04"
 const URL = "https://wiztheplanning.com/guide/bing-index-bottleneck"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "빙 색인", "Discovered but not crawled", "IndexNow", "빙 웹마스터도구",
     "ChatGPT 노출 조건", "빙 색인 안됨", "신생 사이트 색인", "크롤 예산",
@@ -19,7 +21,7 @@ export const metadata: Metadata = share({
   ],
   alternates: { canonical: "/guide/bing-index-bottleneck" },
   openGraph: {
-    images: ["/covers/bing-index-bottleneck.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/bing-index-bottleneck.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 

@@ -6,18 +6,20 @@ import { share } from "@/lib/share-meta"
 const TITLE = "llms.txt란? AI에게 사이트를 안내하는 파일과 실제 인용 기록"
 const DESC =
   "llms.txt는 검색엔진이 공식 지원을 발표한 표준이 아니라 2024년에 나온 제안입니다. 넣는다고 순위가 오르지도 않습니다. 그런데 저희가 만든 치과 홈페이지에서는 ChatGPT 답변에 나온 문장이 이 파일의 한 줄과 정확히 일치했습니다. 무엇인지, 무엇이 아닌지, 어떻게 써야 하는지 정리했습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "llms.txt는 공식 표준도 순위 상승 도구도 아니지만, 치과 홈페이지 사례에선 이 파일의 한 줄이 ChatGPT 답변과 정확히 일치했습니다. 개념부터 작성법까지 정리했습니다."
 const DATE = "2026-09-11"
 const URL = "https://wiztheplanning.com/guide/what-is-llms-txt"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "llms.txt", "llms.txt 란", "llms.txt 작성법", "AI 안내 파일",
     "llms-full.txt", "robots.txt 차이", "AI 검색 최적화",
   ],
   alternates: { canonical: "/guide/what-is-llms-txt" },
-  openGraph: { images: ["/covers/what-is-llms-txt.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: ["/covers/what-is-llms-txt.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {

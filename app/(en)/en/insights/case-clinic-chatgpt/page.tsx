@@ -6,6 +6,8 @@ import { share } from "@/lib/share-meta"
 const TITLE = "Clinic Case Study: ChatGPT Mentions From 17% to 93%"
 const DESC =
   "Before working with us, a clinic in the Seoul metropolitan area appeared in Naver AI and Gemini answers for all 10 test questions but in only 4 on ChatGPT. Re-measured the same way 39 days later, its ChatGPT mention rate rose from 17% to 93%."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "A Seoul-area clinic's ChatGPT mention rate rose from 17% to 93% in 39 days. See how we measured 10 test questions across ChatGPT, Naver AI, and Gemini."
 const DATE = "2026-09-15"
 const PATH = "/en/insights/case-clinic-chatgpt"
 const URL = `https://wiztheplanning.com${PATH}`
@@ -13,12 +15,12 @@ const COVER = "/covers/case-orthopedic-chatgpt.jpg"
 
 export const metadata: Metadata = share({
   title: { absolute: `${TITLE} | WizThePlanning` },
-  description: DESC,
+  description: META_DESC,
   alternates: {
     canonical: PATH,
     languages: hreflangFor(PATH),
   },
-  openGraph: { title: TITLE, description: DESC, url: URL, images: [COVER], type: "article", locale: "en_US" },
+  openGraph: { title: TITLE, description: META_DESC, url: URL, images: [COVER], type: "article", locale: "en_US" },
 }, "en")
 
 const FAQ = [

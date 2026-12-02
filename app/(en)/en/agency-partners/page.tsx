@@ -11,12 +11,14 @@ const PATH = "/en/agency-partners"
 const TITLE = "Korea Execution Partner for Marketing Agencies"
 const DESC =
   "For marketing agencies whose clients want Korea. We handle Korean-language execution on Naver, Google and AI search, plus weekly measurement, while you keep the client relationship. Branding and confidentiality are agreed in writing."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "Korean execution on Naver, Google & AI search plus weekly measurement for agencies. You keep the client; branding & confidentiality agreed in writing."
 
 export const metadata: Metadata = share({
   title: { absolute: `${TITLE} | WizThePlanning` },
-  description: DESC,
+  description: META_DESC,
   alternates: { canonical: PATH, languages: { en: `${EN_BASE}${PATH}` } },
-  openGraph: { title: TITLE, description: DESC, url: `${EN_BASE}${PATH}`, images: [{ url: "/og-en.jpg", alt: "Where Koreans discover brands, we execute and measure weekly. WizThePlanning, Seoul" }], type: "website", locale: "en_US" },
+  openGraph: { title: TITLE, description: META_DESC, url: `${EN_BASE}${PATH}`, images: [{ url: "/og-en.jpg", alt: "Where Koreans discover brands, we execute and measure weekly. WizThePlanning, Seoul" }], type: "website", locale: "en_US" },
 }, "en")
 
 const FAQ = [

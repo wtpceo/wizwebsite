@@ -7,18 +7,20 @@ import { share } from "@/lib/share-meta"
 const TITLE = "구글 네이버 검색 점유율: 28%부터 65%까지, 왜 출처마다 다른가"
 const DESC =
   "2026년 8월, 구글 앱이 국내 MAU에서 처음으로 네이버를 넘어섰습니다. 그런데 같은 시기 다른 조사에서는 네이버가 64%로 압도합니다. 네이버 점유율이 출처에 따라 28%부터 65%까지 벌어지는 이유를 측정 기준별로 정리하고, 매장을 운영하는 분이 실제로 봐야 할 지표가 무엇인지 저희 실측과 함께 적었습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "네이버 검색 점유율이 28%부터 65%까지 출처마다 다른 이유는 측정 기준 차이입니다. 구글 앱 MAU 역전 현상부터 매장 운영자가 실제 봐야 할 지표까지 실측과 함께 적었습니다."
 const DATE = "2026-08-21"
 const URL = "https://wiztheplanning.com/guide/naver-google-share"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "구글 네이버 검색 점유율", "네이버 구글 MAU", "국내 검색엔진 점유율",
     "검색 점유율 2026", "네이버 AI 브리핑", "AI 검색 점유율",
   ],
   alternates: { canonical: "/guide/naver-google-share", languages: hreflangFor("/guide/naver-google-share") },
-  openGraph: { images: ["/covers/naver-google-share.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: ["/covers/naver-google-share.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {

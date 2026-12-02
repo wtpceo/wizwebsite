@@ -6,12 +6,14 @@ import { share } from "@/lib/share-meta"
 const TITLE = "네이버 AI 브리핑 노출 방법: 누락되던 블로그를 1위로 바꾼 글 구조"
 const DESC =
   "블로그 글이 누락되기 시작하면 대부분 '저품질'이나 '지수 하락'을 의심합니다. 6년째 운영 중인 한 매장의 사례에서 원인은 달랐습니다. 글 구조였습니다. 키워드 반복형을 경험형으로 바꾸자 '지역명+업종' 키워드에서 브랜드 블로그가 1위로 올라섰고, 네이버 AI 브리핑에도 2순위로 인용되기 시작했습니다. 무엇을 어떻게 바꿨는지 그대로 적었습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "누락되던 6년 차 매장 블로그가 살아난 비결은 키워드 반복형을 경험형 글 구조로 바꾼 것입니다. 브랜드 블로그 1위와 네이버 AI 브리핑 2순위 인용을 만든 방법을 공개합니다."
 const DATE = "2026-08-20"
 const URL = "https://wiztheplanning.com/guide/naver-ai-briefing"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "네이버 AI 브리핑", "네이버 AI 브리핑 노출", "네이버 AI 브리핑 노출 방법",
     "AI 브리핑 인용", "네이버 블로그 누락", "블로그 검색 노출",
@@ -19,7 +21,7 @@ export const metadata: Metadata = share({
   ],
   alternates: { canonical: "/guide/naver-ai-briefing" },
   openGraph: {
-    images: ["/covers/naver-ai-briefing.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/naver-ai-briefing.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 

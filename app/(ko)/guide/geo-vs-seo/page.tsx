@@ -6,19 +6,21 @@ import { share } from "@/lib/share-meta"
 const TITLE = "GEO와 SEO 차이: 검색 1위인데 ChatGPT엔 안 나온 이유"
 const DESC =
   "SEO는 검색 결과 목록에서 위로 올라가는 일이고, GEO는 AI가 만든 답변 안에 들어가는 일입니다. 둘은 겹치지만 같지 않습니다. 저희 페이지는 네이버 AI 브리핑 1위, 구글 2위였는데도 ChatGPT에는 나오지 않았습니다. 목표·신호·측정·기간이 어떻게 다른지, 왜 검색 상위가 AI 추천을 보장하지 못하는지 실측 사례로 정리했습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "SEO는 검색 목록 상위에, GEO는 AI 답변 안에 들어가는 일입니다. 네이버 AI 1위·구글 2위 페이지가 왜 ChatGPT엔 안 나왔는지 실측 사례로 두 차이를 정리했습니다."
 const DATE = "2026-08-06"
 const URL = "https://wiztheplanning.com/guide/geo-vs-seo"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "GEO SEO 차이", "GEO와 SEO", "geo seo", "GEO 검색 최적화", "GEO 마케팅이란",
     "AI 검색 최적화 차이", "생성형 엔진 최적화", "SEO 필요없나",
   ],
   alternates: { canonical: "/guide/geo-vs-seo" },
   openGraph: {
-    images: ["/covers/geo-vs-seo.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/geo-vs-seo.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 

@@ -7,12 +7,14 @@ const TITLE =
   "네이버가 ChatGPT·구글 AI의 접근을 막았습니다. 그래서 홈페이지가 필수입니다"
 const DESC =
   "블로그·카페에 아무리 리뷰를 쌓아도 ChatGPT·퍼플렉시티·구글 AI는 그 안을 읽지 못합니다. 네이버가 robots.txt에 'AI 학습·RAG 목적의 접근을 금지한다'고 명시하며 GPTBot·ClaudeBot 등을 이름까지 지정해 차단했기 때문입니다. AI가 읽을 수 있는 건 열린 웹, 곧 우리 홈페이지입니다. 왜 지금 홈페이지가 필수인지, 우리 홈페이지가 AI에 열려 있는지 확인하는 법까지 정리했습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "네이버가 robots.txt로 GPTBot 등을 차단해 블로그·카페 글은 외부 AI가 읽지 못합니다. AI가 읽는 열린 웹인 홈페이지가 필수인 이유와 개방 여부 확인법을 정리했습니다."
 const DATE = "2026-07-24"
 const URL = "https://wiztheplanning.com/guide/naver-blocks-ai-crawlers"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "네이버 AI 검색", "ChatGPT 네이버", "네이버 robots.txt", "GPTBot 차단",
     "AI 크롤러 차단", "홈페이지 필요", "홈페이지 제작", "GEO 홈페이지",
@@ -20,7 +22,7 @@ export const metadata: Metadata = share({
   ],
   alternates: { canonical: "/guide/naver-blocks-ai-crawlers", languages: hreflangFor("/guide/naver-blocks-ai-crawlers") },
   openGraph: {
-    images: ["/covers/naver-blocks-ai-crawlers.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/naver-blocks-ai-crawlers.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 

@@ -6,18 +6,20 @@ import { share } from "@/lib/share-meta"
 const TITLE = "AI 검색 유입 측정 방법: 4단계로 나눠 세기, 구글 76 vs 빙 32 실측"
 const DESC =
   "AI 검색 성과를 GA4 하나로 보면 틀립니다. 색인·노출·인용·유입은 서로 다른 층이고, 앞 단계가 막히면 뒤 단계는 아예 생기지 않습니다. 2026년 8월 20일 저희 사이트를 직접 재보니 같은 사이트맵을 냈는데도 구글 약 76개, 빙 약 32개였습니다. 4단계로 나눠 세는 법과 저희 숫자를 그대로 공개합니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "AI 검색 성과는 색인·노출·인용·유입 4단계로 나눠 세야 합니다. GA4만 보면 틀리는 이유와 같은 사이트맵에도 구글 76개 vs 빙 32개로 갈린 실측 숫자를 공개합니다."
 const DATE = "2026-08-20"
 const URL = "https://wiztheplanning.com/guide/measure-ai-traffic"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "AI 검색 유입 측정", "GEO 성과 측정", "ChatGPT 유입 확인",
     "AI 트래픽 GA4", "색인 확인 방법", "빙 색인", "GEO 측정 지표",
   ],
   alternates: { canonical: "/guide/measure-ai-traffic" },
-  openGraph: { images: ["/covers/measure-ai-traffic.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: ["/covers/measure-ai-traffic.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {

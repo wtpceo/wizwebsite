@@ -5,12 +5,14 @@ import { share } from "@/lib/share-meta"
 const TITLE = "블로그 글이 자꾸 누락된다면: 저품질이 아니라 '키워드'가 문제였습니다 (실제 사례)"
 const DESC =
   "네이버 블로그 글이 5~6회 연속 검색에서 누락되고 플레이스 리뷰에도 반영되지 않던 광고주. 저품질을 의심했지만, 단계별 테스트로 확인한 원인은 달랐습니다. 같은 지역+업종 키워드를 오래 공략해 온 것이 문제였고, 블로그의 체급에 맞는 전략으로 바꾸자 누락 없이 다시 성장하기 시작했습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "네이버 블로그 5~6회 연속 누락의 원인은 저품질이 아니라 같은 지역+업종 키워드 반복이었습니다. 블로그 체급에 맞는 전략으로 바꿔 누락 없이 성장한 실제 사례입니다."
 const DATE = "2026-07-19"
 const URL = "https://wiztheplanning.com/guide/case-blog-omission"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "블로그 누락", "네이버 블로그 누락", "블로그 저품질", "저품질 블로그 확인",
     "플레이스 리뷰 누락", "블로그 검색 노출", "지역 키워드 공략",
@@ -18,7 +20,7 @@ export const metadata: Metadata = share({
   ],
   alternates: { canonical: "/guide/case-blog-omission" },
   openGraph: {
-    images: ["/covers/case-blog-omission.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/case-blog-omission.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 

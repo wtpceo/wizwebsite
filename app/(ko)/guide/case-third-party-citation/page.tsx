@@ -6,12 +6,14 @@ const TITLE =
   "홈페이지를 만들었더니 AI가 추천하기 시작했습니다. 정작 인용한 건 우리 홈페이지가 아니었습니다"
 const DESC =
   "웹 존재감이 0이던 지방 중소도시의 한 중식당. 플레이스와 상세 홈페이지를 만들고 색인했더니 AI가 이 식당을 4순위로 추천하기 시작했습니다. 그런데 AI가 인용한 출처는 우리 홈페이지가 아니라 다이닝코드였습니다. 왜 홈페이지는 인용되지 않는데 홈페이지 덕분에 추천이 생겼을까요: 우리가 직접 한 실험 결과를 공개합니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "중식당 홈페이지를 만들고 색인하자 AI가 4순위로 추천하기 시작했지만, 인용 출처는 다이닝코드였습니다. 홈페이지가 외부 인용과 AI 추천을 만든 실험 결과를 공개합니다."
 const DATE = "2026-07-26"
 const URL = "https://wiztheplanning.com/guide/case-third-party-citation"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "AI 검색 홈페이지", "홈페이지 AI 노출", "GEO 홈페이지 효과", "AI 맛집 추천 원리",
     "다이닝코드 인용", "네이버 플레이스 AI 노출", "신규 매장 AI 노출", "제3자 인용",
@@ -19,7 +21,7 @@ export const metadata: Metadata = share({
   ],
   alternates: { canonical: "/guide/case-third-party-citation" },
   openGraph: {
-    images: ["/covers/case-third-party-citation.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/case-third-party-citation.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 

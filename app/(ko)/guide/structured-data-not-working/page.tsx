@@ -6,18 +6,20 @@ import { share } from "@/lib/share-meta"
 const TITLE = "구조화 데이터 넣었는데 AI 검색에 안 잡히는 7가지 이유"
 const DESC =
   "홈페이지 제작사가 구조화 데이터를 넣어줬는데 검색에도 AI 답변에도 나오지 않는다면, 원인은 대개 7가지로 좁혀집니다. 색인 차단, 사이트맵 누락, 중복 URL, 문법 오류, 스키마 중복 선언, 본문 근거 부재, FAQPage 남용입니다. 점검은 색인부터 시작해야 하며, 순서를 바꾸면 2~3주를 낭비합니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "구조화 데이터를 넣어도 AI 검색에 안 잡히는 원인은 색인 차단, 문법 오류, 본문 근거 부재 등 7가지입니다. 2~3주 낭비를 막는 색인 우선 점검 순서를 정리했습니다."
 const DATE = "2026-08-25"
 const URL = "https://wiztheplanning.com/guide/structured-data-not-working"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "구조화 데이터", "JSON-LD", "리치 결과", "스키마 마크업",
     "구조화 데이터 오류", "FAQPage", "색인 안됨", "홈페이지 SEO",
   ],
   alternates: { canonical: "/guide/structured-data-not-working" },
-  openGraph: { images: ["/covers/structured-data-not-working.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: ["/covers/structured-data-not-working.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {

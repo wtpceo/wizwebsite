@@ -10,17 +10,19 @@ const ep = EPISODES.find((e) => e.slug === "ep6-picky-guests")!
 const TITLE = "같은 질문에 ChatGPT와 네이버 AI가 다른 가게를 추천하는 이유 (위즈 극장 EP.6)"  // 11-10 SEO 점검: 접미사 포함 70자 이내로(에피소드 이름은 본문에)
 const DESC =
   "같은 질문을 해도 네이버 AI는 플레이스 리뷰·후기 블로그를, ChatGPT·구글 AI는 홈페이지와 디렉토리를 근거로 답합니다. 네이버가 외부 AI 크롤러를 차단해 ChatGPT는 네이버 안을 읽지 못하기 때문입니다. 엔진마다 '읽는 곳'이 다르다는 사실을 AI 부엉이 위즈와 세 손님의 애니메이션으로 풀었습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "네이버 AI는 플레이스·블로그를, 외부 AI 차단에 막힌 ChatGPT·구글 AI는 홈페이지와 디렉토리를 읽고 답합니다. 엔진마다 추천 가게가 다른 이유를 애니메이션으로 풀었습니다."
 const URL = "https://wiztheplanning.com/theater/ep6-picky-guests"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "ChatGPT 네이버 AI 추천 차이", "AI 검색 인용 출처", "네이버 AI 리뷰", "구글 AI 개요",
     "AI 맛집 추천 기준", "위즈 극장",
   ],
   alternates: { canonical: "/theater/ep6-picky-guests" },
-  openGraph: { images: ["/theater/ep6-poster1.jpg"], title: TITLE, description: DESC, url: URL, type: "video.episode" },
+  openGraph: { images: ["/theater/ep6-poster1.jpg"], title: TITLE, description: META_DESC, url: URL, type: "video.episode" },
 })
 
 const videoJsonLd = [

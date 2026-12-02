@@ -6,19 +6,21 @@ import { share } from "@/lib/share-meta"
 const TITLE = "네이버 웹문서엔 없는데 AI 브리핑엔 첫 출처: 같은 검색어 결과가 갈리는 이유"
 const DESC =
   "'병원 GEO 대행'으로 네이버에서 검색하면 저희 페이지는 웹문서 탭에 없습니다. 그런데 같은 검색어의 AI 브리핑에서는 첫 번째 출처로 본문에 3번 인용됩니다. 같은 날, 같은 페이지입니다. 웹문서 순위와 AI 브리핑 인용이 왜 따로 움직이는지, 순위가 떨어졌다 싶을 때 무엇부터 확인해야 하는지 저희 사례로 정리했습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "웹문서 탭엔 없는 페이지가 같은 날 네이버 AI 브리핑에선 첫 출처로 3번 인용됩니다. 웹문서 순위와 AI 인용이 따로 움직이는 이유와 점검 순서를 저희 사례로 정리했습니다."
 const DATE = "2026-09-09"
 const UPDATED = "2026-09-10"
 const URL = "https://wiztheplanning.com/guide/naver-ai-briefing-vs-web-tab"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "네이버 AI 브리핑 출처", "네이버 웹문서 노출", "네이버 AI 브리핑 인용", "네이버 순위 하락",
     "병원 GEO 대행", "AI 검색 노출 확인", "네이버 통합검색 AI",
   ],
   alternates: { canonical: "/guide/naver-ai-briefing-vs-web-tab" },
-  openGraph: { images: ["/covers/naver-ai-briefing-vs-web-tab.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: ["/covers/naver-ai-briefing-vs-web-tab.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {

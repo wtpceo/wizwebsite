@@ -10,17 +10,19 @@ const ep = EPISODES.find((e) => e.slug === "ep4-doorless-shop")!
 const TITLE = "매장 없는 출장 서비스, AI 추천에 뜨는 법: 출장세차 2개월 실제 사례 (위즈 극장 EP.4)"  // 11-10 SEO 점검: 접미사 포함 70자 이내로(에피소드 이름은 본문에)
 const DESC =
   "가게도 간판도 없는 출장 서비스는 AI에게 어떻게 발견될까요? 네이버 플레이스만으로 성장이 멈췄던 신도시 출장세차가 흩어진 정보를 일치시키고 AI가 읽는 홈페이지를 만들자, 약 2개월 만에 구글 AI 개요에 노출되고 이어서 ChatGPT 추천을 받기 시작했습니다(진행 중 사례). 이 이야기를 AI 부엉이 위즈의 애니메이션으로 풀었습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "매장 없는 출장 서비스도 흩어진 정보를 일치시키고 AI용 홈페이지를 만들면 추천받습니다. 2개월 만에 구글 AI 개요와 ChatGPT에 뜬 출장세차 사례를 애니메이션으로 담았습니다."
 const URL = "https://wiztheplanning.com/theater/ep4-doorless-shop"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "출장세차 마케팅", "출장 서비스 AI 노출", "구글 AI 개요 노출", "네이버 플레이스 한계",
     "매장 없는 사업 홍보", "위즈 극장",
   ],
   alternates: { canonical: "/theater/ep4-doorless-shop" },
-  openGraph: { images: ["/theater/ep4-poster1.jpg"], title: TITLE, description: DESC, url: URL, type: "video.episode" },
+  openGraph: { images: ["/theater/ep4-poster1.jpg"], title: TITLE, description: META_DESC, url: URL, type: "video.episode" },
 })
 
 const videoJsonLd = [

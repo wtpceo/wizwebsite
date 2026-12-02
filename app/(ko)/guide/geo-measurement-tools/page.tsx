@@ -6,18 +6,20 @@ import { share } from "@/lib/share-meta"
 const TITLE = "GEO 측정 도구 고르는 법: 직접 만들어 돌려보고 알게 된 5가지"
 const DESC =
   "AI 검색 노출을 재는 도구를 고르기 전에 정해야 할 것이 있습니다. 무엇을 질문으로 쓸지, 어떤 엔진을 볼지, 언급과 인용을 나눌지입니다. 저희는 손으로 재다 포기하고 사내 측정 시스템을 만들었고, 그 과정에서 확인한 5가지를 정리했습니다. 실제로 발행한 주간 보고서도 함께 공개합니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "GEO 측정 도구 선택 전에는 질문, 대상 엔진, 언급·인용 구분부터 정해야 합니다. 사내 측정 시스템을 직접 만들어 돌리며 확인한 5가지와 실제 주간 보고서를 공개합니다."
 const DATE = "2026-08-24"
 const URL = "https://wiztheplanning.com/guide/geo-measurement-tools"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "GEO 측정 도구", "AI 검색 모니터링", "AI 인용 추적", "GEO 성과 측정",
     "AI 노출 측정", "브랜드 언급 추적", "GEO 도구 비교",
   ],
   alternates: { canonical: "/guide/geo-measurement-tools" },
-  openGraph: { images: ["/covers/geo-measurement-tools.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: ["/covers/geo-measurement-tools.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {

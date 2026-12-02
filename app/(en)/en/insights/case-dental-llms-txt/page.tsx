@@ -6,6 +6,8 @@ import { share } from "@/lib/share-meta"
 const TITLE = "Dental Case Study: A 3-Page Site Got Cited First"
 const DESC =
   "A 167-page dental website with 51 blog posts and 22 FAQs was not cited by ChatGPT, while a 3-page site nearby was. The difference was the AI guide file. After rewriting llms.txt as a fact sheet, the clinic appeared in ChatGPT answers."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "Rewriting llms.txt as a fact sheet got a 167-page dental site into ChatGPT answers after a 3-page nearby site was cited first. Read the case study."
 const DATE = "2026-09-15"
 const PATH = "/en/insights/case-dental-llms-txt"
 const URL = `https://wiztheplanning.com${PATH}`
@@ -13,14 +15,14 @@ const COVER = "/covers/case-dental-llms-factsheet.jpg"
 
 export const metadata: Metadata = share({
   title: { absolute: `${TITLE} | WizThePlanning` },
-  description: DESC,
+  description: META_DESC,
   alternates: {
     canonical: PATH,
     languages: hreflangFor(PATH),
   },
   openGraph: {
     title: TITLE,
-    description: DESC,
+    description: META_DESC,
     url: URL,
     images: [COVER],
     type: "article",

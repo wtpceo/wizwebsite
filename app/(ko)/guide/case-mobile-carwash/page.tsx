@@ -5,12 +5,14 @@ import { share } from "@/lib/share-meta"
 const TITLE = "네이버만으로는 한계였던 출장세차: 2개월 만에 구글 AI 개요에 뜨기까지 (실제 GEO 사례)"
 const DESC =
   "네이버 플레이스와 카페 홍보에 집중했지만 성장이 멈춰 있던 신도시 출장세차 광고주. 구글·카카오맵·네이버에 흩어진 정보를 일치시키고, 홈페이지를 AI가 읽는 스키마 구조로 정비하고, 실제 작업 사례를 쌓았습니다. 2개월 만에 구글 AI 개요에 노출되기 시작했고, 이어서 ChatGPT 추천을 받기 시작한 실제 사례입니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "흩어진 정보를 일치시키고 홈페이지를 스키마 구조로 정비하자 2개월 만에 구글 AI 개요에 뜨고 ChatGPT 추천까지 받기 시작했습니다. 신도시 출장세차 실제 사례입니다."
 const DATE = "2026-07-17"
 const URL = "https://wiztheplanning.com/guide/case-mobile-carwash"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "출장세차 마케팅", "GEO 사례", "AI 검색 최적화 사례", "구글 AI 개요 노출",
     "ChatGPT 추천 받기", "네이버 플레이스 한계", "지역 서비스업 마케팅",
@@ -18,7 +20,7 @@ export const metadata: Metadata = share({
   ],
   alternates: { canonical: "/guide/case-mobile-carwash" },
   openGraph: {
-    images: ["/covers/case-mobile-carwash.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/case-mobile-carwash.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 

@@ -10,17 +10,19 @@ const ep = EPISODES.find((e) => e.slug === "ep5-unread-invitation")!
 const TITLE = "IndexNow 제출해도 빙 색인이 안 될 때: 같은 글, 구글 3일 vs 빙 8일 (위즈 극장 EP.5)"  // 11-10 SEO 점검: 접미사 포함 70자 이내로(에피소드 이름은 본문에)
 const DESC =
   "빙 색인이 안 되는 건 설정 문제가 아니라 크롤 예산 때문일 수 있습니다. 같은 글을 같은 날 올렸는데 구글은 3일 만에 색인했고, 빙은 8일이 지나도 읽지 않았습니다. robots.txt·빙봇 접속·IndexNow·수동 제출 전부 정상(2026년 8월 실측). ChatGPT 검색은 빙 색인을 참고하므로 이 줄은 AI 노출의 병목입니다. 이 기록을 위즈의 애니메이션으로 풀었습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "설정과 IndexNow가 정상이어도 크롤 예산 문제로 빙 색인이 밀릴 수 있습니다. 구글 3일 vs 빙 8일 미색인으로 본 ChatGPT 노출 병목을 실측 애니메이션으로 풀었습니다."
 const URL = "https://wiztheplanning.com/theater/ep5-unread-invitation"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "빙 색인 안됨", "IndexNow", "Discovered but not crawled", "ChatGPT 노출 조건",
     "크롤 예산", "위즈 극장",
   ],
   alternates: { canonical: "/theater/ep5-unread-invitation" },
-  openGraph: { images: ["/theater/ep5-poster1.jpg"], title: TITLE, description: DESC, url: URL, type: "video.episode" },
+  openGraph: { images: ["/theater/ep5-poster1.jpg"], title: TITLE, description: META_DESC, url: URL, type: "video.episode" },
 })
 
 const videoJsonLd = [

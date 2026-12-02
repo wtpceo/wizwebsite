@@ -10,17 +10,19 @@ const ep = EPISODES.find((e) => e.slug === "ep7-toll-gate")!
 const TITLE = "펜션 예약 수수료 10.45%와 자기 문: 위즈 극장 EP.7 통행료 받는 문"
 const DESC =
   "네이버 펜션 실시간예약 수수료는 부가세 포함 10.45%, 야놀자·여기어때 중개수수료는 10%입니다(공정위 자율규제 기준). 플랫폼 문으로 들어온 예약이 통행료를 떼는 구조와, 자기 문을 만들 때 먼저 재야 할 것을 위즈의 애니메이션으로 풀었습니다. 수수료보다 큰 문제는 AI 인용까지 플랫폼에 넘어간다는 것입니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "펜션 예약 수수료 10~10.45%보다 큰 문제는 AI 인용까지 플랫폼에 넘어간다는 점입니다. 플랫폼 통행료 구조와 자체 예약 문 준비 기준을 애니메이션으로 풀었습니다."
 const URL = "https://wiztheplanning.com/theater/ep7-toll-gate"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "펜션 예약 수수료", "펜션 직접 예약", "야놀자 수수료", "네이버 예약 수수료",
     "숙박 플랫폼 수수료 절감", "위즈 극장",
   ],
   alternates: { canonical: "/theater/ep7-toll-gate" },
-  openGraph: { images: ["/theater/ep7-poster1.jpg"], title: TITLE, description: DESC, url: URL, type: "video.episode" },
+  openGraph: { images: ["/theater/ep7-poster1.jpg"], title: TITLE, description: META_DESC, url: URL, type: "video.episode" },
 })
 
 const videoJsonLd = [

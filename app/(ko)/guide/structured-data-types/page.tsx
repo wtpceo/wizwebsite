@@ -6,18 +6,20 @@ import { share } from "@/lib/share-meta"
 const TITLE = "구조화 데이터 종류와 페이지별 배치: 공통 3개 + 유형 1개"
 const DESC =
   "구조화 데이터는 타입을 많이 넣는 작업이 아니라 페이지 성격에 맞는 하나를 고르는 작업입니다. 전 페이지에 Organization, WebSite, BreadcrumbList를 깔고 유형별 타입 하나만 더하면 됩니다. 페이지별 배치표와 JSON-LD 예시, 그리고 제작 과정 어느 시점에 넣어야 재작업이 없는지 정리했습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "구조화 데이터는 전 페이지 공통 3개(Organization, WebSite, BreadcrumbList)에 페이지 성격에 맞는 유형 1개만 더하면 됩니다. 배치표와 JSON-LD 예시를 정리했습니다."
 const DATE = "2026-08-26"
 const URL = "https://wiztheplanning.com/guide/structured-data-types"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "구조화 데이터 종류", "스키마 타입", "JSON-LD 예시", "Organization 스키마",
     "BreadcrumbList", "sameAs", "홈페이지 제작 SEO",
   ],
   alternates: { canonical: "/guide/structured-data-types" },
-  openGraph: { images: ["/covers/structured-data-types.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: ["/covers/structured-data-types.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {

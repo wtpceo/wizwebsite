@@ -8,18 +8,20 @@ import { share } from "@/lib/share-meta"
 const TITLE = "3쪽짜리 사이트가 167쪽보다 먼저 인용됐습니다: 치과 홈페이지 GEO 51일"
 const DESC =
   "치과 홈페이지를 새로 만들면서 GEO를 함께 설계한 51일의 기록입니다. 167쪽에 블로그 51건, FAQ 22문항을 갖추고도 ChatGPT에 인용되지 않았는데, 같은 지역의 3쪽짜리 사이트는 인용되고 있었습니다. 차이는 콘텐츠 양이 아니라 AI 안내 파일의 성격이었습니다. 목차를 팩트시트로 바꾼 뒤 ChatGPT 답변에 병원이 후보로 등장했고, 답변 속 한 문장이 그 파일의 한 줄과 정확히 일치해 출처를 역추적할 수 있었습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "167쪽 치과 사이트보다 3쪽짜리가 먼저 인용된 이유는 AI 안내 파일이었습니다. 목차를 팩트시트로 바꿔 51일 만에 ChatGPT 답변 후보에 오른 기록입니다."
 const DATE = "2026-09-10"
 const URL = "https://wiztheplanning.com/guide/case-dental-llms-factsheet"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "치과 GEO 사례", "llms.txt 작성법", "ChatGPT 병원 추천", "치과 홈페이지 제작 AI",
     "생성형 AI 인용", "병원 홈페이지 GEO", "AI 크롤러 허용",
   ],
   alternates: { canonical: "/guide/case-dental-llms-factsheet", languages: hreflangFor("/guide/case-dental-llms-factsheet") },
-  openGraph: { images: ["/covers/case-dental-llms-factsheet.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: ["/covers/case-dental-llms-factsheet.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {

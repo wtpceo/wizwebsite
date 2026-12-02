@@ -5,6 +5,8 @@ import { share } from "@/lib/share-meta"
 const TITLE = "Marketing in Korea 2026: Naver, Google and AI Search"
 const DESC =
   "Korea is not a Google-only market, and it is not a Naver-only market either. How Naver, Google and AI assistants split discovery in Korea as of 2026, why share numbers disagree, and what a foreign brand should set up first."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "How Naver, Google, and AI assistants split discovery in Korea in 2026, why share numbers disagree, and what foreign brands should set up first."
 const DATE = "2026-09-15"
 const PATH = "/en/insights/marketing-in-korea-2026"
 const URL = `https://wiztheplanning.com${PATH}`
@@ -12,9 +14,9 @@ const COVER = "/covers/geo.jpg"
 
 export const metadata: Metadata = share({
   title: { absolute: `${TITLE} | WizThePlanning` },
-  description: DESC,
+  description: META_DESC,
   alternates: { canonical: PATH, languages: { en: URL } },
-  openGraph: { title: TITLE, description: DESC, url: URL, images: [COVER], type: "article", locale: "en_US" },
+  openGraph: { title: TITLE, description: META_DESC, url: URL, images: [COVER], type: "article", locale: "en_US" },
 }, "en")
 
 const FAQ = [

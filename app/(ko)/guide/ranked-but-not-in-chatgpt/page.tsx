@@ -6,12 +6,14 @@ const TITLE =
   "네이버 AI 1위·구글 2위인데 ChatGPT엔 안 나옵니다: 우리 사이트로 직접 한 GEO 실험"
 const DESC =
   "'병원 GEO 대행' 키워드에서 우리 페이지는 공개 2일 만에 네이버 AI 브리핑 1위, 구글 2위, 네이버 통합검색 4위에 올랐습니다. 그런데 ChatGPT·제미나이·퍼플렉시티에 '추천해줘'라고 물으면 아직 나오지 않습니다. 왜 같은 회사가 검색엔진에서는 상위인데 생성형 AI에서는 빠질까요? 우리 사이트를 실험대에 올려 그 이유를 그대로 공개합니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "공개 2일 만에 네이버 AI 1위·구글 2위에 오른 페이지도 ChatGPT 추천에는 아직 안 나옵니다. 검색 상위와 생성형 AI 추천이 다른 이유를 우리 사이트 실험으로 공개합니다."
 const DATE = "2026-07-25"
 const URL = "https://wiztheplanning.com/guide/ranked-but-not-in-chatgpt"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "병원 GEO 대행", "네이버 AI 브리핑", "ChatGPT 추천", "GEO SEO 차이",
     "AI 검색 최적화", "생성형 AI 노출", "구글 검색 노출", "GEO 사례",
@@ -19,7 +21,7 @@ export const metadata: Metadata = share({
   ],
   alternates: { canonical: "/guide/ranked-but-not-in-chatgpt" },
   openGraph: {
-    images: ["/covers/ranked-but-not-in-chatgpt.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/ranked-but-not-in-chatgpt.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 

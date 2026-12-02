@@ -5,12 +5,14 @@ import { share } from "@/lib/share-meta"
 const TITLE = "ChatGPT에 아예 안 뜨던 비뇨기과: 원인은 홈페이지 방화벽이었습니다 (6개월 GEO 사례)"
 const DESC =
   "광고 규제가 많아 홈페이지와 콘텐츠가 특히 중요한 비뇨기과. 그런데 ChatGPT에서는 아예 검색되지 않았습니다. 원인은 콘텐츠가 아니라 제작사가 기본값으로 남겨둔 보안 방화벽이 AI 크롤러까지 막고 있던 것이었습니다. 차단 해제와 홈페이지 전면 개선 후 6개월, ChatGPT·구글·네이버 모두에 안정적으로 노출되기까지의 실제 사례입니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "비뇨기과가 ChatGPT에 안 뜨던 원인은 제작사가 남겨둔 보안 방화벽의 AI 크롤러 차단이었습니다. 해제와 전면 개선 6개월 뒤 주요 검색·AI에 안정 노출된 사례입니다."
 const DATE = "2026-07-17"
 const URL = "https://wiztheplanning.com/guide/case-urology-clinic"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "비뇨기과 마케팅", "병원 GEO 사례", "AI 검색 최적화 사례", "ChatGPT 병원 추천",
     "크롤러 차단", "홈페이지 방화벽", "병원 홈페이지 개선", "의료 마케팅",
@@ -18,7 +20,7 @@ export const metadata: Metadata = share({
   ],
   alternates: { canonical: "/guide/case-urology-clinic" },
   openGraph: {
-    images: ["/covers/case-urology-clinic.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/case-urology-clinic.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 

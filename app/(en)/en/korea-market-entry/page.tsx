@@ -10,12 +10,14 @@ const PATH = "/en/korea-market-entry"
 const TITLE = "Korea Market Entry Marketing: Naver, AI Search, Ads"
 const DESC =
   "Marketing for brands launching in Korea. We set up the Korean website, Naver presence and paid campaigns Korean customers need, and measure how Naver AI Briefing, ChatGPT, Gemini and Perplexity describe you every week."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "Launching in Korea? We set up your Korean website, Naver presence & paid ads, and measure weekly mentions on Naver AI, ChatGPT, Gemini, and Perplexity."
 
 export const metadata: Metadata = share({
   title: { absolute: `${TITLE} | WizThePlanning` },
-  description: DESC,
+  description: META_DESC,
   alternates: { canonical: PATH, languages: { en: `${EN_BASE}${PATH}` } },
-  openGraph: { title: TITLE, description: DESC, url: `${EN_BASE}${PATH}`, images: ["/covers/geo.jpg"], type: "website", locale: "en_US" },
+  openGraph: { title: TITLE, description: META_DESC, url: `${EN_BASE}${PATH}`, images: ["/covers/geo.jpg"], type: "website", locale: "en_US" },
 }, "en")
 
 const FAQ = [

@@ -10,17 +10,19 @@ const ep = EPISODES.find((e) => e.slug === "ep1-closed-door")!
 const TITLE = "네이버 블로그 글, ChatGPT는 왜 못 읽을까: AI 차단 30초 애니메이션 (위즈 극장 EP.1)"  // 11-10 SEO 점검: 접미사 포함 70자 이내로(에피소드 이름은 본문에)
 const DESC =
   "네이버 블로그·카페에 아무리 글을 쌓아도 ChatGPT·퍼플렉시티는 그 안을 읽지 못합니다. 네이버 robots.txt가 AI 학습봇·검색봇을 모두 차단하고 있기 때문입니다(2026년 7월 실측). 이 사실을 AI 부엉이 위즈가 초록 대문 앞에서 겪는 30초 애니메이션으로 풀었습니다. 전체 해설 포함."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "네이버가 robots.txt로 AI 학습봇·검색봇을 모두 차단해 블로그·카페 글은 ChatGPT가 읽지 못합니다(2026.7 실측). 30초 애니메이션과 전체 해설로 쉽게 확인하세요."
 const URL = "https://wiztheplanning.com/theater/ep1-closed-door"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "네이버 AI 차단 영상", "GEO 애니메이션", "AI 크롤러 차단", "네이버 블로그 ChatGPT",
     "위즈 극장", "GEO 쉽게 설명",
   ],
   alternates: { canonical: "/theater/ep1-closed-door" },
-  openGraph: { images: ["/theater/ep1-poster1.jpg"], title: TITLE, description: DESC, url: URL, type: "video.episode" },
+  openGraph: { images: ["/theater/ep1-poster1.jpg"], title: TITLE, description: META_DESC, url: URL, type: "video.episode" },
 })
 
 const videoJsonLd = [

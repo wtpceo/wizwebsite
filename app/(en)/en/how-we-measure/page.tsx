@@ -9,20 +9,22 @@ import { share } from "@/lib/share-meta"
 const TITLE = "How We Measure: Our In-House AI Search Monitoring"
 const DESC =
   "We measure AI search visibility every week with a monitoring system we built ourselves, across Naver AI Briefing, ChatGPT, Gemini and Perplexity. Six screens from the system, including our own score: 16 out of 100 on October 19, 2026, down from 18 on September 7. We do not sell it; clients get reports."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "We measure AI visibility weekly on Naver AI Briefing, ChatGPT, Gemini & Perplexity. See 6 screens from our in-house system. Not sold; clients get reports."
 const PATH = "/en/how-we-measure"
 const URL = "https://wiztheplanning.com/en/how-we-measure"
 const PUBLISHED = "2026-09-15"
 
 export const metadata: Metadata = share({
   title: { absolute: `${TITLE} | WizThePlanning` },
-  description: DESC,
+  description: META_DESC,
   alternates: {
     canonical: PATH,
     languages: hreflangFor(PATH),
   },
   openGraph: {
     title: TITLE,
-    description: DESC,
+    description: META_DESC,
     url: URL,
     images: ["/tools/realgeo-dashboard.jpg"],
     type: "website",

@@ -8,18 +8,20 @@ import { share } from "@/lib/share-meta"
 const TITLE = "네이버·제미나이엔 뜨는데 ChatGPT만 모르던 정형외과: 언급률 17%에서 93%까지"
 const DESC =
   "계약 전 진단에서 한 정형외과는 네이버 AI·제미나이 질문 10개 모두에 나왔지만 ChatGPT에서는 4개뿐이었습니다. ChatGPT는 병원의 야간·주말 진료 사실은 알면서 이름과 잇지 못하고 있었습니다. 39일 뒤 같은 방법으로 30번 다시 재자 언급률이 17%에서 93%로 올랐습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "진료 사실과 병원 이름을 잇지 못해 17%에 그쳤던 정형외과의 ChatGPT 언급률을 39일 만에 93%까지 끌어올렸습니다. 30번 재측정으로 확인한 실제 기록입니다."
 const DATE = "2026-09-14"
 const URL = "https://wiztheplanning.com/guide/case-orthopedic-chatgpt"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "ChatGPT 병원 노출", "정형외과 GEO", "병원 GEO 사례", "ChatGPT 병원 추천",
     "병원 홈페이지 AI 검색", "AI 검색 언급률", "병원 AI 오정보",
   ],
   alternates: { canonical: "/guide/case-orthopedic-chatgpt", languages: hreflangFor("/guide/case-orthopedic-chatgpt") },
-  openGraph: { images: ["/covers/case-orthopedic-chatgpt.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: ["/covers/case-orthopedic-chatgpt.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {

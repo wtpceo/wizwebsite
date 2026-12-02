@@ -6,18 +6,20 @@ import { share } from "@/lib/share-meta"
 const TITLE = "GEO 대행사 추천 TOP5, 누가 쓴 글인지 확인해봤습니다"
 const DESC =
   "'GEO 대행사 추천'으로 검색하면 나오는 TOP5 글 9개를 전부 열어 누가 썼는지, 1위가 누구인지, 도메인 등록 정보는 어떤지 확인했습니다. 8개가 대행사 본인이 쓴 글이었고 전부 자기 회사를 1위에 올렸습니다. 연구소 명칭을 쓰는 도메인 두 곳은 같은 날 같은 등록인이 만들었고 같은 업체를 1위로 소개합니다. 저희도 이 검색어에서는 나오지 않습니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "'GEO 대행사 추천' TOP5 글 9개 중 8개는 대행사 본인이 써서 자사를 1위에 올린 글이었습니다. 작성자와 도메인 등록 정보까지 직접 확인한 결과를 공개합니다."
 const DATE = "2026-09-02"
 const URL = "https://wiztheplanning.com/guide/geo-agency-recommendation-check"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "GEO 대행사 추천", "GEO 대행사 TOP5", "AI 검색 최적화 대행사", "GEO 업체 비교",
     "GEO 대행사 고르는 법", "추천 글 검증",
   ],
   alternates: { canonical: "/guide/geo-agency-recommendation-check" },
-  openGraph: { images: ["/covers/geo-agency-recommendation-check.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: ["/covers/geo-agency-recommendation-check.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {

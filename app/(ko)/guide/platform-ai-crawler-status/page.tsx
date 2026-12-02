@@ -7,12 +7,14 @@ const TITLE =
   "한국 플랫폼 15곳 중 AI가 읽을 수 있는 곳: robots.txt 전수 실측 (2026.7)"
 const DESC =
   "네이버 블로그·카페, 카카오맵, 브런치, 티스토리, 다이닝코드, 식신, 배민, 당근, 인스타그램, 유튜브까지, 한국 사장님들이 콘텐츠를 쌓는 플랫폼 15곳의 robots.txt를 2026년 7월 27일 직접 전수 확인하고, 2026년 8월 27일에 15곳 전부를 봇 이름 단위로 재확인했습니다. 결과는 극명하게 갈립니다. 네이버 계열은 AI 학습·검색 봇을 전부 차단했고, 브런치·다이닝코드는 '학습은 차단, AI 검색은 허용'이라는 정교한 선택을 했으며, 식신·티스토리는 완전 개방입니다. 어디에 쌓은 콘텐츠가 AI 답변에 인용될 수 있는지, 원문 인용과 출처를 그대로 공개합니다."
+// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "한국 플랫폼 15곳의 robots.txt를 전수 실측했습니다. 네이버는 AI 봇 전면 차단, 브런치·다이닝코드는 검색만 허용, 식신·티스토리는 완전 개방입니다. 원문과 출처를 공개합니다."
 const DATE = "2026-07-27"
 const URL = "https://wiztheplanning.com/guide/platform-ai-crawler-status"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "AI 크롤러 차단 현황", "robots.txt AI 차단", "GPTBot 차단 사이트", "네이버 블로그 AI 차단",
     "ChatGPT 크롤링 허용 플랫폼", "OAI-SearchBot", "AI 검색봇 학습봇 차이", "다이닝코드 AI",
@@ -20,7 +22,7 @@ export const metadata: Metadata = share({
   ],
   alternates: { canonical: "/guide/platform-ai-crawler-status" },
   openGraph: {
-    images: ["/covers/platform-ai-crawler-status.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/platform-ai-crawler-status.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 
