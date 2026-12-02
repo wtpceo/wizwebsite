@@ -6,6 +6,8 @@ export type EnInsight = {
   title: string
   desc: string
   date: string
+  /** 본문을 크게 고친 날(사이트맵 lastmod 근거) */
+  updated?: string
   cover: string
   ko?: string
 }
@@ -63,9 +65,10 @@ export const EN_INSIGHTS: EnInsight[] = [
   {
     href: "/en/insights/naver-vs-google-korea",
     kicker: "Korea data",
-    title: "Naver vs Google in Korea: Why Share Estimates Differ",
-    desc: "Depending on the source, Naver's share of search in Korea ranges from 28% to 65%. None of them is wrong: app MAU, web traffic referrals and Korean panel studies measure different things. How to read the numbers before planning a Korea launch.",
+    title: "Naver Market Share vs Google Korea (40.87%-64.28%)",
+    desc: "In 2026, Naver holds 40.87% to 64.28% of Korean search engine market share vs Google's 28.37% to 49.52%. Compare MAU, web traffic, and local panel data.",
     date: "2026-09-15",
+    updated: "2026-12-03",
     cover: "/covers/naver-google-share.jpg",
     ko: "/guide/naver-google-share",
   },

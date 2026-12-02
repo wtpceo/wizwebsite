@@ -1,18 +1,21 @@
 import type { Metadata } from "next"
 import GuideArticle, { CheckItem, Callout } from "@/components/guide/GuideArticle"
 import { share } from "@/lib/share-meta"
+import GuideFaq, { faqPageJsonLd, type GuideFaqItem } from "@/components/guide/GuideFaq"
 
-const TITLE = "네이버 플레이스 검색 노출 체크리스트 10가지"
+const TITLE = "네이버 플레이스 상위노출 자가점검 체크리스트 10가지"
 const DESC =
   "네이버 플레이스는 지역 검색과 AI 답변의 근거가 되는 가장 중요한 채널입니다. 사장님이 오늘 바로 점검할 수 있는 플레이스 관리 체크리스트 10가지를 정리했습니다."
+// 12-03 기존 글 고치기(작가 원고, Gemini): 검색 결과용 설명. 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "플레이스 상위노출을 원한다면 대행사 연락 전에 내 매장의 기본 정보, 콘텐츠, 리뷰 상태부터 점검하세요. 지역 검색은 물론 AI 검색의 기반이 되는 플레이스 필수 체크리스트 10가지를 정리했습니다."
 const DATE = "2026-07-08"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   alternates: { canonical: "/guide/naver-place-checklist" },
   openGraph: {
-    images: ["/covers/naver-place-checklist.jpg"], title: TITLE, description: DESC, url: "https://wiztheplanning.com/guide/naver-place-checklist", type: "article" },
+    images: ["/covers/naver-place-checklist.jpg"], title: TITLE, description: META_DESC, url: "https://wiztheplanning.com/guide/naver-place-checklist", type: "article" },
 })
 
 const jsonLd = {
@@ -21,23 +24,32 @@ const jsonLd = {
   headline: TITLE,
   description: DESC,
   datePublished: DATE,
-  dateModified: DATE,
+  dateModified: "2026-12-03",
   inLanguage: "ko",
   author: { "@id": "https://wiztheplanning.com/#organization" },
   publisher: { "@id": "https://wiztheplanning.com/#organization" },
   mainEntityOfPage: "https://wiztheplanning.com/guide/naver-place-checklist",
 }
 
+// 12-03 기존 글 고치기(작가 원고, Gemini·팀장 사실 점검): 화면 FAQ와 FAQPage 구조화 데이터를 같은 배열로
+const FAQ: GuideFaqItem[] = [
+  { q: "네이버 플레이스 상위노출 방법은 무엇부터 시작해야 하나요?", a: "영업시간, 전화번호, 주소 같은 기본 정보가 다른 채널과 일치하는지 확인하고 대표 키워드에 지역과 업종을 담는 것부터 시작하세요. 그다음 최근 3개월 이내의 사진과 월 2회 이상의 소식, 투명한 가격표를 채우고 예약이나 톡톡을 연결해 매장의 기본기를 다져야 합니다." },
+  { q: "플레이스 리뷰는 무조건 많아야 상위노출에 유리한가요?", a: "전체 리뷰 수보다 이번 달에도 방문자 리뷰가 꾸준히 쌓이는 최신성이 더 중요합니다. 또한 고객이 남긴 리뷰에 정성껏 답글을 달아야 하며, 특히 낮은 평점의 리뷰일수록 세심하게 답변해 매장의 신뢰를 보여주어야 합니다." },
+  { q: "네이버 플레이스 순위 체크와 내 매장 검색 진단은 어떻게 하나요?", a: "내가 설정한 지역 및 업종 대표 키워드를 검색해 노출 상태를 확인하는 것과 함께, 이제는 AI 검색에서도 우리 가게가 제대로 나오는지 살펴야 합니다. 플레이스를 고쳐도 다른 곳에 남은 옛 정보를 AI가 안내할 수 있으므로, 위즈더플래닝의 무료 AI 검색 진단을 통해 네이버 AI·ChatGPT·제미나이의 매장 노출 여부와 정보 오류, 경쟁 가게와의 차이를 리포트로 확인해 보세요." },
+  { q: "플레이스 상위노출 대행을 맡기면 순위가 올라가나요?", a: "플레이스 순위는 네이버가 정하므로 위즈더플래닝은 순위를 약속하지 않습니다. 무리한 대행에 의존하기보다 정확한 매장 정보와 가격 공개, 예약 연결 등 고객과 AI가 신뢰할 수 있는 기반 10가지를 직접 채우는 것이 먼저입니다." },
+]
+
+const faqJsonLd = faqPageJsonLd(FAQ)
+
 export default function Page() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <GuideArticle href="/guide/naver-place-checklist" kicker="NAVER PLACE" title={TITLE} description={DESC} date="2026년 7월 8일">
         <p>
-          고객은 매장을 소개받아도 결국 네이버에 검색하고, 가장 먼저 나오는 플레이스를 보고
-          첫인상을 결정합니다. 게다가 네이버 AI와 ChatGPT 같은 생성형 AI도{" "}
-          <strong>플레이스 정보를 답변의 근거로 인용</strong>하기 때문에, 플레이스 관리는 지역
-          검색과 AI 검색 최적화(GEO)의 공통 기반입니다. 아래 10가지를 순서대로 점검해 보세요.
+          <strong>{"네이버 플레이스 상위노출을 원한다면 광고를 알아보기 전에 내 매장의 기본 정보, 최신 콘텐츠, 리뷰 상태 10가지부터 직접 점검해야 합니다."}</strong>
+          {" 고객은 지인에게 매장을 소개받아도 결국 네이버에 검색해 먼저 나오는 플레이스로 첫인상을 결정하기 때문입니다. 게다가 네이버 AI와 ChatGPT 같은 생성형 AI도 플레이스의 위치, 영업시간, 리뷰를 답변의 근거로 쓰므로, 플레이스 관리는 지역 검색과 AI 검색 모두의 기본이 됩니다."}
         </p>
 
         <h2>기본 정보 (1~4)</h2>
@@ -116,6 +128,7 @@ export default function Page() {
           플레이스 정비가 왜 AI 노출로 이어지는지는{" "}
           <a href="/guide/what-is-geo">AI 검색 최적화 기본</a>에 정리해 두었습니다.
         </p>
+        <GuideFaq items={FAQ} />
       </GuideArticle>
     </>
   )

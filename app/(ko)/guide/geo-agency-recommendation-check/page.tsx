@@ -1,13 +1,14 @@
 import type { Metadata } from "next"
 import GuideArticle, { CheckItem, Callout } from "@/components/guide/GuideArticle"
 import { share } from "@/lib/share-meta"
+import GuideFaq, { faqPageJsonLd, type GuideFaqItem } from "@/components/guide/GuideFaq"
 
 // 제목: 접미사 " | 위즈더플래닝"(8자) 포함 70자 이내 유지 → 현재 42자
-const TITLE = "GEO 대행사 추천 TOP5, 누가 쓴 글인지 확인해봤습니다"
+const TITLE = "GEO 대행사 추천 TOP5 글 9개를 열어보니, 8개가 본인 글이었습니다"
 const DESC =
   "'GEO 대행사 추천'으로 검색하면 나오는 TOP5 글 9개를 전부 열어 누가 썼는지, 1위가 누구인지, 도메인 등록 정보는 어떤지 확인했습니다. 8개가 대행사 본인이 쓴 글이었고 전부 자기 회사를 1위에 올렸습니다. 연구소 명칭을 쓰는 도메인 두 곳은 같은 날 같은 등록인이 만들었고 같은 업체를 1위로 소개합니다. 저희도 이 검색어에서는 나오지 않습니다."
-// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
-const META_DESC = "'GEO 대행사 추천' TOP5 글 9개 중 8개는 대행사 본인이 써서 자사를 1위에 올린 글이었습니다. 작성자와 도메인 등록 정보까지 직접 확인한 결과를 공개합니다."
+// 12-03 기존 글 고치기(작가 원고, Gemini): 검색 결과용 설명. 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "GEO 업체 추천 글을 믿어도 될까요? 2026년 9월 검색 상위에 나온 추천 글 9개의 도메인과 작성자를 직접 확인했습니다. 목록을 믿기 전 30초 검증법을 알려드립니다."
 const DATE = "2026-09-02"
 const URL = "https://wiztheplanning.com/guide/geo-agency-recommendation-check"
 
@@ -28,51 +29,22 @@ const jsonLd = {
   headline: TITLE,
   description: DESC,
   datePublished: DATE,
-  dateModified: DATE,
+  dateModified: "2026-12-03",
   inLanguage: "ko",
   author: { "@id": "https://wiztheplanning.com/#organization" },
   publisher: { "@id": "https://wiztheplanning.com/#organization" },
   mainEntityOfPage: URL,
 }
 
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "GEO 대행사 추천 TOP5 글은 믿을 수 있나요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "2026년 9월 2일 기준으로 구글과 빙 상위에 뜨는 추천 글 9개를 열어보니 8개가 대행사 본인 도메인이나 그 회사의 브런치에 올린 글이었고, 전부 자기 회사를 1위로 소개했습니다. 글 자체가 거짓이라는 뜻은 아니지만, 추천이 아니라 자기소개로 읽는 것이 정확합니다. 글을 쓴 도메인이 누구 것인지부터 확인하시면 됩니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "연구소 이름을 쓰는 사이트의 추천 글은 다른가요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "이번 확인에서 연구소 명칭을 쓰는 .re.kr 도메인 두 곳이 상위에 있었는데, 공개된 도메인 등록 정보를 보면 두 곳 모두 2026년 3월 3일에 같은 등록인이 등록했고, 두 글 모두 같은 업체를 1위로 소개하며 그 업체 사이트로 링크합니다. 누가 운영하는지는 등록 정보만으로 단정할 수 없지만, 독립된 기관의 평가로 읽기에는 확인할 것이 많습니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "위즈더플래닝은 이 검색어에서 몇 위인가요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "나오지 않습니다. 구글 20위 안, 빙 상위, 네이버 웹문서 상위, 구글 AI 개요 어디에도 없습니다. 저희는 자기 회사를 1위에 올리는 추천 글을 쓰지 않았고, 다른 대행사가 저희를 목록에 넣어줄 이유도 없기 때문입니다. 이 글은 그 사실을 숨기지 않고 씁니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "그러면 대행사는 어떻게 골라야 하나요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "추천 순위 대신 검증 가능한 것을 보시면 됩니다. 글을 올린 도메인이 누구 것인지, 성과라고 주장하는 수치의 측정 방법이 적혀 있는지, 광고주 사례에 익명 처리와 시점이 있는지입니다. 계약 전에 물어볼 질문 7가지는 별도 글에 정리해 두었습니다.",
-      },
-    },
-  ],
-}
+// 12-03 기존 글 고치기(작가 원고, Gemini·팀장 사실 점검): 화면 FAQ와 FAQPage 구조화 데이터를 같은 배열로
+const FAQ: GuideFaqItem[] = [
+  { q: "GEO 대행사 추천해줘라고 AI에게 물으면 나오는 목록은 믿어도 되나요?", a: "AI는 '추천해줘'라는 질문에 웹에 올라와 있는 순위나 목록 글을 근거로 삼아 답합니다. 특히 ChatGPT 검색은 빙 색인을 참고하는데, 상위에 노출된 목록 글 상당수가 업체 본인이 쓴 자기소개 글이므로 AI의 답변도 누가 쓴 출처인지 먼저 확인해야 합니다." },
+  { q: "연구소에서 쓴 GEO 업체 추천 글은 객관적인가요?", a: "연구소 이름을 쓰는 .re.kr 도메인 두 곳을 무료 공개 도메인 등록 정보(whois)로 확인해 보니, 2026년 3월 3일 같은 등록인이 만들었고 같은 업체를 1위로 소개하며 그 업체 사이트로 링크하고 있었습니다. 등록 정보만으로 운영 주체를 단정할 수는 없지만, 기관 이름이 있더라도 whois로 등록인과 등록일을 확인해 보는 것이 안전합니다." },
+  { q: "GEO 컨설팅 업체 추천 글을 볼 때 무엇을 확인해야 하나요?", a: "주소창 도메인이 누구 것인지, 1위 업체가 글쓴이 본인인지, 본문 링크가 1위 업체로만 연결되는지 30초만 살펴보세요. 순위 대신 성과 수치의 측정 방법이 적혀 있는지, 사례에 익명 처리와 시점이 명시되어 있는지를 보는 편이 정확합니다." },
+  { q: "추천 순위 대신 어떤 기준으로 GEO 대행사를 골라야 하나요?", a: "목록의 순위보다는 견적 단계에서 업체에 직접 질문을 던져 실무 수준을 확인하는 것이 확실합니다. 계약 전 물어봐야 할 7가지 검증 기준을 다음 글에 정리해 두었습니다.", link: { href: "/guide/how-to-choose-geo-agency", text: "계약 전 물어봐야 할 7가지 검증 기준" } },
+]
+
+const faqJsonLd = faqPageJsonLd(FAQ)
 
 const NINE: [string, string, string][] = [
   ["zestcompany.co.kr (블로그)", "제스트컴퍼니 본인", "제스트컴퍼니"],
@@ -100,10 +72,8 @@ export default function Page() {
       >
         {/* 결론 우선 */}
         <p>
-          <strong>&lsquo;GEO 대행사 추천&rsquo;으로 검색해 나오는 TOP5 글 9개를 전부 열어봤습니다.
-          8개가 대행사 본인이 쓴 글이었고, 전부 자기 회사를 1위에 올렸습니다.</strong> 연구소 명칭을
-          쓰는 도메인 두 곳은 같은 날 같은 등록인이 만들었고, 같은 업체를 1위로 소개합니다.{" "}
-          <strong>그리고 저희도 이 검색어에서는 나오지 않습니다.</strong>
+          <strong>{"'GEO 대행사 추천'으로 검색해 나오는 TOP5 글 9개를 직접 열어보니, 순위를 매기지 않은 1개를 뺀 8개 모두 대행사 본인이 자기 회사를 1위에 올린 글이었습니다."}</strong>
+          {" 이 글들이 거짓이라는 뜻은 아니지만, 객관적인 추천이 아니라 업체의 자기소개로 읽는 것이 정확합니다. AI나 검색창이 보여 주는 업체 목록을 그대로 믿기 전에, 누가 쓴 글인지 30초 만에 확인하는 방법부터 짚어 드립니다."}
         </p>
 
         <h2>세 엔진에서 누가 뜨나</h2>
@@ -213,7 +183,7 @@ export default function Page() {
         <h2>저희도 없습니다</h2>
         <p>
           숨기지 않겠습니다. <strong>위즈더플래닝은 이 검색어에서 구글 20위 안에도, 빙 상위에도,
-          네이버 웹문서 상위에도, 구글 AI 개요에도 없습니다.</strong> 저희 주간 보고서에서도 이
+          네이버 웹문서 상위에도, 구글 AI 개요에도 없습니다.</strong> 저희 주간 측정에서도 이
           키워드는 &lsquo;권외&rsquo;입니다.
         </p>
         <p>이유는 단순합니다.</p>
@@ -270,6 +240,7 @@ export default function Page() {
           우리 홈페이지 상태는 <a href="/site-check">무료 사이트 진단</a>에서 바로 확인되고, AI 답변에 실제로
           나오는지는 <a href="/#c44">무료 AI 검색 진단</a>으로 재 드립니다.
         </p>
+        <GuideFaq items={FAQ} />
       </GuideArticle>
     </>
   )

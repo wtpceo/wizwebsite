@@ -3,11 +3,11 @@ import EnArticle, { CheckItem, Callout } from "@/components/en/EnArticle"
 import { hreflangFor } from "@/lib/i18n/config"
 import { share } from "@/lib/share-meta"
 
-const TITLE = "Naver vs Google in Korea: Why Share Estimates Differ"
+const TITLE = "Naver Market Share vs Google Korea (40.87%-64.28%)"
 const DESC =
-  "Depending on the source, Naver's share of search in Korea ranges from 28% to 65%. None of them is wrong: app MAU, web traffic referrals and Korean panel studies measure different things. How to read the numbers before planning a Korea launch."
-// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
-const META_DESC = "Naver's Korea search share ranges from 28% to 65% because app MAU, web referrals, and panels measure different things. How to read them before launch."
+  "In 2026, Naver holds 40.87% to 64.28% of Korean search engine market share vs Google's 28.37% to 49.52%. Compare MAU, web traffic, and local panel data."
+// 12-03 기존 글 고치기(작가 원고, Gemini·팀장 사실 점검): 숫자를 표의 실제 범위(네이버 40.87~64.28%, 구글 28.37~49.52%)로 맞춘다
+const META_DESC = "In 2026, Naver holds 40.87% to 64.28% of Korean search engine market share vs Google's 28.37% to 49.52%. Compare MAU, web traffic, and local panel data."
 const DATE = "2026-09-15"
 const PATH = "/en/insights/naver-vs-google-korea"
 const URL = `https://wiztheplanning.com${PATH}`
@@ -33,20 +33,20 @@ const ROWS: [string, string, string, string][] = [
 
 const FAQ = [
   {
-    q: "Has Google really overtaken Naver in Korea?",
-    a: "It depends on what is counted. On monthly active app users (MAU), Google moved ahead of Naver for the first time in July 2026. In the same data, Naver was far ahead on daily active users and time spent, and Korean panel studies of search share still put Naver in the 60% range. The situation does not reduce to one sentence.",
+    q: "What is Naver market share in Korea in 2026?",
+    a: "Depending on the measurement method, Naver's share in 2026 sits between 40.87% and 64.28%. Web traffic reports citing StatCounter put Naver at 43.96% in March 2026 (Korea Data Economy News) and 40.87% in July 2026 (seonews), while Inblog's 2026 summary lists Naver at 48.6%. In H1 2026 Korean panel data citing Internet Trend (via a Korean blog), Naver accounts for 64.28% of sampled search behavior.",
   },
   {
-    q: "Why do search share figures differ so much between studies?",
-    a: "They measure different things. App MAU counts anyone who opens the app once a month, and the Google app comes preinstalled on Android devices. StatCounter-type tools count where visitors to websites carrying their tag came from. Korean panel studies look at the actual search behavior of a sample group. These are answers to three different questions, so the numbers cannot match.",
+    q: "What is the Korean search engine market share for Naver vs Google?",
+    a: "In StatCounter web traffic figures, Google recorded 46.81% to Naver's 43.96% in March 2026 (Korea Data Economy News) and 49.52% to Naver's 40.87% in July 2026 (seonews). Conversely, Inblog's 2026 summary reports 48.6% for Naver and 42.9% for Google, while H1 2026 Internet Trend panel data cited by a Korean blog shows 64.28% for Naver and 28.37% for Google. Because web referral tracking and local behavioral panels measure different actions, the gap between estimates can exceed 30 percentage points within the same month.",
   },
   {
-    q: "Which number should a brand planning a Korea launch look at?",
-    a: "Treat national share as background only. What matters is where customers in your category look for you. Local services still lean heavily on Naver Place and Naver AI Briefing, while categories that involve comparison and research lean more on Google and ChatGPT. Measure your own acquisition by source rather than relying on national averages.",
+    q: "Is Google bigger than Naver in Korea?",
+    a: "Google leads slightly on a monthly app basis, while Naver leads in daily active users and is 3 to 4 times ahead in daily time spent per person. July 2026 IGAWorks Mobile Index data reported by Chosun Ilbo shows Google with 47.02 million monthly active app users (the Google app is pre-installed by default on Android) compared to Naver's 46.84 million. However, the same Chosun Ilbo report notes that Naver records 26 million to 27 million daily users spending 21 to 24 minutes per person per day, versus Google's 16 million to 17 million daily users at 6 minutes per day.",
   },
   {
-    q: "Can we focus on only Naver or only Google?",
-    a: "Not right now. Naver blocks global AI crawlers in its robots.txt, so content on Naver Blog cannot be read by ChatGPT or Perplexity. In the other direction, Naver AI Briefing only draws on Naver's own index. One of our own pages ranked first on Naver AI Briefing but did not appear on ChatGPT. The two paths do not substitute for each other.",
+    q: "Naver vs Google in Korea: which platform should foreign brands use?",
+    a: "Overseas brands generally cannot choose only one platform because search paths divide by industry and AI crawlers are separated. Local categories such as restaurants, beauty, clinics, and hospitality rely heavily on Naver Place and Naver AI Briefing (which reads only Naver's index), whereas B2B and research-heavy buyers increasingly start on Google and ChatGPT (which cannot read Naver Blog posts due to Naver's robots.txt restrictions). Instead of relying on national share averages, marketers should measure their own Naver, Google, and AI traffic shares directly in GA4 Traffic Acquisition.",
   },
 ]
 
@@ -56,7 +56,7 @@ const jsonLd = {
   headline: TITLE,
   description: DESC,
   datePublished: DATE,
-  dateModified: DATE,
+  dateModified: "2026-12-03",
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
   author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
@@ -88,11 +88,7 @@ export default function Page() {
         date="September 15, 2026"
         readingMinutes={6}
       >
-        <p>
-          Depending on the study, Naver&apos;s share of search in Korea ranges from 28% to 65%. None of these estimates
-          is wrong: each one measures something different, so the useful question for a launch plan is not who is
-          number one but where your own customers look for you.
-        </p>
+        <p>{"In 2026, Naver's search market share in South Korea ranges from 40.87% to 64.28%, while Google's ranges from 28.37% to 49.52%, depending on how usage is measured. Google leads in July 2026 web traffic at 49.52% versus Naver's 40.87% (seonews, citing StatCounter) and monthly app users at 47.02 million versus 46.84 million (Chosun Ilbo, citing IGAWorks Mobile Index), whereas H1 2026 Korean panel data places Naver at 64.28% and Google at 28.37% (Korean blog report, citing Internet Trend). Because app installations, web referral tags, and local search panels track three distinct behaviors under the single label of market share, overseas marketers need to compare the underlying metrics rather than rely on one headline figure."}</p>
 
         <h2>Same market, different numbers</h2>
         <p>Here are the studies published in 2026, side by side.</p>

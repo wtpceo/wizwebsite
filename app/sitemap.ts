@@ -44,7 +44,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/en/insights/korea-press-release-distribution", priority: 0.8, changeFrequency: "monthly", lastmod: "2026-11-25" },
     { path: "/en/insights/marketing-in-korea-2026", priority: 0.8, changeFrequency: "monthly", lastmod: "2026-09-15" },
     { path: "/en/insights/naver-blocks-ai-crawlers", priority: 0.7, changeFrequency: "monthly", lastmod: "2026-09-15" },
-    { path: "/en/insights/naver-vs-google-korea", priority: 0.7, changeFrequency: "monthly", lastmod: "2026-09-15" },
+    { path: "/en/insights/naver-vs-google-korea", priority: 0.7, changeFrequency: "monthly", lastmod: "2026-12-03" },
     { path: "/en/insights/case-clinic-chatgpt", priority: 0.7, changeFrequency: "monthly", lastmod: "2026-09-15" },
     { path: "/en/insights/case-dental-llms-txt", priority: 0.7, changeFrequency: "monthly", lastmod: "2026-09-15" },
     { path: "/zh", priority: 0.9, changeFrequency: "monthly", lastmod: "2026-11-14" },

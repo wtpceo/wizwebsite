@@ -1,12 +1,13 @@
 import type { Metadata } from "next"
 import GuideArticle, { CheckItem, Callout } from "@/components/guide/GuideArticle"
 import { share } from "@/lib/share-meta"
+import GuideFaq, { faqPageJsonLd, type GuideFaqItem } from "@/components/guide/GuideFaq"
 
-const TITLE = "GEO란? 뜻부터 GEO 최적화 방법과 대행사·업체 선택까지"
+const TITLE = "GEO 뜻, 생성형 엔진 최적화(지오)란? GEO 최적화 방법 5단계"
 const DESC =
   "GEO(Generative Engine Optimization)는 ChatGPT·제미나이·네이버 AI 같은 생성형 AI가 답변에서 우리 브랜드를 인용·추천하게 만드는 작업입니다. GEO의 정확한 뜻, SEO와의 차이, 실제 최적화 방법 5단계, 우리 상태를 확인하는 진단법, 직접 할지 대행을 맡길지 판단하는 기준까지, 저희가 직접 실측하며 정리한 내용을 한 페이지에 모았습니다."
-// 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
-const META_DESC = "GEO는 ChatGPT·제미나이·네이버 AI 답변에 우리 브랜드가 인용·추천되게 하는 작업입니다. SEO와의 차이, 최적화 5단계, 진단법, 대행 선택 기준을 실측해 모았습니다."
+// 12-03 기존 글 고치기(작가 원고, Gemini): 검색 결과용 설명. 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "마케팅에서 말하는 GEO(지오) 뜻은 '생성형 엔진 최적화(Generative Engine Optimization)'입니다. ChatGPT·제미나이·네이버 AI 브리핑 답변에 우리 브랜드가 추천되게 만드는 GEO 최적화 방법 5단계를 실측 기록으로 정리했습니다."
 const DATE = "2026-08-05"
 const URL = "https://wiztheplanning.com/guide/geo"
 
@@ -29,7 +30,7 @@ const jsonLd = {
   headline: TITLE,
   description: DESC,
   datePublished: DATE,
-  dateModified: DATE,
+  dateModified: "2026-12-03",
   inLanguage: "ko",
   author: { "@id": "https://wiztheplanning.com/#organization" },
   publisher: { "@id": "https://wiztheplanning.com/#organization" },
@@ -37,52 +38,16 @@ const jsonLd = {
   about: { "@type": "Thing", name: "GEO (Generative Engine Optimization)" },
 }
 
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "GEO란 무엇인가요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "GEO는 Generative Engine Optimization(생성형 엔진 최적화)의 약자로, ChatGPT·제미나이·퍼플렉시티·네이버 AI 브리핑 같은 생성형 AI가 사용자 질문에 답할 때 우리 브랜드를 인용하거나 추천하도록 만드는 작업입니다. 검색 결과에서 순위를 올리는 SEO와 달리, AI가 만들어내는 '답변 자체'에 포함되는 것이 목표입니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "GEO와 SEO는 무엇이 다른가요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "SEO는 검색 결과 목록에서 상위에 노출되는 것이 목표이고, GEO는 AI가 생성한 답변 안에 인용되는 것이 목표입니다. 둘은 겹치지만 같지 않습니다. 실제로 저희 페이지는 네이버 AI 브리핑 1위·구글 2위였는데도 ChatGPT에는 나오지 않았습니다. 생성형 AI는 자사 도메인 최적화만으로는 부족하고, 여러 독립 출처가 공통으로 언급하는 제3자 교차 근거를 함께 봅니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "GEO 최적화는 어떻게 하나요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "다섯 단계로 진행합니다. ① AI가 우리를 어떻게 답하는지 현재 상태를 실측하고 ② AI 크롤러가 홈페이지를 읽을 수 있는지 기술 점검을 하고 ③ 홈페이지·지도·디렉토리의 정보를 하나로 통일하고 ④ 고객의 실제 질문에 답하는 콘텐츠와 구조화 데이터를 설계하고 ⑤ 매주 같은 기준으로 재측정합니다. 순서가 중요합니다. 크롤러가 막혀 있는 상태에서 콘텐츠부터 늘리는 것이 가장 흔한 실수입니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "우리 브랜드가 AI에 나오는지 어떻게 확인하나요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "고객이 실제로 쓸 법한 질문을 ChatGPT·제미나이·네이버 AI에 그대로 입력해 보고, 우리가 언급되는지·정보가 정확한지·경쟁사는 어떻게 나오는지 확인하면 됩니다. 답변은 매번 달라지므로 한 번이 아니라 여러 번 반복해 경향을 봐야 합니다. 그 전에 홈페이지가 AI 크롤러에게 열려 있는지부터 확인하는 것이 순서입니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "GEO는 직접 할 수 있나요, 대행을 맡겨야 하나요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "정보 정합성 정리, 리뷰 관리, FAQ 작성 같은 콘텐츠 영역은 직접 할 수 있습니다. 반면 크롤러 접근 점검, 구조화 데이터 설계, 색인 관리 같은 기술 영역과 매주 측정·리포팅은 손이 많이 갑니다. 대행을 검토한다면 계약 전 진단을 먼저 주는지, 노출을 보장한다고 하지 않는지, 계약 종료 후 홈페이지와 콘텐츠가 누구 소유로 남는지를 확인하세요.",
-      },
-    },
-  ],
-}
+// 12-03 기존 글 고치기(작가 원고, Gemini·팀장 사실 점검): 화면 FAQ와 FAQPage 구조화 데이터를 같은 배열로
+const FAQ: GuideFaqItem[] = [
+  { q: "마케팅에서 말하는 GEO 뜻이 무엇인가요?", a: "GEO는 Generative Engine Optimization의 줄임말로, 우리말 뜻은 '생성형 엔진 최적화'입니다. 지리(Geography)가 아니라 ChatGPT·제미나이·퍼플렉시티·네이버 AI 브리핑 같은 생성형 AI의 답변 안에 우리 브랜드가 인용되거나 추천되게 만드는 마케팅 작업을 뜻합니다." },
+  { q: "국내에서 말하는 '지오'도 같은 뜻인가요?", a: "네, 국내 마케팅 업계에서는 GEO를 영어 철자 대신 '지오'라고 읽습니다. AI 검색 환경에서 고객의 질문에 우리 회사나 가게가 답변으로 언급되도록 정보를 정돈하고 구조화하는 생성형 엔진 최적화를 가리키는 같은 말입니다." },
+  { q: "GEO란 무엇이며 왜 따로 준비해야 하나요?", a: "GEO란 AI가 쓴 문장 형태의 답변 안에 우리 브랜드가 들어가게 만드는 작업인데, 기존 검색 첫 화면에 나온다고 AI 추천으로 바로 이어지지는 않기 때문입니다. 실제로 '병원 GEO 대행' 검색에서 네이버 AI 브리핑 1위·구글 2위였던 페이지도 ChatGPT 답변에는 나오지 않았고, 네이버는 외부 AI 크롤러(GPTBot·ClaudeBot 등)를 막고 있어 자기 홈페이지를 중심으로 따로 대비해야 합니다." },
+  { q: "GEO와 SEO 차이는 무엇인가요?", a: "SEO는 검색 결과의 링크 목록에서 순위를 올리는 일이고, GEO는 AI가 작성한 답변 문장 안에 들어가는 일입니다. SEO가 키워드·링크·기술 최적화를 챙기고 순위로 결과를 확인한다면, GEO는 정보 일관성·제3자 교차 근거·구조화를 챙기고 AI에 직접 질문해 언급 여부를 확인합니다." },
+  { q: "GEO 최적화 방법은 어떤 순서로 진행하나요?", a: "현재 상태 실측, AI 크롤러 접근 점검, 홈페이지·지도·디렉토리의 정보 정합성 통일, 고객 질문 중심의 콘텐츠 제작과 Schema.org 구조화, 매주 같은 기준의 재측정까지 순서대로 5단계를 거칩니다. 상호·주소 정리나 고객 질문 기반 FAQ와 리뷰 관리는 직접 할 수 있고, 크롤러 점검과 구조화 데이터 적용 및 매주 측정은 전문가에게 맡기는 편이 낫습니다." },
+]
+
+const faqJsonLd = faqPageJsonLd(FAQ)
 
 export default function Page() {
   return (
@@ -97,10 +62,8 @@ export default function Page() {
         date="2026년 8월 5일"
       >
         <p>
-          <strong>GEO(지오)는 Generative Engine Optimization, 우리말로 &lsquo;생성형 엔진
-          최적화&rsquo;입니다.</strong> ChatGPT·제미나이·퍼플렉시티·네이버 AI 브리핑 같은 생성형
-          AI가 사용자 질문에 답할 때 <strong>우리 브랜드를 인용하거나 추천하도록 만드는 작업</strong>을
-          말합니다.
+          <strong>{"마케팅에서 말하는 GEO(지오)는 Generative Engine Optimization의 앞 글자로, 우리말 뜻은 '생성형 엔진 최적화'입니다."}</strong>
+          {" ChatGPT·제미나이·퍼플렉시티·네이버 AI 브리핑 같은 생성형 AI가 질문에 답할 때 우리 브랜드를 인용하거나 추천하게 만드는 작업을 가리킵니다. 이 글에서는 실제 측정 기록을 바탕으로 GEO의 뜻과 SEO와의 차이, 최적화 5단계, 진단법, 직접 할지 업체에 맡길지 정하는 기준까지 한 페이지에 모았습니다."}
         </p>
         <p>
           이 글은 GEO의 뜻부터 최적화 방법, 진단법, 대행 판단 기준까지 한 페이지에 정리한
@@ -324,6 +287,7 @@ export default function Page() {
           저희가 실측한 기록은 <a href="/guide">전체 가이드</a>에, 개념을 영상으로 보고 싶다면{" "}
           <a href="/theater">위즈 극장</a>에 정리해 두었습니다.
         </p>
+        <GuideFaq items={FAQ} />
       </GuideArticle>
     </>
   )

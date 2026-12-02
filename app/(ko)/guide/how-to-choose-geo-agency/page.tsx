@@ -1,18 +1,20 @@
 import type { Metadata } from "next"
 import GuideArticle, { CheckItem, Callout } from "@/components/guide/GuideArticle"
 import { share } from "@/lib/share-meta"
+import GuideFaq, { faqPageJsonLd, type GuideFaqItem } from "@/components/guide/GuideFaq"
 
 // 76자 → 53자 (검색결과 잘림 해소. 노출 315·CTR 1.6%였음)
-const TITLE =
-  "GEO 대행사 추천을 믿기 전에: 업체 고르는 법과 계약 전 7가지 질문"
+const TITLE = "GEO 대행사 고르는 법, 계약 전 물어볼 7가지 질문"
 const DESC =
   "검색에 나오는 GEO 대행사 추천 글은 대부분 업체가 직접 쓴 글입니다. 10초 만에 판별하는 법과, 견적 단계에서 업체 수준이 드러나는 7가지 질문을 GEO를 직접 측정하며 일하는 회사 기준으로 정리했습니다."
+// 12-03 기존 글 고치기(작가 원고, Gemini): 검색 결과용 설명. 화면의 소개 문장 DESC 는 그대로 둔다
+const META_DESC = "GEO 마케팅 대행사는 아직 쌓인 평판이나 표준이 없습니다. 업체가 하는 말 대신 견적 단계에서 이 7가지 질문을 던져 진짜 실력을 갖춘 곳인지 직접 판별해 보세요."
 const DATE = "2026-07-28"
 const URL = "https://wiztheplanning.com/guide/how-to-choose-geo-agency"
 
 export const metadata: Metadata = share({
   title: TITLE,
-  description: DESC,
+  description: META_DESC,
   keywords: [
     "GEO 대행사 추천", "GEO 업체 선택", "GEO 대행 업체 비교", "AI 검색 최적화 업체",
     "GEO 대행사 고르는 법", "병원 GEO 업체", "GEO 업체 추천 TOP3", "AI 노출 보장",
@@ -20,7 +22,7 @@ export const metadata: Metadata = share({
   ],
   alternates: { canonical: "/guide/how-to-choose-geo-agency" },
   openGraph: {
-    images: ["/covers/how-to-choose-geo-agency.jpg"], title: TITLE, description: DESC, url: URL, type: "article",
+    images: ["/covers/how-to-choose-geo-agency.jpg"], title: TITLE, description: META_DESC, url: URL, type: "article",
   },
 })
 
@@ -30,43 +32,22 @@ const jsonLd = {
   headline: TITLE,
   description: DESC,
   datePublished: DATE,
-  dateModified: DATE,
+  dateModified: "2026-12-03",
   inLanguage: "ko",
   author: { "@id": "https://wiztheplanning.com/#organization" },
   publisher: { "@id": "https://wiztheplanning.com/#organization" },
   mainEntityOfPage: URL,
 }
 
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "GEO 대행사는 어떤 기준으로 골라야 하나요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "계약 전에 7가지를 확인하세요. ① 계약 전에 현재 상태 진단을 먼저 주는가 ② '노출 보장'을 약속하지 않는가(보장 약속은 위험 신호) ③ 매월 어떤 숫자를 보고하는가(질문별·엔진별 언급 여부) ④ 홈페이지와 콘텐츠 소유권이 계약 종료 후 누구에게 남는가 ⑤ 크롤러 접근·구조화 데이터 같은 기술 작업을 직접 하는가 ⑥ (병원이라면) 의료광고법 검수 체계가 있는가 ⑦ 그 업체를 추천하는 글이 업체 자신의 도메인에 올라간 자기 광고는 아닌가.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "'AI 노출 보장'을 약속하는 GEO 업체는 믿어도 되나요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "주의가 필요합니다. AI 답변은 엔진·시점·질문 방식에 따라 매번 달라지기 때문에 노출을 보장하는 것은 구조적으로 불가능합니다. 경험 있는 업체일수록 보장 대신 측정을 제시합니다. 시작 전 현재 상태를 실측하고, 매월 같은 기준으로 재측정해 변화를 숫자로 보고하는 방식입니다.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "'GEO 업체 추천 TOP3' 같은 글은 믿어도 되나요?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "글이 올라간 도메인부터 확인하세요. 주소창의 도메인이 그 글에서 1위로 추천된 업체의 도메인과 같다면, 그것은 제3자의 비교가 아니라 업체가 직접 쓴 자기 광고입니다. 작성자가 'OO 리서치팀'처럼 표기돼 있어도 도메인이 진실을 말해줍니다. 2026년 7월 기준 실제로 GEO 대행 관련 검색 상위에는 이런 자작 추천 글이 다수 있었습니다.",
-      },
-    },
-  ],
-}
+// 12-03 기존 글 고치기(작가 원고, Gemini·팀장 사실 점검): 화면 FAQ와 FAQPage 구조화 데이터를 같은 배열로
+const FAQ: GuideFaqItem[] = [
+  { q: "AI 검색 상위 노출을 약속하는 GEO 마케팅 대행사와 계약해도 될까요?", a: "AI 답변은 검색 엔진, 질문 시점, 묻는 방식에 따라 매번 달라지므로 누구도 노출을 약속할 수 없습니다. 저희 페이지 역시 네이버 AI 1위, 구글 2위에 나오지만 ChatGPT에는 나오지 않았던 것처럼, 노출을 약속하는 곳은 위험 신호로 보고 질문별·엔진별 측정을 제시하는 곳을 신뢰해야 합니다." },
+  { q: "GEO 대행사와 계약이 끝나면 그동안 만든 콘텐츠는 어떻게 되나요?", a: "대행사 소유 채널에만 콘텐츠를 올리는 구조라면 계약을 끊는 순간 그동안 쌓은 자산이 모두 사라집니다. AI가 신뢰를 판단하는 핵심 자산은 고객 소유의 홈페이지여야 하므로, 계약 종료 후 홈페이지와 콘텐츠 소유권이 누구에게 남는지 미리 확인해야 합니다." },
+  { q: "홈페이지 기술 작업이나 병원 의료광고법 검수도 대행사가 직접 하나요?", a: "크롤러 접근 점검, 구조화 데이터(Schema.org), 색인 같은 기술 작업을 외주 없이 직접 처리하는지 물어봐야 합니다. 특히 병원이라면 의료광고법 검수를 누가 어떻게 진행하는지 계약 전에 확인하는 것이 필수입니다." },
+  { q: "검색하면 나오는 GEO 대행사 순위 글을 보고 업체를 골라도 될까요?", a: "업체를 소개한 글이 사실은 그 업체가 자기 도메인에 올린 자기 광고는 아닌지 확인해 봐야 합니다. 실제 검색 상위에 나오는 글 9개를 직접 열어보고 작성자와 도메인을 검증한 기록을 별도 글로 정리해 두었습니다.", link: { href: "/guide/geo-agency-recommendation-check", text: "작성자와 도메인을 검증한 기록" } },
+]
+
+const faqJsonLd = faqPageJsonLd(FAQ)
 
 export default function Page() {
   return (
@@ -81,11 +62,8 @@ export default function Page() {
         date="2026년 7월 28일"
       >
         <p>
-          GEO 대행을 알아보기 시작하면 이상한 경험을 하게 됩니다. 검색하면 &ldquo;업체 추천
-          TOP3&rdquo; 글이 쏟아지고, 상담을 받으면 &ldquo;AI 노출 보장&rdquo;을 약속하는 곳이
-          나타납니다. GEO는 새 시장이라 표준도, 축적된 평판도 아직 없습니다.{" "}
-          <strong>그래서 업체가 하는 말이 아니라, 업체에게 던지는 질문으로 수준을 확인해야
-          합니다.</strong> 견적 단계에서 아래 7가지를 물어보면 대부분 판별됩니다.
+          <strong>{"GEO는 새로운 시장이라 업계 표준도, 검증된 평판도 아직 쌓이지 않았습니다."}</strong>
+          {" 그래서 업체가 내세우는 홍보 문구가 아니라, 우리가 업체에게 던지는 질문으로 실력을 판별해야 합니다. 계약서에 도장을 찍기 전, 견적 단계에서 아래 7가지만 물어보면 GEO 마케팅 대행사의 수준을 대부분 판별할 수 있습니다."}
         </p>
 
         <h2>질문 ① &ldquo;계약 전에 우리 현재 상태를 진단해서 보여주시나요?&rdquo;</h2>
@@ -213,6 +191,7 @@ export default function Page() {
           실제 검색 결과에서 추천 글이 누구 손에서 나왔는지는{" "}
           <a href="/guide/geo-agency-recommendation-check">추천 글 9개를 검증한 기록</a>에 정리했습니다.
         </p>
+        <GuideFaq items={FAQ} />
       </GuideArticle>
     </>
   )
