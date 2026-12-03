@@ -14,6 +14,14 @@ export type EnInsight = {
 
 export const EN_INSIGHTS: EnInsight[] = [
   {
+    href: "/en/insights/naver-reviews",
+    kicker: "Korea market guide",
+    title: "Naver Reviews: Rules and Limits for Brands",
+    desc: "Businesses cannot delete or handpick Naver reviews on their listing. Learn how visitor, blog, keyword, and star reviews work on Naver Map, what SmartPlace owners are allowed to manage, and which agency practices can get your entire review tab hidden.",
+    date: "2026-12-03",
+    cover: "/covers/en-naver-reviews.jpg",
+  },
+  {
     href: "/en/insights/naver-place",
     kicker: "Korea market guide",
     title: "Naver Place: Registration & Management Guide",

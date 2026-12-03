@@ -115,7 +115,7 @@ export default function Page() {
         </ol>
         <h3>{"3. Naver reviews and Naver Place reservation tools"}</h3>
         <ol>
-          <li><strong>{"Monthly visitor reviews:"}</strong>{" Check whether new Naver reviews (also seen by users as Naver Map reviews) are being posted this month. Ongoing recency matters more than a large archive of old reviews."}</li>
+          <li><strong>{"Monthly visitor reviews:"}</strong>{" Check whether new "}<a href="/en/insights/naver-reviews">{"Naver reviews"}</a>{" (also seen by users as Naver Map reviews) are being posted this month. Ongoing recency matters more than a large archive of old reviews."}</li>
           <li><strong>{"Owner replies to reviews:"}</strong>{" Reply consistently to visitor feedback, paying close attention to lower-rated reviews where prospective visitors read how management responds."}</li>
           <li><strong>{"Naver Place reservation and messaging:"}</strong>{" Connect Naver Booking (often searched as Naver Place reservation) and Naver TalkTalk chat if your venue takes appointments, room bookings, showroom visits, or table reservations."}</li>
         </ol>
