@@ -5,6 +5,7 @@ import { readAttribution } from "@/lib/attribution"
 import { trackContactSubmit } from "@/lib/analytics"
 import { INTEREST } from "./content"
 import { useFormGuard } from "@/components/forms/FormGuard"
+import { isPhoneOk } from "@/lib/phone-check"
 
 // 홈 문의 컷(44)·소개 쪽 문의 칸 — 회사명·연락처·회사 이메일(선택, 11-05)·관심분야. 보내는 곳은 다른 폼과 같은 /api/contact(Resend → 대표 메일).
 // /contact 쪽 긴 폼은 SfInquiryForm(11-06)
@@ -41,7 +42,8 @@ export default function SfContactForm({ initial = [], source = "home_shortform",
     e.preventDefault()
     setErr("")
     if (!company.trim()) return setErr("회사명을 적어 주세요.")
-    if (phone.replace(/\D/g, "").length < 9) return setErr("연락받을 번호를 적어 주세요.")
+    if (!phone.trim()) return setErr("연락받을 번호를 적어 주세요.")
+    if (!isPhoneOk(phone, false)) return setErr("연락처 형식을 확인해 주세요 (예: 010-0000-0000, 1670-0000)")
     if (email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return setErr("이메일 주소를 다시 확인해 주세요.")
     if (!agree) return setErr("개인정보 수집·이용에 동의해 주세요.")
     setStatus("sending")

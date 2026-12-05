@@ -4,6 +4,7 @@ import { readAttribution } from "@/lib/attribution"
 import { trackContactSubmit } from "@/lib/analytics"
 import { CONTACT } from "./content"
 import { useFormGuard } from "@/components/forms/FormGuard"
+import { isPhoneOk } from "@/lib/phone-check"
 
 /**
  * 퍼포먼스 쪽 데스크톱 하단 고정 바. 11-07 대표 「착한전수처럼」: 어느 화면에서든 전화번호와 짧은 폼이 보이고 바로 보낸다.
@@ -24,7 +25,8 @@ export default function PerfBar() {
     e.preventDefault()
     setErr("")
     if (!company.trim()) return setErr("회사명을 적어 주세요.")
-    if (phone.replace(/\D/g, "").length < 9) return setErr("연락받을 번호를 적어 주세요.")
+    if (!phone.trim()) return setErr("연락받을 번호를 적어 주세요.")
+    if (!isPhoneOk(phone, false)) return setErr("연락처 형식을 확인해 주세요 (예: 010-0000-0000, 1670-0000)")
     if (!agree) return setErr("개인정보 수집·이용에 동의해 주세요.")
     setStatus("sending")
     try {

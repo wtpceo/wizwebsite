@@ -5,6 +5,7 @@ import { readAttribution } from "@/lib/attribution"
 import { trackContactSubmit } from "@/lib/analytics"
 import { CONTACT, INTEREST } from "./content"
 import { useFormGuard } from "@/components/forms/FormGuard"
+import { isPhoneOk } from "@/lib/phone-check"
 
 // /contact 긴 폼(사장님 11-06 「로그통 문의 쪽 그대로」) — 칸 이름·순서·필수 표시를 그쪽에 맞췄다. 개인정보 동의만 우리가 더한다.
 // 보내는 곳은 다른 폼과 같은 /api/contact(Resend → 대표 메일). /contact?svc=search 로 오면 그 서비스가 골라져 있다.
@@ -75,7 +76,8 @@ export default function SfInquiryForm() {
     if (!org) return fail("org", "문의하시는 곳을 골라 주세요.")
     if (!site.trim()) return fail("site", "URL이나 검색 키워드를 입력해 주세요.")
     if (!company.trim()) return fail("company", "회사명을 입력해 주세요.")
-    if (phone.replace(/\D/g, "").length < 9) return fail("phone", "연락처를 입력해 주세요.")
+    if (!phone.trim()) return fail("phone", "연락처를 입력해 주세요.")
+    if (!isPhoneOk(phone, false)) return fail("phone", "연락처 형식을 확인해 주세요 (예: 010-0000-0000, 1670-0000)")
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return fail("email", "이메일 주소를 확인해 주세요.")
     if (!person.trim()) return fail("person", "담당자명을 입력해 주세요.")
     if (!note.trim()) return fail("note", "문의 내용을 입력해 주세요.")
