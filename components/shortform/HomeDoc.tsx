@@ -291,7 +291,7 @@ export default function HomeDoc() {
                     <div>
                       <small>SINGLE POINT OF CONTACT</small>
                       <b>1:1 전담 AE</b>
-                      <span>캠페인 통합 설계 · 부서 조율 · 주간 성과 보고</span>
+                      <span>캠페인 통합 설계 · 부서 조율 · 매주 측정, 매월 보고</span>
                     </div>
                   </div>
 

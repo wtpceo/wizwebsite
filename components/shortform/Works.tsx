@@ -107,18 +107,18 @@ export const WORKS: Record<string, Works> = {
     ],
   },
   enterprise: {
-    q: "주간 통합 리포트 구성",
+    q: "통합 리포트 구성",
     lead: "첫 장에 KPI 4가지를 요약하고 뒤에서 AI 엔진과 출처별 세부 데이터를 분석합니다. 임원 보고에 바로 쓸 수 있게 만듭니다.",
     tag: "실제 리포트 화면",
     items: [
-      { img: "/report/business-report-summary.jpg", w: 1200, h: 1221, cap: "첫 장: 주간 KPI 4대 지표 요약" },
+      { img: "/report/business-report-summary.jpg", w: 1200, h: 1221, cap: "첫 장: KPI 4대 지표 요약" },
       { img: "/report/business-report-engines.jpg", w: 1200, h: 1077, cap: "AI 엔진별 출처 인용과 본문 언급" },
       { img: REP(9), w: 1600, h: 534, cap: "AI 답변 근거 출처 유형 분포", wide: true },
     ],
   },
   team: {
     q: "전담 AE 정기 리포트",
-    lead: "주간 성과, 사전 진단, 엔터프라이즈 통합 리포트까지 전담 AE가 직접 쓰고 만나서 보고합니다.",
+    lead: "월간 성과, 사전 진단, 엔터프라이즈 통합 리포트까지 전담 AE가 직접 쓰고 만나서 보고합니다.",
     tag: "실제 리포트 · 고객사명 가림",
     items: [
       { img: REP(1), w: 1600, h: 396, cap: "AI 검색 진단: 엔진별 언급 비율", wide: true },

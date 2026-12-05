@@ -1,7 +1,7 @@
 "use client"
 import { useState } from "react"
 import { readAttribution } from "@/lib/attribution"
-import { trackContactSubmit } from "@/lib/analytics"
+import { trackContactSubmit, trackFormError } from "@/lib/analytics"
 import { CONTACT } from "./content"
 import { useFormGuard } from "@/components/forms/FormGuard"
 import { isPhoneOk } from "@/lib/phone-check"
@@ -24,10 +24,14 @@ export default function PerfBar() {
   async function submit(e: React.FormEvent) {
     e.preventDefault()
     setErr("")
-    if (!company.trim()) return setErr("회사명을 적어 주세요.")
-    if (!phone.trim()) return setErr("연락받을 번호를 적어 주세요.")
-    if (!isPhoneOk(phone, false)) return setErr("연락처 형식을 확인해 주세요 (예: 010-0000-0000, 1670-0000)")
-    if (!agree) return setErr("개인정보 수집·이용에 동의해 주세요.")
+    const bad = (field: string, reason: "empty" | "format", msg: string) => {
+      trackFormError("perf_bar", field, reason)
+      setErr(msg)
+    }
+    if (!company.trim()) return bad("company", "empty", "회사명을 적어 주세요.")
+    if (!phone.trim()) return bad("phone", "empty", "연락받을 번호를 적어 주세요.")
+    if (!isPhoneOk(phone, false)) return bad("phone", "format", "연락처 형식을 확인해 주세요 (예: 010-0000-0000, 1670-0000)")
+    if (!agree) return bad("agree", "empty", "개인정보 수집·이용에 동의해 주세요.")
     setStatus("sending")
     try {
       const res = await fetch("/api/contact", {

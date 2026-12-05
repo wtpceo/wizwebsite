@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react"
 import { readAttribution } from "@/lib/attribution"
-import { trackContactSubmit } from "@/lib/analytics"
+import { trackContactSubmit, trackFormError } from "@/lib/analytics"
 import { CONTACT, INTEREST } from "./content"
 import { useFormGuard } from "@/components/forms/FormGuard"
 import { isPhoneOk } from "@/lib/phone-check"
@@ -68,7 +68,8 @@ export default function SfInquiryForm() {
     setErr("")
     setBad("")
     // 막힌 칸으로 바로 옮기고, 안내도 그 칸 바로 아래에 띄운다
-    const fail = (k: Field, msg: string) => {
+    const fail = (k: Field, msg: string, reason: "empty" | "format" = "empty") => {
+      trackFormError("contact", k, reason)
       setBad(k)
       setErr(msg)
       document.getElementById(`iq-${k}`)?.focus()
@@ -77,11 +78,14 @@ export default function SfInquiryForm() {
     if (!site.trim()) return fail("site", "URL이나 검색 키워드를 입력해 주세요.")
     if (!company.trim()) return fail("company", "회사명을 입력해 주세요.")
     if (!phone.trim()) return fail("phone", "연락처를 입력해 주세요.")
-    if (!isPhoneOk(phone, false)) return fail("phone", "연락처 형식을 확인해 주세요 (예: 010-0000-0000, 1670-0000)")
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return fail("email", "이메일 주소를 확인해 주세요.")
+    if (!isPhoneOk(phone, false)) return fail("phone", "연락처 형식을 확인해 주세요 (예: 010-0000-0000, 1670-0000)", "format")
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return fail("email", "이메일 주소를 확인해 주세요.", email.trim() ? "format" : "empty")
     if (!person.trim()) return fail("person", "담당자명을 입력해 주세요.")
     if (!note.trim()) return fail("note", "문의 내용을 입력해 주세요.")
-    if (!agree) return setErr("개인정보 수집·이용에 동의해 주세요.")
+    if (!agree) {
+      trackFormError("contact", "agree", "empty")
+      return setErr("개인정보 수집·이용에 동의해 주세요.")
+    }
     setStatus("sending")
     const names = INTEREST.filter(([k]) => picked.includes(k)).map(([, n]) => n)
     try {

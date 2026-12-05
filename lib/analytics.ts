@@ -53,6 +53,15 @@ function fbEvent(eventName: string, params: EventParams = {}, standard = false) 
   }
 }
 
+/**
+ * 폼 입력 오류. 어느 폼의 어느 칸에서 막혔는지만 GA4로 보낸다(입력한 값은 보내지 않는다).
+ * 12-05 측정·분석 추천: 11/27 홈 폼 시작 1건이 제출 없이 떠난 원인을 찾을 수 있게.
+ * Meta 픽셀에는 보내지 않는다(광고 최적화 신호를 흩뜨리지 않기 위해).
+ */
+export function trackFormError(form: string, field: string, reason: "empty" | "format") {
+  gaEvent("form_error", { form, field, reason })
+}
+
 /** 범용 이벤트 — GA4 + Meta 커스텀 이벤트로 함께 전송 */
 export function trackEvent(eventName: string, params: EventParams = {}) {
   gaEvent(eventName, params)
