@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { SERVICES, CHAPTERS, CONTACT } from "./content"
 import { Icon } from "./icons"
+import { WizWordmark } from "./WizWordmark"
 
 // 홈(숏폼형)과 새 쪽(서비스·업종별·전문 인력·회사소개)이 같이 쓰는 머리글·메뉴·바닥글·아래 바.
 // home = 장 막대와 「NN / 46」이 붙고 컷 바탕색을 따라 글자색이 바뀐다. doc = 흰 바탕 고정 머리글.
@@ -21,8 +22,8 @@ export function SfHeader({ home = false, cta = DEFAULT_CTA }: { home?: boolean; 
         <span className="sfh-ko" aria-hidden="true">
           {/* 대표 「위즈더플래닝 옆에 어울리는 로고 하나」: 새로 만들지 않고 파비콘으로 쓰는 회사 심벌(파란 바탕 W)을 붙인다 */}
           <img className="sfh-ko-mark" src="/favicon.svg" alt="" width={30} height={30} />
-          위즈더플래닝
-          <i />
+          {/* 12-05 대표: 위의 ㅣ를 지팡이로, 지팡이 끝 궤적이 마침표에 떨어지는 로고(시안 C). 글자·점이 한 그림에 들어 있어 <i> 점은 뺐다 */}
+          <WizWordmark />
         </span>
       </Link>
       <nav className="sfh-nav" aria-label="주 메뉴">

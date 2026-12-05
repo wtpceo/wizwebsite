@@ -6244,3 +6244,13 @@ html.sf-anim .sf .rv.on :is(.cw-prod figure, .cw-proc-g figure, .hm2-fig, .hm-sv
 .sf.intl:lang(zh-Hans) .hm2-hero.hm2-white h1.intl-h1 { word-break: normal; line-break: strict; }
 .sf.intl:lang(zh-Hans) .hm2-hero.hm2-white h1.intl-h1 .intl-h1-b { max-width: 100%; }
 .sf.intl:lang(zh-Hans) .dp-sec h2, .sf.intl:lang(zh-Hans) .px-faq h2, .sf.intl:lang(zh-Hans) .dp-ct h2 { word-break: normal; }
+
+/* 12-05 대표 「시안 C 궤적 괜찮다 이걸로 적용하자」: 한글 로고를 글자 그림(WizWordmark)으로.
+   위의 ㅣ = 지팡이, 지팡이 끝에서 나간 궤적이 마침표에 떨어진다. 높이는 글자 크기(em)를 따라가서 PC 25px·모바일 20px 규칙이 그대로 먹는다.
+   그림 1299 단위 중 글자 몸통 가운데(351.5)가 머리글 가운데에 오도록 위로 0.264em 올린다.
+   지팡이 끝·궤적·점 색(--ko-acc)은 예전 원 마침표 색 규칙을 그대로 따른다. */
+.sf .sfh-ko .sfh-wm { display: block; height: 1.4433em; width: auto; position: relative; top: -.2644em; overflow: visible; flex: none; }
+.sf .sfh-ko .sfh-wm .wm-ink { fill: currentColor; }
+.sf .sfh-ko .sfh-wm .wm-acc { fill: var(--ko-acc, #0055FF); }
+.sf .sfh-doc { --ko-acc: var(--ko-dot, #0055FF); }
+.sf:has(.aw2) .sfh-doc { --ko-acc: #6FA4FF; }
