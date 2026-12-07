@@ -9,5 +9,5 @@
 export const MAIL_FROM =
   process.env.RESEND_FROM || "위즈더플래닝 <noreply@wiztheplanning.com>"
 
-/** 관리자 알림 수신함 */
-export const ADMIN_EMAILS = ["ceo@wiztheplanning.com"]
+/** 관리자 알림 수신함. 12/7 대표: 회사 메일 wiz@ 로 받고, 대표 메일로도 계속 받는다 */
+export const ADMIN_EMAILS = ["wiz@wiztheplanning.com", "ceo@wiztheplanning.com"]
