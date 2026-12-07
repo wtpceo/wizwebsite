@@ -231,6 +231,8 @@ export default function Page() {
         <p>
           저희가 GEO 서비스로 무엇을 재고 어디를 고치는지, 비용은 얼마부터인지는{" "}
           <a href="/guide/geo-optimization-service">GEO 최적화 서비스 안내</a>에 순서대로 적어 두었습니다.
+          기존 검색(SEO)과 AI 답변(GEO)을 나누지 않고 한 팀이 함께 설계하고 관리하는 구체적인 실무 방식은{" "}
+          <a href="/services/search">위즈더플래닝의 SEO·GEO 대행</a>에서 살펴보실 수 있습니다.
         </p>
 
         <h2>GEO는 어뷰징이 아닙니다</h2>

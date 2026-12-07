@@ -192,6 +192,10 @@ export default function Page() {
             </tbody>
           </table>
         </div>
+        <p>
+          이 가운데 초기 측정부터 실무 실행과 정기 보고까지 전 과정을 맡기셨을 때 제공받는 세부 과업은{" "}
+          <a href="/services/search">전담형 AI 검색 최적화 서비스</a>에 정리해 두었습니다.
+        </p>
         <Callout>
           <strong>&ldquo;몇 개월 안에 반드시 노출된다&rdquo;고 단정하는 곳은 근거를
           확인하세요.</strong> AI 답변은 같은 질문에도 결과가 달라지기 때문에 특정 기간 보장이

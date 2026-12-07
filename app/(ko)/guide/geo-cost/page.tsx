@@ -275,7 +275,9 @@ export default function Page() {
         </p>
         <p>
           직접 진행할지 맡길지 먼저 정하고 싶으시면{" "}
-          <a href="/guide/geo-diy-or-agency">직접 할까 대행 맡길까</a>에 판단 기준을 정리했습니다.
+          <a href="/guide/geo-diy-or-agency">직접 할까 대행 맡길까</a>에 판단 기준을 정리했습니다. 맞춤 견적을
+          문의하시기 전에 필요한 실무 항목부터 가늠해 보시려면{" "}
+          <a href="/services/search">AI 검색 최적화(GEO) 대행 범위</a>를 먼저 확인해 보시기 바랍니다.
         </p>
         <p>
           무엇에 돈을 쓰는 것인지부터 보시려면{" "}
