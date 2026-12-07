@@ -2,7 +2,7 @@ import type { Metadata } from "next"
 import EnArticle, { CheckItem, Callout } from "@/components/en/EnArticle"
 import { share } from "@/lib/share-meta"
 
-const TITLE = "Marketing in Korea 2026: Naver, Google and AI Search"
+const TITLE = "Marketing in Korea 2026: Naver, Google, AI Search"
 const DESC =
   "Korea is not a Google-only market, and it is not a Naver-only market either. How Naver, Google and AI assistants split discovery in Korea as of 2026, why share numbers disagree, and what a foreign brand should set up first."
 // 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
@@ -13,7 +13,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/geo.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: META_DESC,
   alternates: { canonical: PATH, languages: { en: URL } },
   openGraph: { title: TITLE, description: META_DESC, url: URL, images: [COVER], type: "article", locale: "en_US" },
@@ -80,8 +80,8 @@ const jsonLd = {
   dateModified: DATE,
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 
@@ -320,7 +320,7 @@ export default function Page() {
 
         <h2>Where to start</h2>
         <p>
-          WizThePlanning is a Seoul-based marketing agency operating since 2016, working across AI
+          WIZ THE PLANNING is a Seoul-based marketing agency operating since 2016, working across AI
           search optimization, SEO, Naver marketing, Meta and Google ads, content and websites. If you are planning a Korean
           launch, our <a href="/en/korea-market-entry">Korea market entry service</a> lays out how we set up both discovery
           paths. To see how your brand currently shows up on Naver, Google and AI assistants in Korea,{" "}

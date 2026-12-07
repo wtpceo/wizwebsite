@@ -16,7 +16,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/en-korea-press-release-distribution.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: META_DESC,
   alternates: {
     canonical: PATH,
@@ -49,8 +49,8 @@ const jsonLd = {
   dateModified: DATE,
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 
@@ -91,7 +91,7 @@ export default function Page() {
         <h3>{"Paid bylined articles and ad labels"}</h3>
         <p>{"Articles placed in outlets available through our distribution partners are mostly paid bylined articles. Whether an advertising disclosure label is attached to the article depends entirely on the individual outlet's policy; some outlets include a label, while others do not. Neither outcome can be promised in advance."}</p>
         <h3>{"Outlets available through distribution networks"}</h3>
-        <p>{"WizThePlanning does not hold direct one-on-one partnerships with individual newspapers. Instead, we work through domestic distribution partners to place articles across approximately 140 Korean media outlets, and the exact list of available outlets changes with each order."}</p>
+        <p>{"WIZ THE PLANNING does not hold direct one-on-one partnerships with individual newspapers. Instead, we work through domestic distribution partners to place articles across approximately 140 Korean media outlets, and the exact list of available outlets changes with each order."}</p>
         <p>{"Depending on availability at the time of your campaign, categories include:"}</p>
         <ul className="list-disc pl-6">
           <li>{"General daily newspapers"}</li>
@@ -112,7 +112,7 @@ export default function Page() {
           <li><strong>{"No edits or deletions after publication:"}</strong>{" Once an article goes live, it cannot be modified or taken down. This makes the pre-publication draft review the most important step in the entire workflow."}</li>
         </ul>
         <h2>{"How a Korean PR agency handles your release from brief to report"}</h2>
-        <p>{"When you work with a Korean PR agency or marketing team like WizThePlanning, the workflow is structured to protect accuracy across the language barrier."}</p>
+        <p>{"When you work with a Korean PR agency or marketing team like WIZ THE PLANNING, the workflow is structured to protect accuracy across the language barrier."}</p>
         <ol>
           <li><strong>{"Source review and Korean drafting:"}</strong>{" You send us your English press release and supporting materials. Our Seoul team rewrites the content into a proper Korean news article format using only verified facts."}</li>
           <li><strong>{"Client approval:"}</strong>{" We send the Korean draft for your confirmation. Because published articles are permanent, nothing moves forward until you sign off on the manuscript."}</li>
@@ -136,7 +136,7 @@ export default function Page() {
           <li>{"Does the outlet require an exclusive release, or can we distribute to multiple outlets?"}</li>
           <li>{"How will we review and approve the Korean draft before it goes out?"}</li>
         </ul>
-        <p>{"Founded in Seoul in 2016, WizThePlanning has worked with over 7,000 Korean advertisers, and we keep all client names confidential unless given explicit permission. Our Seoul team writes the Korean articles and handles manuscript confirmation with clients, while a dedicated 1:1 account executive communicates with you in English via email and calls."}</p>
+        <p>{"Founded in Seoul in 2016, WIZ THE PLANNING has worked with over 7,000 Korean advertisers, and we keep all client names confidential unless given explicit permission. Our Seoul team writes the Korean articles and handles manuscript confirmation with clients, while a dedicated 1:1 account executive communicates with you in English via email and calls."}</p>
 
         <h2>Frequently asked questions</h2>
         <div className="mt-6 space-y-4">

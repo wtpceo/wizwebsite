@@ -14,7 +14,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/en-naver-seo-guide.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: DESC,
   alternates: {
     canonical: PATH,
@@ -46,8 +46,8 @@ const jsonLd = {
   dateModified: DATE,
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 
@@ -88,7 +88,7 @@ export default function Page() {
         <h3>{"Registering your domain on Naver Search Advisor"}</h3>
         <p>{"To register your site on Naver and request crawling for new pages, you use "}<a href="https://searchadvisor.naver.com" target="_blank" rel="noopener noreferrer">{"Naver Search Advisor"}</a>{". This is Naver's webmaster tool for registering external domains and requesting indexing for new pages. We use Naver Search Advisor to request crawling for new pages on our own corporate site."}</p>
         <h3>{"Writing a business Naver Blog that holds its visibility"}</h3>
-        <p>{"At WizThePlanning, we start by reviewing a client's existing content and brand tone. We then select target keywords by grouping Naver Blog queries together with Naver Map and AI search terms. Based on an agreed monthly volume, we plan and publish the articles. If a client lacks local visual assets, our in-house photography team shoots original photos for the posts. If the business operates a physical store or office, we manage their "}<a href="/en/insights/naver-place">{"Naver Place listing"}</a>{" alongside the blog."}</p>
+        <p>{"At WIZ THE PLANNING, we start by reviewing a client's existing content and brand tone. We then select target keywords by grouping Naver Blog queries together with Naver Map and AI search terms. Based on an agreed monthly volume, we plan and publish the articles. If a client lacks local visual assets, our in-house photography team shoots original photos for the posts. If the business operates a physical store or office, we manage their "}<a href="/en/insights/naver-place">{"Naver Place listing"}</a>{" alongside the blog."}</p>
         <p>{"How the articles are written determines whether they last. Posts built by stuffing and repeating keywords easily drop out of search results. Instead, articles must contain real operational details and answers to the questions customers actually ask."}</p>
         <p>{"Consider a six-year-old local store we worked with. Their previously visible blog posts began disappearing from search results. The problem was not their overall blog score, but an outdated writing structure that repeated target keywords endlessly. After we rewrote their content around real operational cases and frequently asked customer questions, the brand's blog reached the #1 spot for their \"region + category\" query and became the second cited source in Naver AI Briefing. It is important to note that rewriting articles alone did not create this outcome; it was supported by six years of operational history, accurate Naver Place data, and steady visitor reviews."}</p>
         <h2>{"Realistic timelines and what determines Naver SEO costs"}</h2>
@@ -114,7 +114,7 @@ export default function Page() {
           <li><strong>{"What does your monthly report include?"}</strong>{" Ensure you will receive search result screenshots for target keywords, not just links to published blog posts."}</li>
           <li><strong>{"How do you source content and photos?"}</strong>{" Confirm that articles are written around real operational facts and customer FAQs, and ask if they have internal photography capabilities if you need local visuals."}</li>
           <li><strong>{"How do you handle websites alongside Naver Blog?"}</strong>{" Check that they register your domain via Naver Search Advisor and address external AI visibility, rather than locking all your Korean content inside Naver."}</li>
-          <li><strong>{"Who handles the Korean execution and English communication?"}</strong>{" At WizThePlanning, founded in Seoul in 2016 with experience across more than 7,000 Korean advertisers, a dedicated 1:1 account executive manages your project. Our Seoul team handles all Korean writing and execution, while working with your team in English via email and calls. (We never disclose client names without permission.)"}</li>
+          <li><strong>{"Who handles the Korean execution and English communication?"}</strong>{" At WIZ THE PLANNING, founded in Seoul in 2016 with experience across more than 7,000 Korean advertisers, a dedicated 1:1 account executive manages your project. Our Seoul team handles all Korean writing and execution, while working with your team in English via email and calls. (We never disclose client names without permission.)"}</li>
         </ol>
 
         <h2>Frequently asked questions</h2>

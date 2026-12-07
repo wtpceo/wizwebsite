@@ -16,7 +16,7 @@ const URL = "https://wiztheplanning.com/en/how-we-measure"
 const PUBLISHED = "2026-09-15"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: META_DESC,
   alternates: {
     canonical: PATH,
@@ -35,7 +35,7 @@ export const metadata: Metadata = share({
 const SCREENS = [
   {
     src: "/tools/realgeo-dashboard.jpg",
-    alt: "WizThePlanning AI search monitoring dashboard, measured October 19, 2026: overall score 16/100, AI citation exposure rate 20%, web health 100, citations by engine",
+    alt: "WIZ THE PLANNING AI search monitoring dashboard, measured October 19, 2026: overall score 16/100, AI citation exposure rate 20%, web health 100, citations by engine",
     // The Oct 19 capture is cropped (side menu, notice bar and comparison row removed), so its ratio differs from the other five
     w: 1546,
     h: 672,
@@ -78,7 +78,7 @@ const METRICS = [
   {
     icon: BarChart3,
     title: "Unbranded questions are the headline metric",
-    body: "Ask an AI \"What do you think of WizThePlanning?\" and of course it answers. So our headline metric, category share, counts only questions that do not name the brand. Brand questions are checked separately and used only for alerts.",
+    body: "Ask an AI \"What do you think of WIZ THE PLANNING?\" and of course it answers. So our headline metric, category share, counts only questions that do not name the brand. Brand questions are checked separately and used only for alerts.",
   },
   {
     icon: ListChecks,
@@ -137,7 +137,7 @@ const FAQ = [
   },
   {
     q: "Do you sell the tool?",
-    a: "No. WizThePlanning built it for managing client work and uses it only in-house. This page is not a sales pitch for software. It shows the evidence we work from.",
+    a: "No. WIZ THE PLANNING built it for managing client work and uses it only in-house. This page is not a sales pitch for software. It shows the evidence we work from.",
   },
   {
     q: "Which AI engines do you measure, and how often?",
@@ -158,7 +158,7 @@ const webPageJsonLd = {
   datePublished: PUBLISHED,
   dateModified: "2026-10-29",
   inLanguage: "en",
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   primaryImageOfPage: "https://wiztheplanning.com/tools/realgeo-dashboard.jpg",
 }
 
@@ -220,7 +220,7 @@ export default function Page() {
             Six screens, captured in September and October 2026
           </h2>
           <p className="mt-3 max-w-2xl text-base text-gray-600">
-            The account being measured is WizThePlanning itself. Client screens belong to clients, so we do not publish
+            The account being measured is WIZ THE PLANNING itself. Client screens belong to clients, so we do not publish
             them.
           </p>
           <p className="mt-2 text-sm text-gray-500">Screens are from our Korean-language dashboard.</p>

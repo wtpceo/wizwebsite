@@ -14,7 +14,7 @@ const DESC =
 const META_DESC = "Launching in Korea? We set up your Korean website, Naver presence & paid ads, and measure weekly mentions on Naver AI, ChatGPT, Gemini, and Perplexity."
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: META_DESC,
   alternates: { canonical: PATH, languages: { en: `${EN_BASE}${PATH}` } },
   openGraph: { title: TITLE, description: META_DESC, url: `${EN_BASE}${PATH}`, images: ["/covers/geo.jpg"], type: "website", locale: "en_US" },
@@ -52,7 +52,7 @@ const serviceJsonLd = {
   description: DESC,
   areaServed: { "@type": "Country", name: "South Korea" },
   availableLanguage: ["en", "ko"],
-  provider: { "@id": `${EN_BASE}/en#organization`, "@type": "ProfessionalService", name: "WizThePlanning", url: `${EN_BASE}/en` },
+  provider: { "@id": `${EN_BASE}/en#organization`, "@type": "ProfessionalService", name: "WIZ THE PLANNING", url: `${EN_BASE}/en` },
 }
 
 export default function Page() {

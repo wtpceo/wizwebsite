@@ -14,7 +14,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/case-dental-llms-factsheet.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: META_DESC,
   alternates: {
     canonical: PATH,
@@ -62,8 +62,8 @@ const jsonLd = {
   dateModified: DATE,
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 
@@ -123,7 +123,7 @@ export default function Page() {
           answers, and one sentence in those answers could be traced back to a single line in that file.
         </p>
         <p>
-          WizThePlanning, a Seoul-based marketing agency operating since 2016, built a new website for a dental clinic in a busy
+          WIZ THE PLANNING, a Seoul-based marketing agency operating since 2016, built a new website for a dental clinic in a busy
           downtown district of a major Korean city and designed GEO (generative engine optimization: getting AI assistants to cite
           you) into it from the start. The project began on July 21, 2026, and ran to September 9, 2026: 51 days, 37 of them
           working days. At the client's request, the clinic's name and exact location are not disclosed. Every number here comes

@@ -14,7 +14,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/naver-blocks-ai-crawlers.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: META_DESC,
   alternates: {
     canonical: PATH,
@@ -58,8 +58,8 @@ const jsonLd = {
   dateModified: DATE,
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 

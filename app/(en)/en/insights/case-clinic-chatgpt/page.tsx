@@ -14,7 +14,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/case-orthopedic-chatgpt.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: META_DESC,
   alternates: {
     canonical: PATH,
@@ -55,8 +55,8 @@ const jsonLd = {
   dateModified: DATE,
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 
@@ -340,7 +340,7 @@ export default function Page() {
           </CheckItem>
         </ul>
         <p>
-          WizThePlanning is a Seoul-based marketing agency operating since 2016. We measure AI
+          WIZ THE PLANNING is a Seoul-based marketing agency operating since 2016. We measure AI
           search visibility weekly with an in-house monitoring system; the process is described in{" "}
           <a href="/en/how-we-measure">how we measure AI search visibility</a>. Fixing the question set matters: without
           the same questions each time, you cannot tell improvement from chance.

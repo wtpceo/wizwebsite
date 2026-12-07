@@ -13,7 +13,7 @@ export default function EnHeader() {
         <Link href="/en" className="flex shrink-0 items-center gap-2 text-[19px] font-black tracking-[-0.035em] text-[#0A1A33] sm:text-[22px]">
           <img src="/favicon.svg" alt="" width={28} height={28} className="h-7 w-7 rounded-[7px]" />
           <span>
-            WizThePlanning
+            WIZ THE PLANNING
             <span className="ml-0.5 inline-block h-[0.42em] w-[0.42em] rounded-full bg-[#0055FF] align-baseline" />
           </span>
         </Link>

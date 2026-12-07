@@ -64,7 +64,7 @@ export const EN_INSIGHTS: EnInsight[] = [
   {
     href: "/en/insights/marketing-in-korea-2026",
     kicker: "Korea market guide",
-    title: "Marketing in Korea 2026: Naver, Google and AI Search",
+    title: "Marketing in Korea 2026: Naver, Google, AI Search",
     desc: "Korea is not a Google-only market, and it is not a Naver-only market either. How Naver, Google and AI assistants split discovery in Korea as of 2026, why share numbers disagree, and what a foreign brand should set up first.",
     date: "2026-09-15",
     cover: "/covers/geo.jpg",

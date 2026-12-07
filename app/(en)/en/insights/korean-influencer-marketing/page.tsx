@@ -14,7 +14,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/en-korean-influencer-marketing.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: DESC,
   alternates: {
     canonical: PATH,
@@ -34,8 +34,8 @@ const FAQ = [
   { q: "How much does influencer marketing cost in Korea?", a: "There is no standard price list. Costs depend on the product and shipping, the number of participants, whether cash fees are paid alongside gifted products, the platform and format (Naver blog, Instagram, YouTube, or TikTok), content reuse rights, and management labor. For Naver blogs, the campaign type, post volume, and keyword competition determine the quote." },
   { q: "Do gifted products without cash payment require an ad disclosure in Korea?", a: "Yes. Under Korea Fair Trade Commission guidelines, a gifted product counts as economic compensation. Even when no manuscript or appearance fee is paid, the creator or blogger must clearly disclose the sponsorship where viewers or readers can easily notice it." },
   { q: "Can we use Korean influencer videos on our own website or Meta ads?", a: "Only if you secure those rights in advance. Creators retain the copyright and portrait rights to their content. To repurpose posts for Meta or Google ads, product detail pages, or your website, the media channels, scope, and duration must be written into the initial contract." },
-  { q: "How long does it take to get a creator list from a Korean agency?", a: "Once WizThePlanning receives your brief outlining your product, target audience, timeline, and budget, we deliver a tailored creator candidate list within 3 business days at no cost." },
-  { q: "Can we hire an agency in Korea just for influencer casting?", a: "Yes. You do not have to hand over your entire marketing campaign. You can work with WizThePlanning strictly for creator casting, or combine casting with Naver blog operations and paid ad amplification depending on what your team needs." },
+  { q: "How long does it take to get a creator list from a Korean agency?", a: "Once WIZ THE PLANNING receives your brief outlining your product, target audience, timeline, and budget, we deliver a tailored creator candidate list within 3 business days at no cost." },
+  { q: "Can we hire an agency in Korea just for influencer casting?", a: "Yes. You do not have to hand over your entire marketing campaign. You can work with WIZ THE PLANNING strictly for creator casting, or combine casting with Naver blog operations and paid ad amplification depending on what your team needs." },
 ]
 
 const jsonLd = {
@@ -47,8 +47,8 @@ const jsonLd = {
   dateModified: DATE,
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 
@@ -113,7 +113,7 @@ export default function Page() {
         <p>{"Legal compliance and intellectual property rules in Korea apply equally to overseas brands. Both need to be sorted out before signing contracts."}</p>
         <h3>{"Mandatory ad disclosures"}</h3>
         <p>{"Under the Korea Fair Trade Commission's Guidelines on Endorsement and Testimonial Advertising ("}<a href="https://www.law.go.kr/행정규칙/추천ㆍ보증등에관한표시ㆍ광고심사지침" target="_blank" rel="noopener noreferrer">{"Korean original text"}</a>{"), any economic connection between a brand and a content creator must be disclosed where consumers can easily see it. Even if you send a free product with zero cash payment, the product itself counts as economic compensation and requires a clear ad or sponsorship label."}</p>
-        <p>{"WizThePlanning places clear sponsorship or compensation disclosures on all experience group posts, press-style blog posts, and influencer content. We never produce disguised reviews that pretend to come from ordinary, uncompensated buyers."}</p>
+        <p>{"WIZ THE PLANNING places clear sponsorship or compensation disclosures on all experience group posts, press-style blog posts, and influencer content. We never produce disguised reviews that pretend to come from ordinary, uncompensated buyers."}</p>
         <h3>{"Secondary usage rights"}</h3>
         <p>{"In Korea, the copyright and portrait rights of a published post belong to the creator who made it, not the brand that paid for the campaign. If you want to reuse creator photos or videos on your brand website, product detail pages, or paid social ads, you must agree on the exact media channels, scope, and duration in the contract beforehand. When we handle casting, we build these usage terms directly into the creator agreement."}</p>
         <h2>{"What to put in your brief and ask a Korean influencer marketing agency"}</h2>
@@ -137,7 +137,7 @@ export default function Page() {
         <h2>{"What you receive when the campaign ends"}</h2>
         <p>{"We do not guarantee search rankings, view counts, or sales, and not every blog post will land in the exact same search position. What you should expect is clear, verifiable documentation of what was published and how it performed. You can read more about our reporting principles in "}<a href="/en/how-we-measure">{"how we measure campaigns"}</a>{"."}</p>
         <p>{"For Naver blog campaigns, we deliver the live URLs for every published post, along with screenshots showing where each post actually appears for its target keywords and whether it entered Naver's popular posts section. For YouTube, Instagram, and TikTok creator campaigns, we compile and report the performance metrics for each piece of content at the end of the campaign."}</p>
-        <p>{"Founded in Seoul in 2016, WizThePlanning has worked with over 7,000 Korean advertisers. Our Seoul team handles all Korean-language casting, manuscript guides, and compliance checks on the ground, while communicating with your team in English over email and calls. We never disclose client names without permission."}</p>
+        <p>{"Founded in Seoul in 2016, WIZ THE PLANNING has worked with over 7,000 Korean advertisers. Our Seoul team handles all Korean-language casting, manuscript guides, and compliance checks on the ground, while communicating with your team in English over email and calls. We never disclose client names without permission."}</p>
 
         <h2>Frequently asked questions</h2>
         <div className="mt-6 space-y-4">

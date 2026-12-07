@@ -170,9 +170,9 @@ export async function POST(req: Request) {
           // 11-14 외국어 홈(중국어·베트남어)도 그 언어로 보낸다(문구는 Gemini 의역, 외국어홈_2026-11-14/autoreply.json).
           // 본문에는 고객이 쓴 글만 다시 보여 준다(앞의 관리자용 한국어 머리말 '관심분야:' 등은 빼고 '문의 내용:' 뒤만)
           const FOREIGN: Record<string, { title: string; hi: string; reply: string; yours: string }> = {
-            en: { title: 'We received your message', hi: 'Hi {name}, thank you for contacting WizThePlanning.', reply: 'Our team in Seoul will reply by email in English.', yours: 'Your message:' },
-            zh: { title: '我们已收到您的留言', hi: '{name} 您好，感谢您联系 WizThePlanning。', reply: '我们的首尔团队将审阅您的留言，并以中文或英文通过电子邮件向您回复。', yours: '您的留言内容：' },
-            vi: { title: 'Chúng tôi đã nhận được tin nhắn của bạn', hi: 'Xin chào {name}, cảm ơn bạn đã liên hệ với WizThePlanning.', reply: 'Đội ngũ tại Seoul của chúng tôi sẽ xem xét nội dung và phản hồi bạn qua email bằng tiếng Việt hoặc tiếng Anh.', yours: 'Tin nhắn của bạn:' },
+            en: { title: 'We received your message', hi: 'Hi {name}, thank you for contacting WIZ THE PLANNING.', reply: 'Our team in Seoul will reply by email in English.', yours: 'Your message:' },
+            zh: { title: '我们已收到您的留言', hi: '{name} 您好，感谢您联系 WIZ THE PLANNING。', reply: '我们的首尔团队将审阅您的留言，并以中文或英文通过电子邮件向您回复。', yours: '您的留言内容：' },
+            vi: { title: 'Chúng tôi đã nhận được tin nhắn của bạn', hi: 'Xin chào {name}, cảm ơn bạn đã liên hệ với WIZ THE PLANNING.', reply: 'Đội ngũ tại Seoul của chúng tôi sẽ xem xét nội dung và phản hồi bạn qua email bằng tiếng Việt hoặc tiếng Anh.', yours: 'Tin nhắn của bạn:' },
           }
           const fl = language.startsWith('English') ? 'en' : language.startsWith('中文') ? 'zh' : language.startsWith('Tiếng Việt') ? 'vi' : ''
           const isEnglish = fl !== ''
@@ -190,7 +190,7 @@ export async function POST(req: Request) {
               <p>${fc.reply}</p>
               <p><strong>${fc.yours}</strong></p>
               <div style="background-color: #f5f5f5; padding: 12px; border-radius: 4px; white-space: pre-wrap;">${esc(own, 6000)}</div>
-              <p style="color:#6b7280;font-size:12px;margin-top:16px;">WizThePlanning (위즈더플래닝) · Seoul, Republic of Korea · wiz@wiztheplanning.com</p>
+              <p style="color:#6b7280;font-size:12px;margin-top:16px;">WIZ THE PLANNING (위즈더플래닝) · Seoul, Republic of Korea · wiz@wiztheplanning.com</p>
             </div>
           ` : `
             <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
@@ -212,7 +212,7 @@ export async function POST(req: Request) {
             await resend.emails.send({
               from: MAIL_FROM,
               to: userEmailTarget,
-              subject: isEnglish ? `WizThePlanning: ${fc.title}` : '[위즈더플래닝] 문의가 접수되었습니다',
+              subject: isEnglish ? `WIZ THE PLANNING: ${fc.title}` : '[위즈더플래닝] 문의가 접수되었습니다',
               html: userHtml
             });
             console.log('[contact] 자동 회신 전송', { form: formTag })

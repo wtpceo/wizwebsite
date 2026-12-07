@@ -14,7 +14,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/naver-google-share.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: META_DESC,
   alternates: {
     canonical: PATH,
@@ -59,8 +59,8 @@ const jsonLd = {
   dateModified: "2026-12-03",
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 
@@ -238,7 +238,7 @@ export default function Page() {
           </CheckItem>
         </ul>
         <p>
-          WizThePlanning is a Seoul-based marketing agency operating since 2016. If you are planning a launch, see our{" "}
+          WIZ THE PLANNING is a Seoul-based marketing agency operating since 2016. If you are planning a launch, see our{" "}
           <a href="/en/korea-market-entry">Korea market entry support</a>.
         </p>
 

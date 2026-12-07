@@ -14,7 +14,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/en-naver-place.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: DESC,
   alternates: {
     canonical: PATH,
@@ -47,8 +47,8 @@ const jsonLd = {
   dateModified: DATE,
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 
@@ -123,10 +123,10 @@ export default function Page() {
         <p>{"Maintaining your listing does more than help map users find the front door. Clear pricing tables and an active Naver Place reservation setup give AI systems direct factual grounds to answer practical buyer prompts such as \"How much does it cost?\" and \"Can I book a visit?\""}</p>
         <p>{"Inside Korea, Naver AI Briefing summarizes answers from Naver's own index. At the same time, you cannot rely on Naver profiles alone to feed global AI platforms; as explained in our breakdown of "}<a href="/en/insights/naver-blocks-ai-crawlers">{"why Naver blocks external AI crawlers"}</a>{", external AI models cannot freely crawl everything inside Naver's ecosystem, which means your own website and your Naver presence must both carry accurate Korean information. Even after you update hours or phone numbers on Naver Smart Place, AI assistants may still repeat outdated facts left behind on your corporate site or third-party directories. Aligning consistent business facts across every channel is a core part of our "}<a href="/en/korea-market-entry">{"Korea market entry marketing guide"}</a>{" and our broader "}<a href="/en/insights/naver-seo-guide">{"Naver SEO guide for overseas brands"}</a>{"."}</p>
         <p>{"In one public case from our work, a physical store with six years of history saw its brand blog reach the #1 organic position on Naver for its \"[district + category]\" search term, and its blog began appearing as the second cited source in Naver AI Briefing. That outcome did not happen just by rewriting blog posts; it was supported by six years of real operating history, well-maintained Naver Place data, and steady visitor reviews."}</p>
-        <h2>{"How WizThePlanning manages Naver Place alongside search and AI visibility"}</h2>
-        <p>{"For overseas brands that operate a physical store, showroom, hotel, or office in Korea, WizThePlanning manages Naver Place alongside Naver Blog and website content rather than treating map listings as a one-off clerical task."}</p>
+        <h2>{"How WIZ THE PLANNING manages Naver Place alongside search and AI visibility"}</h2>
+        <p>{"For overseas brands that operate a physical store, showroom, hotel, or office in Korea, WIZ THE PLANNING manages Naver Place alongside Naver Blog and website content rather than treating map listings as a one-off clerical task."}</p>
         <p>{"We fix site structure, Korean content, and Naver Place profiles in the order dictated by data. You can read the exact methodology behind "}<a href="/en/how-we-measure">{"how we measure search and AI visibility"}</a>{": we run weekly measurement under the same fixed criteria to see what changes and what still blocks discovery. By default, our weekly measurement tracks how ChatGPT, Gemini, and Perplexity answer Korean-language buyer prompts, and we measure Naver AI Briefing as well when it is included in your scope."}</p>
-        <p>{"Founded in Seoul in 2016, WizThePlanning has worked with more than 7,000 Korean advertisers. Our Seoul team handles the Korean-language work, while a dedicated 1:1 Account Executive works with your international team in English via email and phone. We never guarantee search rankings or AI placements, and we never disclose client names without explicit permission."}</p>
+        <p>{"Founded in Seoul in 2016, WIZ THE PLANNING has worked with more than 7,000 Korean advertisers. Our Seoul team handles the Korean-language work, while a dedicated 1:1 Account Executive works with your international team in English via email and phone. We never guarantee search rankings or AI placements, and we never disclose client names without explicit permission."}</p>
 
         <h2>Frequently asked questions</h2>
         <div className="mt-6 space-y-4">

@@ -56,12 +56,12 @@ export default function EnFooter() {
         </div>
         <div className="mt-10 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-white/55 md:flex-row md:justify-between">
           <p>
-            WizThePlanning ({EN_ORG.nameKo}) · {t.footer.bizNo} {EN_ORG.bizRegNo} · {t.footer.address}
+            {EN_ORG.legalName} ({EN_ORG.nameKo}) · {t.footer.bizNo} {EN_ORG.bizRegNo} · {t.footer.address}
           </p>
           <p className="flex gap-4">
             <Link href="/terms" hrefLang="ko" className="hover:text-white">{t.footer.terms}</Link>
             <Link href="/privacy" hrefLang="ko" className="hover:text-white">{t.footer.privacy}</Link>
-            <span>© 2016–2026 WizThePlanning</span>
+            <span>© 2016–2026 WIZ THE PLANNING</span>
           </p>
         </div>
       </div>

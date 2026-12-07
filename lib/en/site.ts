@@ -1,9 +1,10 @@
-// 영문 사이트 공통 정보. 대외 영문 브랜드는 WizThePlanning으로 통일한다 (2026-09-15 결정).
+// 영문 사이트 공통 정보. 영문 브랜드 표기는 WIZ THE PLANNING, 법인명은 WIZ THE PLANNING Inc. (2026-10-21 대표 결정, 9/15 'WizThePlanning'을 대체)
 // 여기 적는 사실은 국문 사이트·공식 정보와 일치해야 한다. 확인되지 않은 수상·파트너·팀 규모는 쓰지 않는다.
 export const EN_BASE = "https://wiztheplanning.com"
 
 export const EN_ORG = {
-  name: "WizThePlanning",
+  name: "WIZ THE PLANNING",
+  legalName: "WIZ THE PLANNING Inc.",
   nameKo: "주식회사 위즈더플래닝",
   email: "wiz@wiztheplanning.com",
   phoneKorea: "1670-0704",
@@ -27,7 +28,8 @@ export const EN_ORG_JSONLD = {
   "@type": "ProfessionalService",
   "@id": `${EN_BASE}/en#organization`,
   name: EN_ORG.name,
-  alternateName: ["위즈더플래닝", "Wiz The Planning"],
+  legalName: "WIZ THE PLANNING Inc.",
+  alternateName: ["위즈더플래닝", "WizThePlanning"],
   url: `${EN_BASE}/en`,
   email: EN_ORG.email,
   foundingDate: EN_ORG.founded,

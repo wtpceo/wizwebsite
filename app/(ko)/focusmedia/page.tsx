@@ -553,7 +553,7 @@ export default function FocusMediaPage() {
         <section className="bg-[#f6f8f7] py-24 md:py-32">
           <div className="container mx-auto max-w-6xl px-4">
             <div className="mx-auto mb-14 max-w-2xl text-center md:mb-16">
-              <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#00b57e]">Why WizThePlanning</span>
+              <span className="text-xs font-bold uppercase tracking-[0.25em] text-[#00b57e]">Why WIZ THE PLANNING</span>
               <h2 className="mt-4 text-3xl font-extrabold leading-[1.15] tracking-tight text-gray-900 md:text-5xl">
                 왜 <span className="text-emerald-600">위즈더플래닝</span>이어야 할까요?
               </h2>

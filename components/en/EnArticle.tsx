@@ -45,7 +45,7 @@ export default function EnArticle({
             <h1 className="mt-4 text-[clamp(1.75rem,3.6vw,2.75rem)] font-extrabold leading-[1.2] tracking-tight text-white">{title}</h1>
             <p className="mt-5 text-base leading-relaxed text-slate-400 md:text-lg">{description}</p>
             <p className="mt-6 text-sm text-slate-500">
-              WizThePlanning · {date}
+              WIZ THE PLANNING · {date}
               {readingMinutes ? ` · ${readingMinutes} min read` : ""}
             </p>
           </div>

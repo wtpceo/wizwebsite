@@ -10,12 +10,12 @@ import { share } from "@/lib/share-meta"
 const PATH = "/en/insights"
 const TITLE = "Insights: Marketing in Korea, Naver and AI Search"
 const DESC =
-  "Research and case studies from WizThePlanning on how Korean customers find brands: Naver, Google, AI assistants and what gets cited. Measured data, anonymised client cases."
+  "Research and case studies from WIZ THE PLANNING on how Korean customers find brands: Naver, Google, AI assistants and what gets cited. Measured data, anonymised client cases."
 // 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
 const META_DESC = "Measured data and anonymised case studies on how Korean customers find brands across Naver, Google, and AI assistants, and what gets cited."
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: META_DESC,
   alternates: { canonical: PATH, languages: hreflangFor(PATH) },
   openGraph: { title: TITLE, description: META_DESC, url: `${EN_BASE}${PATH}`, images: ["/covers/geo.jpg"], type: "website", locale: "en_US" },

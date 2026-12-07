@@ -15,9 +15,9 @@ import type { Metadata } from "next"
 type Lang = "ko" | "en" | "zh" | "vi"
 const SITE: Record<Lang, { siteName: string; locale: string }> = {
   ko: { siteName: "위즈더플래닝", locale: "ko_KR" },
-  en: { siteName: "WizThePlanning", locale: "en_US" },
-  zh: { siteName: "WizThePlanning", locale: "zh_CN" },
-  vi: { siteName: "WizThePlanning", locale: "vi_VN" },
+  en: { siteName: "WIZ THE PLANNING", locale: "en_US" },
+  zh: { siteName: "WIZ THE PLANNING", locale: "zh_CN" },
+  vi: { siteName: "WIZ THE PLANNING", locale: "vi_VN" },
 }
 
 const sizeCache = new Map<string, { width: number; height: number } | null>()

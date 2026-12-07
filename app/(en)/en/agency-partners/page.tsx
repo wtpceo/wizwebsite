@@ -15,10 +15,10 @@ const DESC =
 const META_DESC = "Korean execution on Naver, Google & AI search plus weekly measurement for agencies. You keep the client; branding & confidentiality agreed in writing."
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: META_DESC,
   alternates: { canonical: PATH, languages: { en: `${EN_BASE}${PATH}` } },
-  openGraph: { title: TITLE, description: META_DESC, url: `${EN_BASE}${PATH}`, images: [{ url: "/og-en.jpg", alt: "Where Koreans discover brands, we execute and measure weekly. WizThePlanning, Seoul" }], type: "website", locale: "en_US" },
+  openGraph: { title: TITLE, description: META_DESC, url: `${EN_BASE}${PATH}`, images: [{ url: "/og-en.jpg", alt: "Where Koreans discover brands, we execute and measure weekly. WIZ THE PLANNING, Seoul" }], type: "website", locale: "en_US" },
 }, "en")
 
 const FAQ = [

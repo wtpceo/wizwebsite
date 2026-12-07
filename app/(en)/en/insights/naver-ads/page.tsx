@@ -14,7 +14,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/en-naver-ads.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: DESC,
   alternates: {
     canonical: PATH,
@@ -47,8 +47,8 @@ const jsonLd = {
   dateModified: DATE,
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 
@@ -146,7 +146,7 @@ export default function Page() {
         <p>{"After you apply, Naver emails a site identification key and installation guide to your technical contact within one to three days (or up to seven days). Once the script is installed and passes inspection, conversions begin recording the following day. Apply roughly a week before your planned launch date so you do not fly blind. Also make sure your website redirects or URL cleanup rules do not strip out the "}<code>{"NaPm"}</code>{" parameter that Naver appends to ad URLs, or conversions will fail to connect back to your clicks."}</p>
         <p><strong>{"What we experienced in Seoul:"}</strong>{" Submitting the conversion tracking application required entering a technical contact's name, email address, and mobile phone number as mandatory fields."}</p>
         <h3>{"Working with a Seoul team when you want hands-on help"}</h3>
-        <p>{"Managing Korean ad copy, "}<code>{"NaPm"}</code>{" tags, and Bizmoney balances from another time zone takes steady attention. Founded in Seoul in 2016, WizThePlanning has worked with more than 7,000 advertisers, and runs campaigns across Naver Search and Display, Meta, Google and YouTube, Kakao, and Karrot. While we are an independent agency and not on Naver's official global partner directory, you can hire us strictly for ad management or broader "}<a href="/en/korea-market-entry">{"Korea market entry marketing"}</a>{"."}</p>
+        <p>{"Managing Korean ad copy, "}<code>{"NaPm"}</code>{" tags, and Bizmoney balances from another time zone takes steady attention. Founded in Seoul in 2016, WIZ THE PLANNING has worked with more than 7,000 advertisers, and runs campaigns across Naver Search and Display, Meta, Google and YouTube, Kakao, and Karrot. While we are an independent agency and not on Naver's official global partner directory, you can hire us strictly for ad management or broader "}<a href="/en/korea-market-entry">{"Korea market entry marketing"}</a>{"."}</p>
         <p>{"A dedicated 1:1 Account Executive communicates with your team in English by email and phone while our Seoul staff handles Korean keyword research and copywriting. We measure weekly, report monthly, never promise guaranteed rankings or approvals, and scope custom ranges after reviewing your baseline rather than selling fixed packages."}</p>
 
         <h2>Frequently asked questions</h2>

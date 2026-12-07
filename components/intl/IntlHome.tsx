@@ -90,7 +90,7 @@ export default function IntlHome({ locale }: { locale: IntlLocale }) {
                 {t.hero.cta2}
               </a>
             </div>
-            <ul className="hm2-kpis" aria-label="WizThePlanning">
+            <ul className="hm2-kpis" aria-label="WIZ THE PLANNING">
               {t.kpis.map(([n, d], i) => (
                 <li key={n} style={vars({ i })}>
                   <b>{n}</b>
@@ -225,7 +225,7 @@ export default function IntlHome({ locale }: { locale: IntlLocale }) {
                   </div>
                   <p className="hm2-sign" aria-hidden="true">
                     <b>
-                      WizThePlanning<i>.</i>
+                      WIZ THE PLANNING<i>.</i>
                     </b>
                   </p>
                   <div className="hm2-tech">

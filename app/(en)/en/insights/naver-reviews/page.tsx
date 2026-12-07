@@ -14,7 +14,7 @@ const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/en-naver-reviews.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | WizThePlanning` },
+  title: { absolute: `${TITLE} | WIZ THE PLANNING` },
   description: DESC,
   alternates: {
     canonical: PATH,
@@ -47,8 +47,8 @@ const jsonLd = {
   dateModified: DATE,
   inLanguage: "en",
   image: `https://wiztheplanning.com${COVER}`,
-  author: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
-  publisher: { "@type": "Organization", name: "WizThePlanning", url: "https://wiztheplanning.com/en" },
+  author: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
+  publisher: { "@type": "Organization", name: "WIZ THE PLANNING", url: "https://wiztheplanning.com/en" },
   mainEntityOfPage: URL,
 }
 
@@ -122,11 +122,11 @@ export default function Page() {
         <p>{"If manipulation is confirmed even once, Naver hides all reviews for that business without prior warning. The venue's AI Briefing menu is also removed, so the owner can no longer turn it on or off. Repeated violations lead to harsher restrictions and continuous monitoring. Share this list with your in-house team and any external partners before running store promotions."}</p>
         <h2>{"How Korean blog campaigns and Naver Place work together"}</h2>
         <p>{"Because businesses cannot manufacture visitor reviews or handpick which posts appear in the blog review tab, legitimate local visibility relies on structured, transparent operations."}</p>
-        <p>{"At WizThePlanning, when a client operates a physical storefront or office, we manage their Naver Place profile alongside their brand blog. When we run blogger experience groups, we set clear recruitment notices and guidelines, select reviewers, coordinate real visit schedules, and have them publish honest accounts after experiencing the venue firsthand. Every post carries a sponsorship disclosure under Korea Fair Trade Commission endorsement guidelines; we never produce disguised consumer reviews, and whether Naver pulls those posts into the Place blog review tab is entirely up to Naver. You can read more in our "}<a href="/en/insights/korean-influencer-marketing">{"guide to Korean blogger and influencer campaigns"}</a>{"."}</p>
+        <p>{"At WIZ THE PLANNING, when a client operates a physical storefront or office, we manage their Naver Place profile alongside their brand blog. When we run blogger experience groups, we set clear recruitment notices and guidelines, select reviewers, coordinate real visit schedules, and have them publish honest accounts after experiencing the venue firsthand. Every post carries a sponsorship disclosure under Korea Fair Trade Commission endorsement guidelines; we never produce disguised consumer reviews, and whether Naver pulls those posts into the Place blog review tab is entirely up to Naver. You can read more in our "}<a href="/en/insights/korean-influencer-marketing">{"guide to Korean blogger and influencer campaigns"}</a>{"."}</p>
         <p>{"Across all channels, we update your site structure, content, and Naver Place in the order dictated by weekly measurement, re-measuring on the exact same criteria every week. By default, we track how ChatGPT, Gemini, and Perplexity answer Korean prompts, and we include Naver AI Briefing when it is part of the project scope. See "}<a href="/en/how-we-measure">{"how we measure search and AI visibility"}</a>{" for the full framework. In one public case, a six-year-old local venue's brand blog reached the top search spot for its region-plus-category query and began getting cited as the second source in Naver AI Briefing. That outcome rested on six years of operating history, accurate Place information, and steadily accumulated visitor reviews, not blog edits alone."}</p>
         <h2>{"Setting up your local workflow in Korea"}</h2>
         <p>{"To keep your venue's reputation safe, assign a Korean-speaking owner account holder to monitor incoming alerts, establish polite reply guidelines that never expose customer data, and ban any agency pitch that promises guaranteed ratings or bulk review counts."}</p>
-        <p>{"Founded in Seoul in 2016, WizThePlanning has worked with over 7,000 Korean advertisers. Our Seoul team handles Korean-language execution while a dedicated account executive works with your international team 1:1 in English via email and calls. We do not guarantee rankings, exposure, or review outcomes, and we never disclose client names without permission. Explore our broader "}<a href="/en/korea-market-entry">{"Korea market entry marketing services"}</a>{" to see how local search and venue operations fit together."}</p>
+        <p>{"Founded in Seoul in 2016, WIZ THE PLANNING has worked with over 7,000 Korean advertisers. Our Seoul team handles Korean-language execution while a dedicated account executive works with your international team 1:1 in English via email and calls. We do not guarantee rankings, exposure, or review outcomes, and we never disclose client names without permission. Explore our broader "}<a href="/en/korea-market-entry">{"Korea market entry marketing services"}</a>{" to see how local search and venue operations fit together."}</p>
 
         <h2>Frequently asked questions</h2>
         <div className="mt-6 space-y-4">

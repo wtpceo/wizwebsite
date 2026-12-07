@@ -49,10 +49,10 @@ export function IntlHeader({ locale, t, nav }: { locale: IntlLocale; t: IntlHome
   const home = `/${locale}`
   return (
     <header className="sfh sfh-doc intl-h" id="sfh" data-tone="w">
-      <Link className="sfh-logo" href={home} aria-label={`WizThePlanning ${t.nav.home}`}>
+      <Link className="sfh-logo" href={home} aria-label={`WIZ THE PLANNING ${t.nav.home}`}>
         <span className="sfh-ko intl-wm" aria-hidden="true">
           <img className="sfh-ko-mark" src="/favicon.svg" alt="" width={30} height={30} />
-          WizThePlanning
+          WIZ THE PLANNING
           <i />
         </span>
       </Link>
@@ -76,7 +76,7 @@ export function IntlMenu({ locale, t, nav }: { locale: IntlLocale; t: IntlHomeCo
   return (
     <div className="sfm" id="sfm" hidden>
       <div className="sfm-top">
-        <Link className="sfm-logo" href={`/${locale}`} aria-label={`WizThePlanning ${t.nav.home}`}>
+        <Link className="sfm-logo" href={`/${locale}`} aria-label={`WIZ THE PLANNING ${t.nav.home}`}>
           <i aria-hidden="true" />
           <b>WIZ THE PLANNING</b>
         </Link>
@@ -100,7 +100,7 @@ export function IntlMenu({ locale, t, nav }: { locale: IntlLocale; t: IntlHomeCo
           </div>
         </div>
         <div className="sfm-sec">
-          <p className="sfm-h">WizThePlanning</p>
+          <p className="sfm-h">WIZ THE PLANNING</p>
           <div className="sfm-row">
             {nav
               .filter((n) => !n.href.endsWith("#services"))
@@ -188,7 +188,7 @@ export function IntlFooter({ locale, t, nav }: { locale: IntlLocale; t: IntlHome
         </nav>
         <div className="sff-biz">
           <p>
-            <b>WizThePlanning ({EN_ORG.nameKo})</b> · {f.bizNo} {EN_ORG.bizRegNo}
+            <b>{EN_ORG.legalName} ({EN_ORG.nameKo})</b> · {f.bizNo} {EN_ORG.bizRegNo}
           </p>
           <p>
             {f.address} · {EN_ORG.email}
@@ -200,7 +200,7 @@ export function IntlFooter({ locale, t, nav }: { locale: IntlLocale; t: IntlHome
             <Link href="/privacy" hrefLang="ko">
               {f.privacy}
             </Link>
-            <span>© 2016–2026 WizThePlanning. {f.rights}</span>
+            <span>© 2016–2026 WIZ THE PLANNING. {f.rights}</span>
           </p>
         </div>
       </div>
