@@ -232,7 +232,9 @@ export default function Page() {
           </CheckItem>
           <CheckItem>
             <strong>Manage the two paths separately.</strong> On Naver, Place and Blog are the assets; for global AI,
-            your own website is the asset.
+            your own website is the asset. Alongside those organic assets, search ads offer a separate paid path into
+            Naver search results, which we walk through in our{" "}
+            <a href="/en/insights/naver-ads">Naver Ads account guide for foreign companies</a>.
           </CheckItem>
         </ul>
         <p>

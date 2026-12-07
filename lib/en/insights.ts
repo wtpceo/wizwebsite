@@ -14,6 +14,14 @@ export type EnInsight = {
 
 export const EN_INSIGHTS: EnInsight[] = [
   {
+    href: "/en/insights/naver-ads",
+    kicker: "Korea market guide",
+    title: "Naver Ads: Your First Month Account Guide",
+    desc: "Foreign companies can open and run a Naver Ads account directly, yet most teams hit the same roadblocks in month one. Walk through the exact sequence of permit checks, Bizmoney funding, ad reviews, and Powerlink setup based on official rules and our Seoul team's firsthand campaign notes.",
+    date: "2026-12-07",
+    cover: "/covers/en-naver-ads.jpg",
+  },
+  {
     href: "/en/insights/naver-reviews",
     kicker: "Korea market guide",
     title: "Naver Reviews: Rules and Limits for Brands",

@@ -87,7 +87,7 @@ export default function Page() {
             <EnCard title="Korean website pages">Native Korean pages on your own domain, with clear facts AI can quote and crawler access checked.</EnCard>
             <EnCard title="Naver presence">Naver Blog content, and Naver Place for physical locations.</EnCard>
             <EnCard title="Consistent business facts">The same name, product facts and contact details across your site and Korean platforms, so engines do not repeat outdated information.</EnCard>
-            <EnCard title="Paid campaigns">Meta and Google ads for Korean audiences, aligned with the organic work.</EnCard>
+            <EnCard title="Paid campaigns">Naver search and display, Meta, Google, and YouTube ads for Korean audiences, aligned with the organic work.</EnCard>
             <EnCard title="Weekly measurement">The same questions re-measured every week, so progress is compared on the same basis.</EnCard>
           </div>
         </EnSection>

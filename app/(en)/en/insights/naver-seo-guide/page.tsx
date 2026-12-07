@@ -97,7 +97,7 @@ export default function Page() {
         <p>{"For AI search citations, initial changes can appear in roughly two months on the faster end. In the case of a clinic that rebuilt its website from scratch, the site overhaul took about two months, and reaching stable visibility across ChatGPT, Google, and Naver took around six months. Because every industry and starting point is different, we never promise fixed timelines."}</p>
         <h3>{"How pricing is structured (and how Naver Search Ads differ)"}</h3>
         <p>{"There are no fixed-price packages for proper Naver SEO. Costs depend on which channels are included, how many articles are published per month, and how competitive your target keywords are. Before quoting a price, we diagnose the current first-page search results for your category."}</p>
-        <p>{"Keep in mind that paid search advertising, such as Powerlink (Naver Search Ads), is completely separate from organic blog work. If you run Naver Search Ads, the media spend is billed separately."}</p>
+        <p>{"Keep in mind that paid search advertising, such as Powerlink ("}<a href="/en/insights/naver-ads">{"Naver Search Ads"}</a>{"), is completely separate from organic blog work. If you run Naver Search Ads, the media spend is billed separately."}</p>
         <h2>{"How to measure results when you cannot read Korean"}</h2>
         <p>{"When you hire an agency in Seoul, you should receive more than a spreadsheet of published URLs. Because you cannot easily read the Korean search results yourself, reporting must be visual, consistent, and honest."}</p>
         <p>{"Here is how we handle reporting:"}</p>

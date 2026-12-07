@@ -271,6 +271,8 @@ export default function Page() {
             <strong>A presence on Naver.</strong> Naver&rsquo;s AI Briefing reads Naver&rsquo;s own index. However well your website
             is built, it will not be cited in the Briefing unless it is indexed by Naver. In our own test, one of our pages
             ranked first in Naver&rsquo;s AI Briefing but did not appear in ChatGPT: same content, same day, different result.
+            While you build that organic presence, you can also appear on the results page through Naver search ads, and our{" "}
+            <a href="/en/insights/naver-ads">step-by-step guide to starting a Naver Ads account</a> explains how to get set up.
           </CheckItem>
           <CheckItem>
             <strong>Consistent business details across Naver, Google and Kakao Map.</strong> When facts about you differ

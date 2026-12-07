@@ -60,7 +60,7 @@ export default function Page() {
             <EnCard title="Weekly measurement">The same questions re-measured every week, reported so you can share results with your client.</EnCard>
             <EnCard title="Korean web pages">Native Korean landing pages or site sections, built to be read by search engines and AI crawlers.</EnCard>
             <EnCard title="Naver content">Naver Blog content and, where relevant, Naver Place.</EnCard>
-            <EnCard title="Paid media in Korea">Meta and Google campaigns for Korean audiences.</EnCard>
+            <EnCard title="Paid media in Korea">Naver search and display, Meta, Google, and YouTube campaigns for Korean audiences.</EnCard>
             <EnCard title="Korean content">Copy, photo and video made for Korean customers, not machine-translated.</EnCard>
           </div>
         </EnSection>
