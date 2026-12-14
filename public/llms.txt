@@ -52,6 +52,7 @@
 - [엔진별 인용 출처의 차이](https://wiztheplanning.com/guide/ai-engines-cite-differently): ChatGPT와 네이버 AI가 서로 다른 업체를 추천하는 이유와 엔진별 소스 구조.
 - [SEO·GEO는 어뷰징인가요?](https://wiztheplanning.com/guide/is-geo-abuse): 검색 마케팅을 둘러싼 5가지 오해와, 정상적인 최적화의 기준.
 - [GEO 비용](https://wiztheplanning.com/guide/geo-cost): 구축비·운영비·콘텐츠비로 나눈 견적 구조와 확인해야 할 5가지.
+- [GEO 마케팅 효과, 광고와 비교](https://wiztheplanning.com/guide/geo-marketing-effect): 검색광고·메타 광고와 GEO를 고객 시점, 노출 자리, 운영 업무, 재검색 동선으로 나눠 비교한 글.
 - [GEO 직접 할까 대행 맡길까](https://wiztheplanning.com/guide/geo-diy-or-agency): 세팅은 한 번이고 측정은 반복이라는 기준으로 나눈 판단 가이드와 대행 유형 3가지.
 - [GEO 대행사 고르는 법](https://wiztheplanning.com/guide/how-to-choose-geo-agency): 계약 전 확인할 7가지 질문과 'TOP3 추천 글'의 출처 판별법.
 

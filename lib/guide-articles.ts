@@ -34,6 +34,16 @@ export type GuideArticle = {
 // 최신순 정렬 유지 — 가이드 목록의 "최신 글"이 이 순서를 따름
 export const GUIDE_ARTICLES: GuideArticle[] = [
   {
+    href: "/guide/geo-marketing-effect",
+    category: "basics",
+    icon: Scale,
+    kicker: "GEO 기초 · 광고와 비교",
+    title: "검색광고·메타 광고와 나란히 본 GEO 마케팅 효과와 예산 판단 기준",
+    desc: "검색광고와 인스타그램·페이스북 광고를 집행 중인 마케터, 병원 원장님, 매장 대표님을 위해 GEO 마케팅 효과를 광고와 비교했습니다. 노출 영역의 차이부터 소재 운영 부담, 고객의 재검색 동선까지 실무 기준으로 확인해 보세요.",
+    date: "2026. 12. 14",
+    related: ["/guide/what-is-geo", "/guide/geo-vs-seo", "/guide/geo-cost"],
+  },
+  {
     href: "/guide/hospital-website",
     category: "concern",
     icon: MonitorSmartphone,
