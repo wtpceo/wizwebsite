@@ -97,6 +97,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/guide/naver-ai-briefing", priority: 0.9, changeFrequency: "monthly" },
     { path: "/guide/geo-cost", priority: 0.9, changeFrequency: "monthly" },
     { path: "/guide/geo-marketing-effect", priority: 0.9, changeFrequency: "monthly" },
+    { path: "/guide/case-clinic-ai-questions", priority: 0.9, changeFrequency: "monthly" },
     { path: "/guide/case-pension-direct-booking", priority: 0.9, changeFrequency: "monthly" },
     { path: "/guide/case-third-party-citation", priority: 0.9, changeFrequency: "monthly" },
     { path: "/guide/platform-ai-crawler-status", priority: 0.9, changeFrequency: "weekly" },

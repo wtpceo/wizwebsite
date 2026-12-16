@@ -34,6 +34,16 @@ export type GuideArticle = {
 // 최신순 정렬 유지 — 가이드 목록의 "최신 글"이 이 순서를 따름
 export const GUIDE_ARTICLES: GuideArticle[] = [
   {
+    href: "/guide/case-clinic-ai-questions",
+    category: "case",
+    icon: Stethoscope,
+    kicker: "병의원 사례 · 자체 실측",
+    title: "AI에 동네 병원을 물어봤더니: 병의원 GEO 실제 사례",
+    desc: "병원 이름을 이미 아는 사람이 하는 검색과, 어디로 갈지 아직 정하지 않은 사람이 하는 질문은 다릅니다. 위즈더플래닝은 두 번째 질문에서 병원이 실제로 언급되는지, AI가 어떤 출처를 함께 보여주는지 확인합니다. 한의원과 치과의 실제 측정 사례를 통해 어떤 차이가 있었는지 살펴봤습니다.",
+    date: "2026. 12. 16",
+    related: ["/guide/check-hospital-ai-visibility", "/guide/medical-geo", "/guide/case-orthopedic-chatgpt"],
+  },
+  {
     href: "/guide/geo-marketing-effect",
     category: "basics",
     icon: Scale,
@@ -400,7 +410,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     desc: "환자는 이제 AI에게 병원을 묻습니다. 우리 병원이 그 답변에 나오는지, 정보가 틀리게 안내되진 않는지 원장님이 직접 확인하는 3단계와, 결과별로 무엇을 해야 하는지 정리했습니다.",
     date: "2026. 7. 18",
     updated: "2026. 9. 8",
-    related: ["/guide/medical-geo", "/guide/case-urology-clinic", "/guide/ai-engines-cite-differently"],
+    related: ["/guide/medical-geo", "/guide/case-clinic-ai-questions", "/guide/case-urology-clinic"],
   },
   {
     href: "/guide/case-urology-clinic",
@@ -455,7 +465,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     desc: "AI에 인용되려다 의료법에 걸리지 않도록. 치료후기와 방문후기의 차이, 피해야 할 표현, 안전한 콘텐츠 전략을 정리했습니다.",
     date: "2026. 7. 9",
     updated: "2026. 9. 8",
-    related: ["/guide/check-hospital-ai-visibility", "/guide/case-urology-clinic", "/guide/dental-geo"],
+    related: ["/guide/check-hospital-ai-visibility", "/guide/case-clinic-ai-questions", "/guide/dental-geo"],
   },
   {
     href: "/guide/dental-geo",
