@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import BizArticle from "@/components/business/BizArticle"
+import BizArticle, { BizContactNote } from "@/components/business/BizArticle"
 import { share } from "@/lib/share-meta"
 
 // 작가 세션 원고(2026-11-11, 27.자사브랜딩/20_글/원고/2026-11-11_유튜버섭외_비용과섭외경로.md). 문장은 Gemini가 썼고 그대로 옮겼다.
@@ -190,6 +190,12 @@ export default function Page() {
           구조가 투명합니다. 다만 여러 곳에 메일을 보내 놓고 답장을 기다려야 하고 채널마다 다른 요구 조건을 맞추며
           계약서를 개별 검토하느라 팀의 리소스가 많이 소모됩니다.
         </p>
+        {/* 12-17 검색·GEO 리드 2주 작업안 5장 C 추천 안(Gemini, 사실 대조 끝). /services/influencer 신청 칸으로 */}
+        <BizContactNote>
+          우리 예산으로 섭외 가능한 유튜버, 직접 찾느라 시간 쓰지 마세요. 제품과 예산만 알려주시면 영업일 3일 안에 선정
+          이유가 담긴 후보 리스트를 무료로 보내드립니다.{" "}
+          <a href="/services/influencer#contact">무료로 맞춤 후보 리스트 받기</a>
+        </BizContactNote>
         <p>
           여러 명을 한꺼번에 기용하거나 내부 인력이 기획 업무에 집중해야 할 때는{" "}
           <a href="/services/influencer">인플루언서 마케팅 대행</a>을 맡기는 방법이 있습니다. 수수료가 발생하지만 후보

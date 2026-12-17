@@ -9,23 +9,27 @@ import { share } from "@/lib/share-meta"
 const TITLE = "SEO 컨설팅 맡기면 첫 달에 무엇을 보고 바꾸나: 기업 SEO 실측 사례"
 const DESC =
   "SEO 컨설팅 첫 달에는 노출 검색어 대조, 페이지 제목 수정, 내부 중복 점검, 색인 요청부터 합니다. 구글 서치콘솔 실측 사례로 바뀌는 것과 산출물을 확인하세요."
+// 12-17 검색·GEO 리드 2주 작업안 5장 A(Gemini, 사실 대조 끝): 검색 결과 제목·설명만 바꾼다. 화면 H1·소개문(TITLE·DESC)은 그대로
+const SEO_TITLE = "SEO 컨설팅 업체 비교 전 확인할 첫 달 과업과 산출물"
+const META_DESC =
+  "업체 비교 전 품의서에 넣을 첫 달 산출물과 기간을 확인하세요. 유입 검색어 대조부터 제목·중복 점검, 색인까지 자사 구글 서치콘솔 실측 기록으로 실제 할 일을 공개합니다."
 const DATE = "2026-11-18"
 const PATH = "/business/insights/seo-consulting"
 const URL = `https://wiztheplanning.com${PATH}`
 const COVER = "/covers/business-seo-consulting.jpg"
 
 export const metadata: Metadata = share({
-  title: { absolute: `${TITLE} | 위즈더플래닝` },
-  description: DESC,
+  title: { absolute: `${SEO_TITLE} | 위즈더플래닝` },
+  description: META_DESC,
   alternates: { canonical: PATH },
-  openGraph: { images: [COVER], title: TITLE, description: DESC, url: URL, type: "article" },
+  openGraph: { images: [COVER], title: SEO_TITLE, description: META_DESC, url: URL, type: "article" },
 })
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline: TITLE,
-  description: DESC,
+  description: META_DESC,
   image: `https://wiztheplanning.com${COVER}`,
   datePublished: DATE,
   dateModified: DATE,

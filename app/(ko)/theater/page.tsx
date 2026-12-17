@@ -110,7 +110,7 @@ export default function Page() {
             <div>
               <h2>위즈가 우리 가게 문은 열 수 있을까요?</h2>
               <p>
-                무료 사이트 진단으로 AI 크롤러가 우리 홈페이지를 읽을 수 있는지 1분 만에 확인하세요. 어느 편이 우리 가게 이야기 같다면 <Link href="/#c44">무료 AI 검색 진단</Link>을 신청해 보세요. ChatGPT·네이버 AI·제미나이가 우리 가게를 실제로 추천하는지 리포트로 보내 드립니다.
+                무료 사이트 진단으로 AI 크롤러가 우리 홈페이지를 읽을 수 있는지 1분 만에 확인하세요. 어느 편이 우리 가게 이야기 같다면 <Link href="/diagnosis">무료 AI 검색 진단</Link>을 신청해 보세요. ChatGPT·네이버 AI·제미나이가 우리 가게를 실제로 추천하는지 리포트로 보내 드립니다.
               </p>
             </div>
             <Link className="p1" href="/site-check">

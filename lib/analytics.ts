@@ -207,3 +207,9 @@ export function trackGeneralDiagnosisSubmit(
     true,
   )
 }
+
+/** 글 본문·글 아래 상자에서 신청 쪽(진단·문의·사이트 점검·서비스) 링크를 누름 → GA4 cta_click 한 번.
+ *  12-17 팀장 요청: 글을 읽고 신청 페이지로 넘어가는지 잰다. 개인정보는 없고, Meta 에는 보내지 않는다. */
+export function trackCtaClick(params: { linkUrl: string; position: "본문" | "글아래상자" }) {
+  gaEvent("cta_click", { link_url: params.linkUrl, position: params.position })
+}
