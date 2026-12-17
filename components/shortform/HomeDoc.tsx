@@ -134,6 +134,8 @@ export default function HomeDoc() {
             <HeroKinetic />
             <p className="vx-era">2016년부터 · 인하우스 6개 부서 · <span className="nw">1:1 전담 AE</span></p>
             <p className="dp-lead">
+              광고대행사 위즈더플래닝은 기획부터 퍼포먼스까지 자체 부서가 직접 맡습니다.{" "}
+              <br />
               <span className="hm2-l1">광고를 시작하기 전에 브랜드 인지도와 퍼널의 누수 지점부터 꼼꼼히 짚어봅니다.</span>{" "}
               <br />
               이 결과를 바탕으로 짠 맞춤 전략을 <span className="nw">제안서로 보내 드립니다.</span>
