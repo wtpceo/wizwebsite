@@ -181,8 +181,8 @@ export default function Page() {
           <a href="/guide/naver-blocks-ai-crawlers">네이버 차단 실측</a>에 있습니다.
         </p>
         <p>
-          크롤러를 열었다면 다음 순서는 읽을 내용을 정리하는 일입니다. AI가 답에 쓸 사실을 한곳에 모으는{" "}
-          <a href="/guide/what-is-llms-txt">llms.txt</a>가 그 역할을 합니다.
+          크롤러를 열었다면 다음 순서는 홈페이지 본문 각 페이지에 핵심 사실을 정확하고 일관되게 적는 일이며, 이를 한곳에 모아 두는{" "}
+          <a href="/guide/what-is-llms-txt">llms.txt</a>는 선택 사항입니다.
         </p>
 
         <h2>자주 묻는 질문</h2>

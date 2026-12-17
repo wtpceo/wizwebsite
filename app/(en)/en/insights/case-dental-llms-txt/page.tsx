@@ -165,14 +165,15 @@ export default function Page() {
           </p>
         </blockquote>
 
-        <h2>The key finding: the source of the citation could be traced</h2>
+        <h2>A notable observation: an answer phrase that matched a line in the file</h2>
         <p>
           The phrase "open until 8 p.m. on Thursdays" in the answer to Query 2 did not come from the website's page body. It
           matched, exactly, one line in the AI guide file the team had written, /llms.txt:
         </p>
         <pre className="mt-3 overflow-x-auto rounded-xl bg-slate-900 p-4 text-sm text-slate-100">{`- Thursday: 10:00 to 20:00 (evening hours)`}</pre>
         <p>
-          That means it was possible to see where the AI read before it answered. This one sentence shows that GEO is not
+          However, we could not verify whether ChatGPT actually opened the file or pulled the same clinic hours from map
+          listings or other public directories, so the file cannot be confirmed as the source. This one sentence shows that GEO is not
           guesswork. It is the work of placing facts, in a precise form, where AI systems actually read.
         </p>
 
@@ -226,8 +227,8 @@ export default function Page() {
           </table>
         </div>
         <p>
-          The "open until 8 p.m. on Thursdays" line came in with exactly this change. Turning the table of contents into a fact
-          sheet was the highest-return piece of work in the whole project.
+          The Thursday evening hours entry was added during this update, and turning the table of contents into a fact sheet
+          was one of the lowest-effort tasks in the 51-day project.
         </p>
 
         <h2>Problems we actually hit</h2>

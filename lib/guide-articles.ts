@@ -168,6 +168,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     title: "AI 크롤러 이름과 역할: 무엇을 열고 무엇을 막아야 하나",
     desc: "답변에 우리를 띄우는 검색봇과 모델 학습에 쓰는 학습봇은 이름이 다르고 따로 설정합니다. 공식 문서 기준으로 봇 이름과 역할, 무엇을 열고 무엇을 막을지, 우리 사이트 상태를 확인하는 법을 정리했습니다.",
     date: "2026. 9. 11",
+    updated: "2026. 12. 17",
     related: ["/guide/what-is-llms-txt", "/guide/platform-ai-crawler-status", "/guide/naver-blocks-ai-crawlers"],
   },
   {
