@@ -4,7 +4,7 @@
 //
 // 환경 변수 (Vercel)
 //   CRM_SUPABASE_URL          https://fsdhfphcflntzowpdvkb.supabase.co
-//   CRM_SUPABASE_SERVICE_KEY  Supabase 대시보드 → Project Settings → API keys 의 service_role(secret) 키
+//   CRM_SUPABASE_SERVICE_KEY  Supabase 대시보드 → Project Settings → API Keys 의 Secret key(sb_secret_…). 옛 service_role 키도 동작
 
 export const LEAD_STATUSES = ["신규", "연락함", "미팅", "제안", "계약", "보류"] as const
 export type LeadStatus = (typeof LEAD_STATUSES)[number]
@@ -50,7 +50,9 @@ async function rest(path: string, init: RequestInit = {}) {
     ...init,
     headers: {
       apikey: c.key,
-      Authorization: `Bearer ${c.key}`,
+      // 새 키(sb_secret_…)는 JWT 가 아니라 Authorization: Bearer 로 보내면 'Invalid JWT'로 거절된다(수파베이스 「Migrating to publishable and secret API keys」 Known limitations).
+      // 새 키는 apikey 헤더에만, 옛 service_role(JWT) 키일 때만 Bearer 도 같이 보낸다
+      ...(c.key.startsWith("sb_") ? {} : { Authorization: `Bearer ${c.key}` }),
       "Content-Type": "application/json",
       ...(init.headers || {}),
     },
@@ -105,4 +107,18 @@ export async function updateLead(id: string, patch: { status?: string; memo?: st
 export function pickOrgType(message: string): string | null {
   const m = message.match(/^구분:\s*(.+)$/m)
   return m ? m[1].trim().slice(0, 20) : null
+}
+
+/**
+ * 메타 인스턴트 양식 리드 중 이미 저장한 리드 번호. 같은 리드를 두 번 저장·알림하지 않으려고 쓴다.
+ * 리드 번호는 attribution.meta_lead_id 에 둔다(표 구조를 바꾸지 않으려고 jsonb 칸을 씀).
+ */
+export async function existingMetaLeadIds(ids: string[]): Promise<Set<string>> {
+  const clean = ids.filter((id) => /^\d{5,30}$/.test(id))
+  if (clean.length === 0) return new Set()
+  const q = new URLSearchParams({ select: "attribution", form: "eq.meta_lead" })
+  q.set("attribution->>meta_lead_id", `in.(${clean.join(",")})`)
+  const res = await rest(`leads?${q.toString()}`)
+  const rows = (await res.json()) as { attribution: Record<string, string> | null }[]
+  return new Set(rows.map((r) => r.attribution?.meta_lead_id).filter((x): x is string => !!x))
 }

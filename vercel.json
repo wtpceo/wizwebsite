@@ -2,8 +2,24 @@
   "headers": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "wizwebsite-renewal.vercel.app" }],
-      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }]
+      "has": [
+        {
+          "type": "host",
+          "value": "wizwebsite-renewal.vercel.app"
+        }
+      ],
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/cron/meta-leads",
+      "schedule": "*/10 * * * *"
     }
   ]
 }
