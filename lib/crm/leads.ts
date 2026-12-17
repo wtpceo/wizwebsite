@@ -116,7 +116,7 @@ export function pickOrgType(message: string): string | null {
 export async function existingMetaLeadIds(ids: string[]): Promise<Set<string>> {
   const clean = ids.filter((id) => /^\d{5,30}$/.test(id))
   if (clean.length === 0) return new Set()
-  const q = new URLSearchParams({ select: "attribution", form: "eq.meta_lead" })
+  const q = new URLSearchParams({ select: "attribution", form: "eq.meta_instant_form" })
   q.set("attribution->>meta_lead_id", `in.(${clean.join(",")})`)
   const res = await rest(`leads?${q.toString()}`)
   const rows = (await res.json()) as { attribution: Record<string, string> | null }[]

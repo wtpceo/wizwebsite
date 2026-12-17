@@ -7,6 +7,7 @@ import { adminConfigured } from "@/lib/crm/admin-auth"
 import { sendLeadSms, leadSmsText } from "@/lib/crm/lead-sms"
 import { fetchRecentMetaLeads, mapMetaLead, metaLeadsConfigured } from "@/lib/crm/meta-leads"
 
+// 저장 form 값: meta_instant_form (측정·광고가 웹 문의와 나눠 본다).
 // 메타 인스턴트 양식 리드를 몇 분마다 가져와 홈페이지 문의와 같은 저장함(leads)·알림 메일·문자로 넘긴다.
 // 12-17 대표 「3 만들자」, Vercel Pro 라 웹훅 대신 Vercel Cron(vercel.json, 10분마다).
 //
@@ -49,6 +50,11 @@ export async function GET(req: Request) {
   }
 
   const fresh = leads.filter((l) => !seen.has(l.id)).sort((a, b) => a.created_time.localeCompare(b.created_time))
+  // 양식 질문 키 이름만 남긴다(값은 남기지 않음). 맞춤 질문 키가 질문 문구에서 자동으로 만들어져 미리 알 수 없기 때문(12-17 광고 리드 요청)
+  if (fresh.length) {
+    const keys = [...new Set(fresh.flatMap((l) => l.fields.map((f) => f.name)))]
+    console.log("[meta-leads] field keys", { forms: [...new Set(fresh.map((l) => l.form_name || l.form_id))], keys })
+  }
   const apiKey = process.env.RESEND_API_KEY
   const resend = apiKey ? new Resend(apiKey) : null
   const adminReady = adminConfigured()
@@ -57,7 +63,7 @@ export async function GET(req: Request) {
   for (const l of fresh) {
     const m = mapMetaLead(l)
     const ok = await saveLead({
-      form: "meta_lead",
+      form: "meta_instant_form",
       name: m.name,
       company: m.company,
       phone: m.phone,
