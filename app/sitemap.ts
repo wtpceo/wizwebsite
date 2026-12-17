@@ -59,6 +59,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/how-we-measure", priority: 0.8, changeFrequency: "monthly", lastmod: "2026-09-09" },
     { path: "/business", priority: 0.9, changeFrequency: "monthly", lastmod: "2026-11-04" },
     { path: "/business/insights", priority: 0.8, changeFrequency: "weekly", lastmod: "2026-12-17" },
+    { path: "/business/insights/viral-marketing", priority: 0.9, changeFrequency: "monthly", lastmod: "2026-12-17" },
+    { path: "/business/insights/influencer-marketing", priority: 0.9, changeFrequency: "monthly", lastmod: "2026-12-17" },
     { path: "/business/insights/performance-marketing", priority: 0.9, changeFrequency: "monthly", lastmod: "2026-12-17" },
     { path: "/business/insights/influencer-seeding", priority: 0.9, changeFrequency: "monthly", lastmod: "2026-11-25" },
     { path: "/business/insights/seo-consulting", priority: 0.9, changeFrequency: "monthly", lastmod: "2026-12-17" },

@@ -13,6 +13,22 @@ export type BizArticle = {
 
 export const BUSINESS_ARTICLES: BizArticle[] = [
   {
+    href: "/business/insights/viral-marketing",
+    kicker: "검색·평판 인사이트",
+    title: "바이럴 마케팅, 기업 실무의 핵심은 브랜드 검색 첫 화면 관리",
+    desc: "바이럴 마케팅 뜻 풀이에서 그치지 않고 실무 담당자와 팀이 알아야 할 브랜드 검색 첫 화면 관리 방법을 정리했습니다. 6가지 진행 종류, 4단계 프로세스, 대행사 사례 검증 기준과 법적 준수 선까지 확인해 보세요.",
+    date: "2026. 12. 17",
+    cover: "/covers/business-viral-marketing.jpg",
+  },
+  {
+    href: "/business/insights/influencer-marketing",
+    kicker: "인플루언서 마케팅",
+    title: "인플루언서 마케팅 뜻부터 방식, 비용, 진행 순서까지 한눈에 보기",
+    desc: "인플루언서 마케팅을 처음 기획하거나 내부 품의를 준비하는 담당자를 위한 전체 지도입니다. 시딩과 유튜브 협업 방식, 채널별 성격, 비용 결정 조건, 대가성 표기와 2차 활용, 7단계 실무 진행 순서를 한 번에 정리했습니다.",
+    date: "2026. 12. 17",
+    cover: "/covers/business-influencer-marketing.jpg",
+  },
+  {
     href: "/business/insights/performance-marketing",
     kicker: "기업 마케팅 · 퍼포먼스",
     title: "퍼포먼스 마케팅 뜻부터 실무 KPI·대행사 선정 기준까지",
