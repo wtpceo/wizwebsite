@@ -7,9 +7,9 @@ import { share } from "@/lib/share-meta"
 // 제목: 접미사 " | 위즈더플래닝"(8자) 포함 70자 이내 유지 → 현재 43자
 const TITLE = "3쪽짜리 사이트가 167쪽보다 먼저 인용됐습니다: 치과 홈페이지 GEO 51일"
 const DESC =
-  "치과 홈페이지를 새로 만들면서 GEO를 함께 설계한 51일의 기록입니다. 167쪽에 블로그 51건, FAQ 22문항을 갖추고도 ChatGPT에 인용되지 않았는데, 같은 지역의 3쪽짜리 사이트는 인용되고 있었습니다. 차이는 콘텐츠 양이 아니라 AI 안내 파일의 성격이었습니다. 목차를 팩트시트로 바꾼 뒤 ChatGPT 답변에 병원이 후보로 등장했고, 답변 속 한 문장이 그 파일의 한 줄과 정확히 일치해 출처를 역추적할 수 있었습니다."
+  "치과 홈페이지를 새로 만들면서 GEO를 함께 설계한 51일의 기록입니다. 167쪽에 블로그 51건, FAQ 22문항을 갖추고도 ChatGPT에 인용되지 않았는데, 같은 지역의 3쪽짜리 사이트는 인용되고 있었습니다. 서버 응답 개선, 크롤러 허용, 본문 보강, 그리고 AI 안내 파일(llms.txt)을 목차에서 팩트시트로 바꾸는 작업까지 함께 마친 뒤 ChatGPT 답변에 병원이 후보로 등장했고, 답변 속 야간진료 안내 문구가 파일에 적은 내용과 일치했습니다."
 // 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
-const META_DESC = "167쪽 치과 사이트보다 3쪽짜리가 먼저 인용된 이유는 AI 안내 파일이었습니다. 목차를 팩트시트로 바꿔 51일 만에 ChatGPT 답변 후보에 오른 기록입니다."
+const META_DESC = "3쪽 사이트에 밀리던 167쪽 치과 홈페이지의 51일 GEO 기록. 기술·글 보강 뒤 ChatGPT 답변 속 문장이 llms.txt 한 줄과 같았던 관찰을 담았습니다."
 const DATE = "2026-09-10"
 const URL = "https://wiztheplanning.com/guide/case-dental-llms-factsheet"
 
@@ -39,8 +39,8 @@ const jsonLd = {
 
 const FAQ = [
   {
-    q: "llms.txt에 무엇을 적어야 AI가 인용하나요?",
-    a: "페이지 목차가 아니라 팩트시트여야 합니다. 이 사례에서 링크 목록만 있던 파일을 상호, 대표원장 자격, 전화, 주소, 좌표, 사업자번호, 요일별 진료시간, 점심시간, 휴진일, 진료 분야, 공식 채널로 채우자 ChatGPT 답변에 병원이 등장했고, 답변 속 '목요일 오후 8시까지 야간진료'라는 문장이 그 파일의 한 줄과 정확히 일치했습니다. 시술 정의와 FAQ 전문은 긴 버전 파일에 따로 두었습니다.",
+    q: "llms.txt에는 무엇을 적나요?",
+    a: "둔다면 페이지 목차보다는 상호, 대표원장 자격, 주소, 전화번호, 요일별 진료시간·휴진일, 진료 분야 같은 기본 사실을 본문과 똑같이 적습니다. 다만 구글은 이 파일을 쓰지 않는다고 밝혔고 OpenAI·Anthropic도 반영을 공식 발표한 적이 없어 인용을 약속하는 파일은 아니며, 저희 사례에서도 서버 응답 개선·크롤러 허용·진료 페이지 21개 보강 등을 같은 기간에 함께 진행했습니다.",
   },
   {
     q: "콘텐츠가 많으면 AI 인용에 유리하지 않나요?",
@@ -169,7 +169,7 @@ export default function Page() {
         <p>
           작업 중간에 이상한 것을 발견했습니다. 같은 지역의 한 치과가 <strong>페이지가 3장뿐인데도</strong> ChatGPT
           답변에 인용되고 있었습니다. 그 시점 우리 쪽은 167쪽, 블로그 51건, FAQ 22문항으로 훨씬 컸는데도 인용되지
-          않았습니다. 차이는 콘텐츠의 양이 아니라 <strong>/llms.txt의 성격</strong>이었습니다.
+          않았습니다. 167쪽짜리 우리 사이트보다 3쪽짜리 인근 치과 사이트가 먼저 인용되는 것을 보고 콘텐츠 양만의 문제는 아니라고 추정했고, 여러 기술·콘텐츠 정비와 함께 <strong>/llms.txt의 구성</strong>을 목차에서 팩트시트로 바꿔 보았습니다.
         </p>
         <div className="mt-6 overflow-x-auto rounded-xl border border-slate-200">
           <table className="w-full min-w-[640px] text-sm">
@@ -224,7 +224,7 @@ export default function Page() {
           <CheckItem><strong>1. 본문을 자사 도메인에 둡니다.</strong> 플랫폼에만 있으면 AI에게는 없는 콘텐츠입니다.</CheckItem>
           <CheckItem><strong>2. 서버에서 완성된 HTML을 보냅니다.</strong> 이걸 놓치면 이후 작업이 전부 무효입니다.</CheckItem>
           <CheckItem><strong>3. 항상 빠르게 열리게 만듭니다.</strong> 콘텐츠보다 먼저입니다.</CheckItem>
-          <CheckItem><strong>4. /llms.txt를 팩트시트로 만듭니다.</strong> 목차로 만들면 인용되지 않습니다. 가장 적은 노력으로 가장 큰 차이가 났던 작업입니다.</CheckItem>
+          <CheckItem><strong>4. (선택) /llms.txt를 팩트시트로 만듭니다.</strong> 구글은 공식 문서에서 이 파일을 쓰지 않는다고 밝혔지만, 다른 서비스를 위해 둔다면 단순 목차가 아니라 본문과 한 글자도 다르지 않은 정확한 기본 사실을 담아 두는 편이 낫습니다.</CheckItem>
           <CheckItem><strong>5. AI 크롤러를 개별 허용합니다.</strong> 기본 설정이 막고 있는 경우가 많습니다. 이 사례에서는 15종을 명시 허용했습니다(<a href="/guide/platform-ai-crawler-status">봇 이름 목록</a>).</CheckItem>
           <CheckItem><strong>6. 사실의 표기를 한 글자까지 통일합니다.</strong></CheckItem>
           <CheckItem><strong>7. 중복 주소를 정리합니다.</strong></CheckItem>

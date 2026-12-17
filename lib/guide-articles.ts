@@ -157,6 +157,7 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     title: "llms.txt란? AI에게 사이트를 안내하는 파일과 실제 인용 기록",
     desc: "검색엔진이 공식 지원을 발표한 표준이 아니라 2024년에 나온 제안입니다. 넣는다고 순위가 오르지도 않습니다. 그런데 저희 실측에서는 ChatGPT 답변 문장이 이 파일의 한 줄과 정확히 일치했습니다.",
     date: "2026. 9. 11",
+    updated: "2026. 12. 17",
     related: ["/guide/ai-crawler-names", "/guide/case-dental-llms-factsheet", "/guide/what-ai-quotes"],
   },
   {
@@ -175,8 +176,9 @@ export const GUIDE_ARTICLES: GuideArticle[] = [
     icon: FileSearch,
     kicker: "치과 사례 · 홈페이지 제작 + GEO",
     title: "3쪽짜리 사이트가 167쪽보다 먼저 인용됐습니다: 치과 홈페이지 GEO 51일",
-    desc: "167쪽에 블로그 51건, FAQ 22문항을 갖추고도 ChatGPT에 인용되지 않았는데, 같은 지역의 3쪽짜리 사이트는 인용되고 있었습니다. 차이는 AI 안내 파일의 성격이었습니다. 목차를 팩트시트로 바꾼 뒤 ChatGPT 답변에 병원이 등장했고, 답변 속 한 문장으로 출처를 역추적했습니다.",
+    desc: "167쪽에 블로그 51건, FAQ 22문항을 갖추고도 ChatGPT에 인용되지 않았는데, 같은 지역의 3쪽짜리 사이트는 인용되고 있었습니다. 서버 응답 개선, 크롤러 허용, 본문 보강, 그리고 AI 안내 파일(llms.txt)을 목차에서 팩트시트로 바꾸는 작업까지 함께 마친 뒤 ChatGPT 답변에 병원이 후보로 등장했고, 답변 속 야간진료 안내 문구가 파일에 적은 내용과 일치했습니다.",
     date: "2026. 9. 10",
+    updated: "2026. 12. 17",
     related: ["/guide/dental-geo", "/guide/case-urology-clinic", "/guide/naver-blocks-ai-crawlers"],
   },
   {

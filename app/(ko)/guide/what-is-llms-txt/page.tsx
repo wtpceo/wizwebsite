@@ -192,7 +192,7 @@ export default function Page() {
           <CheckItem>표준이 아니라 제안입니다. 효과를 보장하는 장치로 팔면 안 됩니다.</CheckItem>
           <CheckItem>순위와는 무관합니다. 본문이 먼저입니다.</CheckItem>
           <CheckItem>크롤러 접근이 열려 있어야 의미가 생깁니다. robots.txt가 먼저입니다.</CheckItem>
-          <CheckItem>목차로 쓰면 효과가 없고, 팩트시트로 쓰면 답변 문장이 됩니다(저희 실측 기준).</CheckItem>
+          <CheckItem>이 파일이 인용이나 노출 효과를 약속하지는 않으므로, 만들어 둔다면 단순 목차 대신 본문과 일치하는 정확한 사실로 채워 두는 정도로 접근하시기 바랍니다.</CheckItem>
           <CheckItem>본문과 불일치하면 오히려 해롭습니다.</CheckItem>
         </ul>
         <p>

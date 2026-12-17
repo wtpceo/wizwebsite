@@ -5,9 +5,9 @@ import { share } from "@/lib/share-meta"
 
 const TITLE = "Dental Case Study: A 3-Page Site Got Cited First"
 const DESC =
-  "A 167-page dental website with 51 blog posts and 22 FAQs was not cited by ChatGPT, while a 3-page site nearby was. The difference was the AI guide file. After rewriting llms.txt as a fact sheet, the clinic appeared in ChatGPT answers."
+  "A 167-page dental website with 51 blog posts and 22 FAQs was not cited by ChatGPT, while a 3-page site nearby was. Updating llms.txt into a fact sheet was one piece of a broader technical and content overhaul, after which the clinic began appearing in ChatGPT answers."
 // 12-02 Ahrefs '메타 설명이 김' 대응: 검색 결과용 짧은 설명(Gemini). 화면의 소개 문장 DESC 는 그대로 둔다
-const META_DESC = "Rewriting llms.txt as a fact sheet got a 167-page dental site into ChatGPT answers after a 3-page nearby site was cited first. Read the case study."
+const META_DESC = "A 167-page dental site reworked HTML delivery, crawler access, 21 pages, and llms.txt over 51 days, and later appeared in ChatGPT answers. Read the case study."
 const DATE = "2026-09-15"
 const PATH = "/en/insights/case-dental-llms-txt"
 const URL = `https://wiztheplanning.com${PATH}`
@@ -32,8 +32,8 @@ export const metadata: Metadata = share({
 
 const FAQ = [
   {
-    q: "What should llms.txt contain if you want AI assistants to cite you?",
-    a: "Facts, not a table of contents. In this case, the file started as a list of page links. Once it held the clinic's name, the lead dentist's credentials, phone number, address, coordinates, business registration number, opening hours by day, lunch break, closed days, treatment areas and official channels, the clinic appeared in ChatGPT answers. One sentence in an answer, \"open until 8 p.m. on Thursdays\", matched a single line in that file. Treatment definitions and the full FAQ went into a separate, longer file.",
+    q: "What do you put in llms.txt?",
+    a: "If you choose to host one, list core facts (clinic name, credentials, phone, address, daily hours, closed days, treatments, and official channels) matching your site pages rather than a list of links. Because Google states it ignores llms.txt and neither OpenAI nor Anthropic has announced using it, the file is not a promise of AI citations; in our case, it was paired with server-side HTML delivery, faster response times, crawler access, URL cleanup, and 21 updated pages.",
   },
   {
     q: "Doesn't more content make AI citation more likely?",
@@ -119,8 +119,9 @@ export default function Page() {
       <EnArticle href={PATH} kicker="Case study" title={TITLE} description={DESC} date="September 15, 2026" readingMinutes={8}>
         <p>
           A dental clinic's new 167-page website was not being cited by ChatGPT, while a 3-page competitor site was. After the
-          team rewrote the site's llms.txt file from a table of contents into a fact sheet, ChatGPT began naming the clinic in its
-          answers, and one sentence in those answers could be traced back to a single line in that file.
+          team improved server response times, allowed 15 AI crawlers, updated 21 treatment pages, and rewrote llms.txt from a
+          table of contents into a fact sheet, ChatGPT began naming the clinic in its answers, including an evening-hours phrase
+          matching a line in that file.
         </p>
         <p>
           WIZ THE PLANNING, a Seoul-based marketing agency operating since 2016, built a new website for a dental clinic in a busy
@@ -201,8 +202,8 @@ export default function Page() {
         <p>
           Midway through the project, the team noticed something odd. A dental clinic in the same area had a site with just 3
           pages, yet ChatGPT was citing it. At that point this clinic's site was far bigger, with 167 pages, 51 blog posts and 22
-          FAQ entries, and it was not being cited. The difference was not the amount of content. It was what kind of file
-          /llms.txt was.
+          FAQ entries, and it was not being cited. Seeing a 3-page nearby site cited ahead of our 167-page site led us to
+          suspect content volume alone was not the answer, so alongside wider site fixes we tested reshaping /llms.txt.
         </p>
         <div className="mt-6 overflow-x-auto rounded-xl border border-slate-200">
           <table className="w-full min-w-[560px] text-sm">
@@ -265,8 +266,9 @@ export default function Page() {
             <strong>Make pages load fast, every time.</strong> This comes before content.
           </li>
           <li>
-            <strong>Make /llms.txt a fact sheet.</strong> As a table of contents, it does not get cited. This was the smallest
-            effort with the biggest difference.
+            <strong>(Optional) Make /llms.txt a fact sheet.</strong> If you keep /llms.txt, make it a fact sheet aligned
+            word-for-word with your on-page facts. Note that Google states it does not use this file, and no AI company has
+            announced using it for answers.
           </li>
           <li>
             <strong>Allow AI crawlers one by one.</strong> Default settings often block them. In this case, 15 were explicitly
