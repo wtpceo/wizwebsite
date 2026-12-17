@@ -26,14 +26,15 @@
 ## 기업 마케팅 (B2B)
 
 - [기업 마케팅 대행 안내](https://wiztheplanning.com/business): 마케팅 담당자가 있는 조직 대상 대행 서비스. AI 검색 노출 측정·웹사이트·SEO·콘텐츠·광고 운영과 월간 리포트. 금액은 제안서로 안내 · 최소 3개월 · 온보딩 기준선 측정 별도.
-- [기업 마케팅 인사이트](https://wiztheplanning.com/business/insights): 마케팅 담당자를 위한 실무 글 목록. RFP·대행사 선정·수수료 구조·인하우스 비교·성과 보고서·SEO·IMC·숏폼·유튜버 섭외.
+- [기업 마케팅 인사이트](https://wiztheplanning.com/business/insights): 마케팅 담당자를 위한 실무 글 목록. 퍼포먼스 마케팅·RFP·대행사 선정·수수료 구조·인하우스 비교·성과 보고서·SEO·IMC·숏폼·유튜버 섭외.
 - [IMC 뜻(통합 마케팅)과 전략 수립 5단계, 기획 예시](https://wiztheplanning.com/business/insights/imc-marketing): 통합 마케팅 커뮤니케이션(IMC)의 뜻과 실무에서 맞추는 세 가지(메시지·소재·측정), 매체 대행과 IMC 대행 비교, 상황 분석부터 측정 기준까지 전략 수립 5단계, 가상 예시, 측정 단계 실제 기록(지면 비중 1.3%→30%, AI 언급률 17%→93%), 대행사에 물어볼 다섯 가지.
+- [퍼포먼스 마케팅 뜻부터 실무 KPI·대행사 선정 기준까지](https://wiztheplanning.com/business/insights/performance-marketing): 퍼포먼스 마케팅의 뜻과 브랜드 광고와의 차이, KPI 4개(CPC·전환율·CPA·ROAS)의 정의와 쓰는 때, 운영 매체 5곳과 매체 자동화, NCSolutions 2023 조사(추가 매출의 49%가 소재, 타겟팅 11%), 결제 서비스 기업 메타 3주(문의 버튼 클릭 1건당 약 1만 8천 원)와 예약 기여를 셀 수 없던 펜션 24일 기록, 대행사 선정 때 확인할 7가지, FAQ 5개.
 - [인플루언서 시딩, 대행사·플랫폼 비교 전 회사가 정할 7가지 기준](https://wiztheplanning.com/business/insights/influencer-seeding): 인플루언서 시딩을 맡기기 전 품의서·브리프에 담을 일곱 가지(목표, 무상 발송·유료 협찬 구분, 받을 사람 기준, 시딩 키트, 2차 활용 범위, 공정위 광고 표시, 결과 기록), 직접 진행·시딩 플랫폼·시딩 대행사 비교, 비용이 정해지는 조건, FAQ 5개.
 - [SEO 컨설팅 맡기면 첫 달에 무엇을 보고 바꾸나: 기업 SEO 실측 사례](https://wiztheplanning.com/business/insights/seo-consulting): SEO 컨설팅 첫 달에 보는 네 가지(노출 검색어와 서비스 대조, 페이지 제목, 내부 키워드 중복, 색인 요청)를 자사 사이트 구글 서치콘솔 90일 실측(노출 검색어 506개, 'seo' 포함 51개·노출 456회)과 11/10 제목 변경 기록으로 정리. 계약 최소 3개월, 금액은 제안서, 순위 보장 없음.
 - [숏폼 제작 산출물 목록과 비용 견적서 보는 법](https://wiztheplanning.com/business/insights/shortform-production): 숏폼 제작 하루 촬영으로 받는 세로 편집본, 광고 하이라이트, 채널별 사진과 자막 목록부터 장면 구성안 기획, 견적서 항목 분리, 월간 리포트 확인 기준까지 기업 담당자용 실무 기준을 정리했습니다.
 - [유튜버 섭외 비용·단가 산정 기준과 플랫폼·대행사·직접 연락 비교](https://wiztheplanning.com/business/insights/youtuber-casting): 유튜버 섭외 단가가 정해지는 조건(최근 영상 조회수, 제작 방식, 2차 활용, 독점 여부), 섭외 플랫폼·에이전시·직접 연락 세 경로 비교표, 채널 데이터로 후보를 거르는 다섯 가지 지표, 계약과 유료 광고 표시에서 챙길 조항, FAQ 5개.
 - [마케팅 대행사 수수료 구조 3가지: 어디서 손해가 나는가](https://wiztheplanning.com/business/insights/marketing-agency-fee): 정액·광고비 연동·성과형 세 구조의 차이와 손해 지점, 계약서 확인 항목, 위즈더플래닝의 과금 방식과 온보딩비를 분리한 이유.
-- [광고대행사 선정 기준과 평가표](https://wiztheplanning.com/business/insights/agency-selection-criteria): 제안서를 점수로 바꾸는 6개 축과 배점 예시, 레퍼런스를 재현 가능성으로 검증하는 질문 3개, 계약서 확인 6가지, 대행사 교체 시 인수인계 목록.
+- [광고대행사 선정 기준과 평가표](https://wiztheplanning.com/business/insights/agency-selection-criteria): 요청서→평가표→수수료 확인으로 이어지는 고르는 순서, 제안서를 점수로 바꾸는 6개 축과 배점 예시, 레퍼런스를 재현 가능성으로 검증하는 질문 3개, 계약서 확인 6가지, 대행사 교체 시 인수인계 목록.
 - [마케팅 대행사 RFP에 넣어야 할 12가지](https://wiztheplanning.com/business/insights/marketing-agency-rfp): 제안을 받는 대행사 관점에서 정리한 RFP 항목 12개, 성과 정의 4단계, 평가 배점 축 6개, 제안서에서 걸러야 할 5가지.
 - [인하우스 vs 대행사: 마케터 1명 실제 비용과 업무를 나누는 기준](https://wiztheplanning.com/business/insights/inhouse-vs-agency): 2026년 4대보험 요율로 계산한 인하우스 마케터 1명의 실제 비용(연봉 4,800만 원 가정 시 약 5,678만 원), 업무별로 안에 둘 일과 밖에 맡길 일, 첫 담당자 채용 순서, 대행사를 써도 회사가 쥐고 있어야 할 계정·원본·측정 기준.
 - [광고 효율 개선 사례: 결제 서비스 기업 메타 광고 3주](https://wiztheplanning.com/business/insights/case-payment-meta-ads): 익명 기업의 메타 광고 3주 기록. 134만 6,417원으로 랜딩 조회 19,484건, 문의 버튼 클릭 75건(건당 약 1만 8천 원). 지면별로 나눠 찾은 효율 하락 원인과 광고주 어드민과 맞춰 보고 취소한 숫자까지 공개.

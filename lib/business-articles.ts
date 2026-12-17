@@ -13,6 +13,14 @@ export type BizArticle = {
 
 export const BUSINESS_ARTICLES: BizArticle[] = [
   {
+    href: "/business/insights/performance-marketing",
+    kicker: "기업 마케팅 · 퍼포먼스",
+    title: "퍼포먼스 마케팅 뜻부터 실무 KPI·대행사 선정 기준까지",
+    desc: "퍼포먼스 마케팅의 정확한 뜻과 브랜드 광고와의 차이, 실무에서 관리하는 주요 KPI(CPC·CPA·ROAS), 매체 자동화 운영 방식, 대행사를 고를 때 마케팅 담당자가 확인해야 할 기준까지 실제 집행 기록과 함께 정리했습니다.",
+    date: "2026. 12. 17",
+    cover: "/covers/business-performance-marketing.jpg",
+  },
+  {
     href: "/business/insights/influencer-seeding",
     kicker: "기업 마케팅 · 인플루언서",
     title: "인플루언서 시딩, 대행사·플랫폼 비교 전 회사가 정할 7가지 기준",
@@ -68,6 +76,7 @@ export const BUSINESS_ARTICLES: BizArticle[] = [
     title: "광고 효율 개선 사례: 결제 서비스 기업 메타 광고 3주, 고쳐 쓴 보고서",
     desc: "해외 결제 서비스 기업의 메타 광고 3주 기록입니다. 134만 원으로 랜딩 조회 1만 9천 건을 만들었고, 중간에 나빠진 숫자의 원인과 보고서에서 스스로 취소한 숫자까지 적었습니다.",
     date: "2026. 10. 31",
+    updated: "2026. 12. 17",
     cover: "/covers/business-case-payment-meta-ads.jpg",
   },
   {
@@ -92,6 +101,7 @@ export const BUSINESS_ARTICLES: BizArticle[] = [
     title: "마케팅 대행사 수수료 구조 3가지: 어디서 손해가 나는가",
     desc: "정액·광고비 연동·성과형 셋의 차이와 구조마다 광고주가 손해 보는 지점, 계약서에서 확인할 여섯 가지, 그리고 저희가 받는 방식과 온보딩비를 따로 두는 이유를 공개합니다.",
     date: "2026. 10. 10",
+    updated: "2026. 12. 17",
     cover: "/covers/business-fee.jpg",
   },
   {
@@ -100,6 +110,7 @@ export const BUSINESS_ARTICLES: BizArticle[] = [
     title: "광고대행사 선정 기준 6가지와 평가표: 계약서에서 확인할 것까지",
     desc: "제안서를 점수로 바꾸는 여섯 축과 배점 예시, 레퍼런스를 재현 가능성으로 확인하는 법, 계약서에서 확인할 여섯 가지, 대행사를 바꿀 때 챙길 것까지 제안을 받는 쪽에서 정리했습니다.",
     date: "2026. 9. 30",
+    updated: "2026. 12. 17",
     cover: "/covers/business-agency-selection.jpg",
   },
   {
@@ -108,7 +119,7 @@ export const BUSINESS_ARTICLES: BizArticle[] = [
     title: "마케팅 대행사 RFP에 넣어야 할 12가지: 제안을 받는 쪽에서 본 기준",
     desc: "RFP가 비어 있으면 제안서도 비어서 돌아옵니다. 비교 가능한 제안을 받으려면 과제 정의부터 계정 소유권, 보고 체계, 평가 배점까지 적혀 있어야 합니다. 제안을 받는 대행사 입장에서 무엇이 있으면 정확한 견적이 나오는지 정리했습니다.",
     date: "2026. 9. 20",
-    updated: "2026. 9. 20",
+    updated: "2026. 12. 17",
     cover: "/covers/business-rfp.jpg",
   },
 ]

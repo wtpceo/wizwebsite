@@ -10,6 +10,7 @@ const TITLE = "광고대행사 선정 기준 6가지와 평가표: 계약서에�
 const DESC =
   "제안서를 나란히 놓고 점수를 매길 축은 여섯 개면 충분합니다. 배점을 공개해야 제안의 초점이 맞고, 레퍼런스는 숫자를 다시 잴 수 있는지로 확인합니다. 광고대행사 계약서에서 확인할 여섯 가지와 해지할 때 챙길 것까지 제안을 받는 쪽에서 정리했습니다."
 const DATE = "2026-09-30"
+const MODIFIED = "2026-12-17" // 12-17 보강: 고르는 순서 구역, 평가표 아래 수수료 문장, FAQ 수수료율(콘텐츠 리드 보강안, 대표 승인)
 const URL = "https://wiztheplanning.com/business/insights/agency-selection-criteria"
 
 export const metadata: Metadata = share({
@@ -18,6 +19,7 @@ export const metadata: Metadata = share({
   keywords: [
     "광고대행사 선정 기준", "대행사 평가표", "마케팅 대행사 비교", "광고대행사 계약서",
     "광고대행사 계약해지", "광고대행사 선정 공고", "대행사 선정",
+    "광고대행사 고르는 법", "광고대행사 수수료", "광고대행사 수수료율",
   ],
   alternates: { canonical: "/business/insights/agency-selection-criteria" },
   openGraph: { images: ["/covers/business-agency-selection.jpg"], title: TITLE, description: DESC, url: URL, type: "article" },
@@ -29,7 +31,7 @@ const jsonLd = {
   headline: TITLE,
   description: DESC,
   datePublished: DATE,
-  dateModified: DATE,
+  dateModified: MODIFIED,
   inLanguage: "ko",
   author: { "@id": "https://wiztheplanning.com/#organization" },
   publisher: { "@id": "https://wiztheplanning.com/#organization" },
@@ -60,6 +62,10 @@ const FAQ = [
   {
     q: "제안사는 몇 곳까지 받는 게 좋나요?",
     a: "3곳 내외를 권합니다. 두 곳이면 비교 기준이 서지 않고, 다섯 곳을 넘어가면 평가에 드는 시간이 과제 규모보다 커집니다. 후보를 늘리기 전에 요청서를 먼저 정리하는 편이 결과가 좋습니다.",
+  },
+  {
+    q: "광고대행사 수수료율은 어떻게 비교하나요?",
+    a: "대행 수수료는 단순 금액만 두고 비교하기보다 정액, 광고비 연동, 성과형 중 어떤 구조인지부터 구분해야 합니다. 제시된 요율이 같더라도 무엇에 연동되는지에 따라 실제 지출 금액과 손해가 나는 지점이 달라지기 때문입니다. 구조별 특징과 구체적인 비교 기준은 마케팅 대행사 수수료 구조 3가지에서 확인할 수 있습니다.",
   },
 ]
 
@@ -120,6 +126,19 @@ export default function Page() {
           다루고, 나란히 놓고 볼 수 있습니다.
         </p>
 
+        <h2>실무자를 위한 광고대행사 고르는 법과 확인 순서</h2>
+        <p>
+          제안서를 받기 전에는 먼저 우리의 과제와 현재 상태, 예산 기준을 담은 요청서를 명확히 정리해야
+          합니다. <a href="/business/insights/marketing-agency-rfp">마케팅 대행사 RFP에 넣어야 할 12가지</a>를
+          바탕으로 기준선을 세워 두어야 대행사마다 제각각인 제안서를 같은 기준으로 검토할 수 있습니다.
+        </p>
+        <p>
+          요청서를 통해 제안서가 모였다면 이 글의 평가표에 있는 여섯 축에 따라 과제 이해도와 실행 계획을
+          채점합니다. 이후 계약 직전 단계에서{" "}
+          <a href="/business/insights/marketing-agency-fee">마케팅 대행사 수수료 구조 3가지</a>를 확인해 비용
+          정산 방식에서 손해가 나는 지점을 미리 짚어 보면 선정 과정의 빈틈을 줄일 수 있습니다.
+        </p>
+
         <h2>선정 기준을 먼저 만들면 제안서가 달라집니다</h2>
         <p>
           저희는 제안을 보내는 쪽입니다. 같은 과제라도 요청서에 평가 기준이 있으면 제안서의 내용이
@@ -160,6 +179,12 @@ export default function Page() {
             </tbody>
           </table>
         </div>
+        <p>
+          평가표의 &lsquo;비용 구조&rsquo; 항목에 점수를 매길 때는 제시된 금액의 크고 작음보다 수수료가
+          무엇에 연동되는지를 먼저 살펴야 합니다. 요율이 같아도 연동 기준에 따라 실제 청구 금액이 달라지므로{" "}
+          <a href="/business/insights/marketing-agency-fee">마케팅 대행사 수수료 구조 3가지</a>를 참고해 우리
+          회사에 손해가 나는 지점은 없는지 점검해 보시기 바랍니다.
+        </p>
         <p>
           회사 규모, 업력, 수상 이력을 넣고 싶다면 별도 축으로 두되 배점을 낮게 두시길 권합니다. 실행
           품질과 직접 이어지지 않는데 점수가 크면, 큰 회사가 자동으로 이기는 표가 됩니다.

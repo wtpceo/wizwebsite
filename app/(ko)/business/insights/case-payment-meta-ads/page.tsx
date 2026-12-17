@@ -12,6 +12,7 @@ const TITLE = "광고 효율 개선 사례: 결제 서비스 기업 메타 광�
 const DESC =
   "해외 결제 서비스 기업의 메타 광고 3주 기록입니다. 134만 원으로 랜딩 조회 1만 9천 건을 만들었고, 중간에 나빠진 숫자의 원인과 보고서에서 스스로 취소한 숫자까지 적었습니다."
 const DATE = "2026-10-31"
+const MODIFIED = "2026-12-17" // 12-17 새 글(퍼포먼스 마케팅) KPI 절로 가는 문장 한 개(콘텐츠 리드 A1, Gemini)
 const URL = "https://wiztheplanning.com/business/insights/case-payment-meta-ads"
 
 export const metadata: Metadata = share({
@@ -28,7 +29,7 @@ const jsonLd = {
   headline: TITLE,
   description: DESC,
   datePublished: DATE,
-  dateModified: DATE,
+  dateModified: MODIFIED,
   inLanguage: "ko",
   author: { "@id": "https://wiztheplanning.com/#organization" },
   publisher: { "@id": "https://wiztheplanning.com/#organization" },
@@ -199,6 +200,11 @@ export default function Page() {
         <p>
           다만 75건은 문의 버튼을 누른 횟수이고 실제 상담으로 이어진 건수는 아닙니다. 그 숫자는 가맹점 쪽에만 있어서
           광고주에게 요청해 두었습니다. 그 값을 받아야 문의 한 건의 진짜 값을 셀 수 있습니다.
+        </p>
+        <p>
+          문의 한 건의 값(CPA) 같은 지표를 전환율이나 ROAS 등 다른 KPI와 함께 어떻게 읽는지는{" "}
+          <a href="/business/insights/performance-marketing#kpi">퍼포먼스 마케팅 실무 KPI 읽는 법</a>에 정리해
+          두었습니다.
         </p>
 
         <BizContactNote>

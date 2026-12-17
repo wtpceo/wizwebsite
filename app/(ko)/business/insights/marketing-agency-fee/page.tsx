@@ -12,7 +12,7 @@ const TITLE = "마케팅 대행사 수수료 구조 3가지: 어디서 손해가
 const DESC =
   "대행 수수료는 정액, 광고비 연동, 성과형 셋 중 하나이거나 그 조합입니다. 구조마다 광고주가 손해 보는 지점이 다릅니다. 세 구조의 차이와 계약서에서 확인할 조항, 그리고 저희가 받는 방식과 온보딩비를 따로 두는 이유를 공개합니다."
 const DATE = "2026-10-10"
-const MODIFIED = "2026-11-04" // 금액 대신 「제안서로」(사장님 11-04)
+const MODIFIED = "2026-12-17" // 12-17 세 구조 표 뒤에 새 글(퍼포먼스 마케팅) 선정 기준 절로 가는 문장(콘텐츠 리드 A1). 11-04 금액 대신 「제안서로」
 const URL = "https://wiztheplanning.com/business/insights/marketing-agency-fee"
 
 export const metadata: Metadata = share({
@@ -156,6 +156,11 @@ export default function Page() {
             </tbody>
           </table>
         </div>
+        <p>
+          성과형을 검토한다면 무엇을 전환으로 세고 어떤 지표로 볼지 먼저 정해야 하는데, 그 기준은{" "}
+          <a href="/business/insights/performance-marketing#agency-criteria">퍼포먼스 마케팅 대행사 선정 기준</a>에
+          정리했습니다.
+        </p>
 
         <h2>광고대행사 수수료율이 같아도 금액이 달라집니다</h2>
         <p>

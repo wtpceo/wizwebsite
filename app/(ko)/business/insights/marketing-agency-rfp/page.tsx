@@ -8,6 +8,7 @@ const TITLE = "마케팅 대행사 RFP에 넣어야 할 12가지: 제안을 받�
 const DESC =
   "RFP가 비어 있으면 제안서도 비어서 돌아옵니다. 비교 가능한 제안을 받으려면 과제 정의부터 계정 소유권, 보고 체계, 평가 배점까지 적혀 있어야 합니다. 제안을 받는 대행사 입장에서 무엇이 있으면 정확한 견적이 나오는지 정리했습니다."
 const DATE = "2026-09-20"
+const MODIFIED = "2026-12-17" // 12-17 예산 구역 '대행료 산정 방식'에 수수료 글 링크(콘텐츠 리드 보강안 4, 팀장 대안)
 const URL = "https://wiztheplanning.com/business/insights/marketing-agency-rfp"
 
 export const metadata: Metadata = share({
@@ -27,7 +28,7 @@ const jsonLd = {
   headline: TITLE,
   description: DESC,
   datePublished: DATE,
-  dateModified: DATE,
+  dateModified: MODIFIED,
   inLanguage: "ko",
   author: { "@id": "https://wiztheplanning.com/#organization" },
   publisher: { "@id": "https://wiztheplanning.com/#organization" },
@@ -168,7 +169,7 @@ export default function Page() {
           할지 제안하게 하는 편이 낫습니다.
         </p>
         <p>
-          대행료 산정 방식도 미리 정해 두면 좋습니다. 공개 자료에서는 광고비 연동형의 경우{" "}
+          <a href="/business/insights/marketing-agency-fee">대행료 산정 방식</a>도 미리 정해 두면 좋습니다. 공개 자료에서는 광고비 연동형의 경우{" "}
           <a href="https://lab.studioplanc.com/marketing-agency-cost-guide/" target="_blank" rel="noopener nofollow">
             보통 15~20%, 월 500만원 이상 집행 시 12%까지 협상이 가능하다고 설명
           </a>
