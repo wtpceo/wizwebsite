@@ -72,6 +72,7 @@ export default function Footer() {
               <div className="flex space-x-4">
                 <Link href="/terms" className="hover:underline">이용약관</Link>
                 <Link href="/privacy" className="hover:underline">개인정보처리방침</Link>
+                <Link href="/data-deletion" className="hover:underline">데이터 삭제 요청</Link>
               </div>
             </div>
 
