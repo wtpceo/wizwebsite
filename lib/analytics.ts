@@ -62,6 +62,25 @@ export function trackFormError(form: string, field: string, reason: "empty" | "f
   gaEvent("form_error", { form, field, reason })
 }
 
+/** 문의 전송 실패 — 서버가 200이 아닌 답을 준 경우. 상태 코드를 같이 남긴다 */
+export class FormSendHttpError extends Error {
+  status: number
+  constructor(status: number) {
+    super(`http_${status}`)
+    this.status = status
+  }
+}
+
+/**
+ * 문의 전송 실패. 보내기를 눌렀는데 서버에 닿지 못했거나(network) 서버가 거절한 경우(http_400·429·500 등).
+ * 12-24 대표 승인: 메타 방문자 폼 시작 6건·제출 0건을 보고, 실패가 조용히 사라지지 않게 남긴다.
+ * 어느 폼인지와 이유만 GA4로 보낸다(입력한 값은 보내지 않는다). Meta 픽셀에는 보내지 않는다.
+ */
+export function trackFormSendFail(form: string, err: unknown) {
+  const reason = err instanceof FormSendHttpError ? `http_${err.status}` : "network"
+  gaEvent("form_send_fail", { form, reason })
+}
+
 /** 범용 이벤트 — GA4 + Meta 커스텀 이벤트로 함께 전송 */
 export function trackEvent(eventName: string, params: EventParams = {}) {
   gaEvent(eventName, params)

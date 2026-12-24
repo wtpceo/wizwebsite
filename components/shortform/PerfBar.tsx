@@ -1,7 +1,7 @@
 "use client"
 import { useState } from "react"
 import { readAttribution } from "@/lib/attribution"
-import { trackContactSubmit, trackFormError } from "@/lib/analytics"
+import { trackContactSubmit, trackFormError, FormSendHttpError, trackFormSendFail } from "@/lib/analytics"
 import { CONTACT } from "./content"
 import { useFormGuard } from "@/components/forms/FormGuard"
 import { isPhoneOk } from "@/lib/phone-check"
@@ -48,10 +48,11 @@ export default function PerfBar() {
           language: "서비스 쪽 무료 상담",
         }),
       })
-      if (!res.ok) throw new Error("failed")
+      if (!res.ok) throw new FormSendHttpError(res.status)
       trackContactSubmit({ lead: true })
       setStatus("done")
-    } catch {
+    } catch (e) {
+      trackFormSendFail("perf_bar", e)
       setStatus("error")
       setErr("보내지 못했습니다. 1670-0704로 전화 주세요.")
     }

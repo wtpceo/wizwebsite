@@ -4,7 +4,7 @@ import { useState } from "react"
 import { Loader2, CheckCircle2 } from "lucide-react"
 import Link from "next/link"
 import { readAttribution } from "@/lib/attribution"
-import { trackBusinessProposalSubmit } from "@/lib/analytics"
+import { trackBusinessProposalSubmit, FormSendHttpError, trackFormSendFail } from "@/lib/analytics"
 import { useFormGuard } from "@/components/forms/FormGuard"
 
 // 기업 제안 요청 폼.
@@ -86,10 +86,11 @@ export default function BusinessContactForm() {
           language: "기업 제안 요청",
         }),
       })
-      if (!res.ok) throw new Error("failed")
+      if (!res.ok) throw new FormSendHttpError(res.status)
       trackBusinessProposalSubmit({ budget: f.budget, timing: f.timing, services: needs })
       setStatus("done")
-    } catch {
+    } catch (e) {
+      trackFormSendFail("business", e)
       setStatus("error")
       setErr("전송에 실패했습니다. 잠시 뒤 다시 시도하시거나 wiz@wiztheplanning.com 으로 보내 주세요.")
     }

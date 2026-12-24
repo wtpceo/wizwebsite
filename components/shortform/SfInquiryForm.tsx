@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react"
 import { readAttribution } from "@/lib/attribution"
-import { trackContactSubmit, trackFormError } from "@/lib/analytics"
+import { trackContactSubmit, trackFormError, FormSendHttpError, trackFormSendFail } from "@/lib/analytics"
 import { CONTACT, INTEREST } from "./content"
 import { useFormGuard } from "@/components/forms/FormGuard"
 import { isPhoneOk } from "@/lib/phone-check"
@@ -119,10 +119,11 @@ export default function SfInquiryForm() {
           language: "문의하기 쪽",
         }),
       })
-      if (!res.ok) throw new Error("failed")
+      if (!res.ok) throw new FormSendHttpError(res.status)
       trackContactSubmit({ industry: org, lead: true })
       setStatus("done")
-    } catch {
+    } catch (e) {
+      trackFormSendFail("contact", e)
       setStatus("error")
       setErr(`보내지 못했습니다. 잠시 뒤 다시 보내시거나 ${CONTACT.tel}로 전화 주세요.`)
     }

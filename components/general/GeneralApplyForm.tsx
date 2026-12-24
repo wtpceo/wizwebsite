@@ -5,7 +5,7 @@ import { motion, type Variants } from "framer-motion"
 import { CheckCircle2, ChevronRight, Loader2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
-import { trackGeneralDiagnosisSubmit } from "@/lib/analytics"
+import { trackGeneralDiagnosisSubmit, FormSendHttpError, trackFormSendFail } from "@/lib/analytics"
 import { readAttribution } from "@/lib/attribution"
 import { useFormGuard } from "@/components/forms/FormGuard"
 
@@ -109,11 +109,12 @@ export default function GeneralApplyForm({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       })
-      if (!res.ok) throw new Error("전송 실패")
+      if (!res.ok) throw new FormSendHttpError(res.status)
       trackGeneralDiagnosisSubmit({ industry: form.industry, source: form.source, budget: form.budget })
       setDone(true)
       setForm({ store: "", name: "", phone: "", region: "", industry: "", homepage: "", budget: "", source: "" })
-    } catch {
+    } catch (e) {
+      trackFormSendFail("diagnosis", e)
       alert("전송 중 문제가 발생했습니다. 전화(1670-0704)로 문의해 주세요.")
     } finally {
       setSubmitting(false)
