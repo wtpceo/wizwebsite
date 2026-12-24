@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { Loader2, CheckCircle2 } from "lucide-react"
 import { readAttribution } from "@/lib/attribution"
-import { trackForeignContactSubmit } from "@/lib/analytics"
+import { trackForeignContactSubmit, FormSendHttpError, trackFormSendFail } from "@/lib/analytics"
 import { useFormGuard } from "@/components/forms/FormGuard"
 
 // 영문 B2B 문의 폼. 해외 담당자는 전화보다 메일이 기본이라 이메일을 필수로, 전화는 선택으로 둔다.
@@ -59,10 +59,11 @@ export default function EnContactForm() {
           language: "English 문의 (B2B)",
         }),
       })
-      if (!res.ok) throw new Error("failed")
+      if (!res.ok) throw new FormSendHttpError(res.status)
       trackForeignContactSubmit({ form: "en_contact", locale: "en", interest: f.interest })
       setStatus("done")
-    } catch {
+    } catch (e) {
+      trackFormSendFail("en", e)
       setStatus("error")
       setErr("Something went wrong. Please try again, or email us at wiz@wiztheplanning.com.")
     }

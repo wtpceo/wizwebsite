@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import { readAttribution } from "@/lib/attribution"
-import { trackForeignContactSubmit } from "@/lib/analytics"
+import { trackForeignContactSubmit, FormSendHttpError, trackFormSendFail } from "@/lib/analytics"
 import { useFormGuard } from "@/components/forms/FormGuard"
 import { INTL_LANG_TAG, type IntlHomeCopy, type IntlLocale } from "@/lib/intl/home"
 
@@ -55,10 +55,11 @@ export default function IntlContactForm({ locale, t, source }: { locale: IntlLoc
           language: INTL_LANG_TAG[locale],
         }),
       })
-      if (!res.ok) throw new Error("failed")
+      if (!res.ok) throw new FormSendHttpError(res.status)
       trackForeignContactSubmit({ form: `${locale}_home` as "en_home", locale, interest: picked.join(",") || "none" })
       setStatus("done")
-    } catch {
+    } catch (e) {
+      trackFormSendFail("intl", e)
       setStatus("error")
       setErr(f.errSend)
     }

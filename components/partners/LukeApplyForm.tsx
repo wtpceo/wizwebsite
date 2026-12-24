@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { Loader2, CheckCircle2, ChevronRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { trackContactSubmit } from "@/lib/analytics"
+import { trackContactSubmit, FormSendHttpError, trackFormSendFail } from "@/lib/analytics"
 import { readAttribution } from "@/lib/attribution"
 import { useFormGuard } from "@/components/forms/FormGuard"
 
@@ -34,10 +34,11 @@ export default function LukeApplyForm() {
           language: "루크코리아 제휴",
         }),
       })
-      if (!res.ok) throw new Error("전송 실패")
+      if (!res.ok) throw new FormSendHttpError(res.status)
       trackContactSubmit({ source: "luke_korea" })
       setStatus("done")
-    } catch {
+    } catch (e) {
+      trackFormSendFail("luke", e)
       setError("전송 중 오류가 발생했습니다. 전화(1670-0704)로 연락 주셔도 됩니다.")
       setStatus("idle")
     }

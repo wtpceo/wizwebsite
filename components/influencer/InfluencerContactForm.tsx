@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
 import { Loader2, CheckCircle2 } from "lucide-react"
 import { readAttribution } from "@/lib/attribution"
-import { trackInfluencerProposalSubmit } from "@/lib/analytics"
+import { trackInfluencerProposalSubmit, FormSendHttpError, trackFormSendFail } from "@/lib/analytics"
 import { useFormGuard } from "@/components/forms/FormGuard"
 
 // IMC·인플루언서 섭외 후보 리스트 요청 폼.
@@ -123,10 +123,11 @@ export default function InfluencerContactForm() {
           language: `IMC·인플루언서 섭외/${need}`,
         }),
       })
-      if (!res.ok) throw new Error("failed")
+      if (!res.ok) throw new FormSendHttpError(res.status)
       trackInfluencerProposalSubmit({ product: need, budget, timing: f.timing })
       setStatus("done")
-    } catch {
+    } catch (e) {
+      trackFormSendFail("influencer", e)
       sending.current = false
       setStatus("error")
       setErr("전송에 실패했습니다. 잠시 뒤 다시 시도하시거나 wiz@wiztheplanning.com 으로 보내 주세요.")

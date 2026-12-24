@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react"
 import { readAttribution } from "@/lib/attribution"
-import { trackContactSubmit, trackFormError } from "@/lib/analytics"
+import { trackContactSubmit, trackFormError, FormSendHttpError, trackFormSendFail } from "@/lib/analytics"
 import { INTEREST } from "./content"
 import { useFormGuard } from "@/components/forms/FormGuard"
 import { isPhoneOk } from "@/lib/phone-check"
@@ -80,11 +80,12 @@ export default function SfContactForm({ initial = [], source = "home_shortform",
           language: meeting ? "미팅 요청" : source === "home_shortform" ? "홈 무료 상담" : "서비스 쪽 무료 상담",
         }),
       })
-      if (!res.ok) throw new Error("failed")
+      if (!res.ok) throw new FormSendHttpError(res.status)
       // industry 칸은 기업·병원·그 밖을 가르는 값이라 넣지 않는다(서비스 이름은 메일 본문에) · 어느 쪽 폼인지는 GA 쪽 주소로 갈린다
       trackContactSubmit({ source, budget: budget.trim() ? "직접 입력" : undefined, lead: true })
       setStatus("done")
-    } catch {
+    } catch (e) {
+      trackFormSendFail("home", e)
       setStatus("error")
       setErr("보내지 못했습니다. 잠시 뒤 다시 보내시거나 1670-0704로 전화 주세요.")
     }
